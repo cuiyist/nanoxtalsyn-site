@@ -1,12 +1,12 @@
 {
   "schema": "mattersyn-generated-release-metadata/1",
-  "release_id": "tanjin-x18b-part03-exact-conditions",
-  "updated_at": "2026-11-28T16:00:34.705564+00:00",
-  "source_commit": "f9d0b31803ff5a7631d411d2d6788c0956423557",
+  "release_id": "tanjin-x18b-part04-exact-conditions",
+  "updated_at": "2026-11-28T19:27:56.384488+00:00",
+  "source_commit": "c3880eb2461fbed64c3aa9b8fe023396d887d0e9",
   "canonical_records": 7855,
   "primary_sources": 3595,
-  "manifest_sha256": "5199e254915ee22e0f3210e3410b40e79b4474bb3ffb70d7d6b591e3c97ff6b1",
+  "manifest_sha256": "bb3399c3bcd538c18d52117876a41de1e3b2fd1cb614a48fc0e0abf719ad6e7b",
   "progress_public": false,
   "progress_sha256": null,
-  "bibliography_sha256": "0aa37ec7145c260cfdcf7a0f14edf013182a4ac3670f66540ed1124ebd2a96c8"
+  "bibliography_sha256": "d5421d62143aba786bcaaa275c5aecbd15ba2f17d9f2d0465a2060c9d6ad6a02"
 }
