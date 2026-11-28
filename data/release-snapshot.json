@@ -1,12 +1,12 @@
 {
   "schema": "mattersyn-generated-release-metadata/1",
-  "release_id": "tanjin-x18b-part01-exact-conditions",
-  "updated_at": "2026-11-28T11:08:38.394990+00:00",
-  "source_commit": "c1b572e66549b14c50642cb6d3356895fcb2b9ae",
+  "release_id": "tanjin-x18b-part02-exact-optical",
+  "updated_at": "2026-11-28T13:20:35.091062+00:00",
+  "source_commit": "3cbaccfd79a41867abf8e71d39e9055c34bc22b4",
   "canonical_records": 7855,
   "primary_sources": 3595,
-  "manifest_sha256": "81722dcde35f7134fbb733e49e1b9b33a177d588953c19623e0283d97a1f4610",
+  "manifest_sha256": "e7fed8590c9789cc498a8e8d08ab5f0f5a6d2408a548c26086306f871945065c",
   "progress_public": false,
   "progress_sha256": null,
-  "bibliography_sha256": "443cddb9e0c5384266f2a9c11b71df8e842029db048add0fc472e9f39878354c"
+  "bibliography_sha256": "34d4a093e3b3b654f34a2d4d8194ed1dfe3d7497d9b74cd39d794e902eca46e3"
 }
