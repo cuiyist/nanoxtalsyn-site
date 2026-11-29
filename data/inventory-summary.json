@@ -4,18 +4,18 @@
   "summary": {
     "candidate_groups_without_local_documents": 394,
     "local_document_files_indexed": 7373,
-    "local_paper_groups_indexed": 6598,
+    "local_paper_groups_indexed": 6601,
     "paper_candidate_groups_total": 4570,
     "unique_document_content_hashes": 6857,
     "historical_augmented_library_groups": 4214,
     "frozen_intake_local_paper_groups": 4176,
-    "curated_library_additions": 2422,
-    "canonical_records": 7855,
-    "reviewed_literature_records": 7755,
-    "reviewed_literature_source_groups": 3594,
+    "curated_library_additions": 2425,
+    "canonical_records": 7861,
+    "reviewed_literature_records": 7761,
+    "reviewed_literature_source_groups": 3597,
     "published_benchmark_rows": 100,
     "published_benchmark_source_groups": 1,
-    "total_canonical_source_groups": 3595,
+    "total_canonical_source_groups": 3598,
     "formal_full_main_and_matched_si_reviews": 41,
     "formal_full_review_pages": 793,
     "formal_full_main_reviews_si_unverified": 104,
@@ -28,37 +28,37 @@
     "legacy_main_pages_inspected": 13,
     "selected_recipe_figure_review_sources": 93,
     "local_groups_without_canonical_records": 3003,
-    "synthesis_route_variant_records": 6026,
+    "synthesis_route_variant_records": 6032,
     "contextual_control_variant_records": 108,
     "shared_preparation_workup_characterization_assay_procedures": 1018,
-    "nonprocedure_literature_records": 6737,
+    "nonprocedure_literature_records": 6743,
     "literature_record_type_counts": {
       "experiment": 45,
-      "literature_protocol": 5825,
+      "literature_protocol": 5831,
       "observation": 565,
       "procedure": 1018,
       "protocol_variant": 302
     },
     "canonical_record_type_counts": {
       "experiment": 145,
-      "literature_protocol": 5825,
+      "literature_protocol": 5831,
       "observation": 565,
       "procedure": 1018,
       "protocol_variant": 302
     },
-    "literature_recipe_family_ids": 5266,
-    "primary_synthesis_recipe_family_ids": 5204,
-    "public_material_hubs": 1598,
-    "direct_synthesis_target_systems": 1424,
+    "literature_recipe_family_ids": 5272,
+    "primary_synthesis_recipe_family_ids": 5210,
+    "public_material_hubs": 1600,
+    "direct_synthesis_target_systems": 1426,
     "component_only_hubs": 174,
-    "all_nonprocedure_literature_product_identity_categories_including_controls": 1530,
+    "all_nonprocedure_literature_product_identity_categories_including_controls": 1532,
     "independent_experiment_count": null,
     "full_corpus_distinct_synthesized_material_count": null,
     "full_corpus_recipe_count": null,
     "verified_exact_structure_recipe_pairs": 0,
     "exact_coordinate_training_ready_records": 0,
     "contextual_observation_records": 565,
-    "recipe_or_control_literature_records": 6134,
+    "recipe_or_control_literature_records": 6140,
     "contextual_observation_family_ids": 118,
     "source_checked_synthesis_structure_rows": 864,
     "source_groups_with_synthesis_structure_rows": 193,
@@ -693,6 +693,8 @@
       "Cu7Te4",
       "Cu91Mn9",
       "Cu:Al2O3",
+      "Cu:CdSe",
+      "Cu:InP",
       "CuAlO2",
       "CuAlSe2/Ga2S3/ZnS",
       "CuBr",
@@ -124981,6 +124983,110 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "liu2024-acs-nanolett-3c05015",
+      "paper_id": "liu2024-acs-nanolett-3c05015",
+      "doi": "10.1021/acs.nanolett.3c05015",
+      "url": "https://doi.org/10.1021/acs.nanolett.3c05015",
+      "title": "4D-STEM Mapping of Nanocrystal Reaction Dynamics and Heterogeneity in a Graphene Liquid Cell",
+      "year": 2024,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text and listed supporting information, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 8,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/liu2024-acs-nanolett-3c05015-gold-nanorods-gnrs-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "extracted_not_expert_reviewed",
+      "supporting_information_extraction": [
+        {
+          "role": "si",
+          "virtual_page_offset": 8,
+          "page_count": 21,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "all_text_read": true,
+          "all_visually_reviewed": false
+        }
+      ],
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "liu2024-acs-nanolett-3c05015-gold-nanorods-gnrs-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "liu2024-acs-nanolett-3c05015-gold-nanorods-gnrs-1"
+      ],
+      "direct_route_material_systems": [
+        "Au"
+      ],
+      "record_urls": {
+        "liu2024-acs-nanolett-3c05015-gold-nanorods-gnrs-1": "records/liu2024-acs-nanolett-3c05015-gold-nanorods-gnrs-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "liu2024-acs-nanolett-4c01249",
       "paper_id": "liu2024-acs-nanolett-4c01249",
       "doi": "10.1021/acs.nanolett.4c01249",
@@ -178154,6 +178260,105 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "sasaki2022-acsami-1c20599",
+      "paper_id": "sasaki2022-acsami-1c20599",
+      "doi": "10.1021/acsami.1c20599",
+      "url": "https://doi.org/10.1021/acsami.1c20599",
+      "title": "Tuning Exchange Coupling in a New Family of Nanocrystal-Based Granular Multiferroics Using an Applied Electric Field",
+      "year": 2022,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text and listed supporting information, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 10,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/sasaki2022-acsami-1c20599-ni-nanocrystals-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "extracted_not_expert_reviewed",
+      "supporting_information_extraction": [
+        {
+          "role": "si",
+          "virtual_page_offset": 10,
+          "page_count": 12,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "all_text_read": true,
+          "all_visually_reviewed": false
+        }
+      ],
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "sasaki2022-acsami-1c20599-ni-nanocrystals-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "sasaki2022-acsami-1c20599-ni-nanocrystals-1"
+      ],
+      "direct_route_material_systems": [
+        "Ni"
+      ],
+      "record_urls": {
+        "sasaki2022-acsami-1c20599-ni-nanocrystals-1": "records/sasaki2022-acsami-1c20599-ni-nanocrystals-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "sashchiuk2004",
       "doi": "10.1021/nl0345116",
       "url": "https://doi.org/10.1021/nl0345116",
@@ -227788,6 +227993,133 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "yamada2025-chemrxiv-2025-6ngh9",
+      "paper_id": "yamada2025-chemrxiv-2025-6ngh9",
+      "doi": "10.26434/chemrxiv-2025-6ngh9",
+      "url": "https://doi.org/10.26434/chemrxiv-2025-6ngh9",
+      "title": "Structure–Property Relationship between Copper Ions and Hot Electron Relaxation in Colloidal Quantum Dots",
+      "year": 2025,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text and listed supporting information, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 19,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/yamada2025-chemrxiv-2025-6ngh9-cdse-qds-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "extracted_not_expert_reviewed",
+      "supporting_information_extraction": [
+        {
+          "role": "si",
+          "virtual_page_offset": 19,
+          "page_count": 10,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "all_text_read": true,
+          "all_visually_reviewed": false
+        }
+      ],
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "yamada2025-chemrxiv-2025-6ngh9-cdse-qds-1",
+        "yamada2025-chemrxiv-2025-6ngh9-cu-cdse-qds-2",
+        "yamada2025-chemrxiv-2025-6ngh9-cu-inp-qds-4",
+        "yamada2025-chemrxiv-2025-6ngh9-inp-qds-3"
+      ],
+      "canonical_record_count": 4,
+      "synthesis_route_variant_count": 4,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 7,
+      "record_type_counts": {
+        "literature_protocol": 4
+      },
+      "canonical_recipe_family_ids": [
+        "yamada2025-chemrxiv-2025-6ngh9-cdse-qds-1",
+        "yamada2025-chemrxiv-2025-6ngh9-cu-cdse-qds-2",
+        "yamada2025-chemrxiv-2025-6ngh9-cu-inp-qds-4",
+        "yamada2025-chemrxiv-2025-6ngh9-inp-qds-3"
+      ],
+      "direct_route_material_systems": [
+        "CdSe",
+        "Cu:CdSe",
+        "Cu:InP",
+        "InP"
+      ],
+      "record_urls": {
+        "yamada2025-chemrxiv-2025-6ngh9-cdse-qds-1": "records/yamada2025-chemrxiv-2025-6ngh9-cdse-qds-1.html",
+        "yamada2025-chemrxiv-2025-6ngh9-cu-cdse-qds-2": "records/yamada2025-chemrxiv-2025-6ngh9-cu-cdse-qds-2.html",
+        "yamada2025-chemrxiv-2025-6ngh9-cu-inp-qds-4": "records/yamada2025-chemrxiv-2025-6ngh9-cu-inp-qds-4.html",
+        "yamada2025-chemrxiv-2025-6ngh9-inp-qds-3": "records/yamada2025-chemrxiv-2025-6ngh9-inp-qds-3.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "yamamoto2011-pssc-201000476",
       "paper_id": "yamamoto2011-pssc-201000476",
       "doi": "10.1002/pssc.201000476",
@@ -262415,7 +262747,7 @@
     {
       "material_system": "Au",
       "notes": [],
-      "direct_synthesis_route_variant_count": 107,
+      "direct_synthesis_route_variant_count": 108,
       "direct_route_record_ids": [
         "1-3489436-au-nps-1",
         "aherne1999-jp9832950-au-i-ii-1",
@@ -262475,6 +262807,7 @@
         "liu2014-cs400913h-au-nanoparticles-cqds-composite-1",
         "liu2020-acsabm-9b01078-blue-emission-au-nanoclusters-2",
         "liu2020-acsabm-9b01078-red-emission-au-nanoclusters-1",
+        "liu2024-acs-nanolett-3c05015-gold-nanorods-gnrs-1",
         "lo2008-1-2995862-au-nanocrystals-embedded-in-al2o3-hfo2-s-1",
         "maestro2014-la403435v-gncs-4",
         "mathew2017-acssuschemeng-7b00273-auqc-gluten-1",
@@ -262539,7 +262872,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 144,
+      "public_hub_route_contributions": 145,
       "component_route_contribution_count": 37,
       "component_route_record_ids": [
         "anh2018-acsanm-8b00210-au-s-gqd-1",
@@ -262627,6 +262960,7 @@
         "liu2008-jp8028227",
         "liu2014-cs400913h",
         "liu2020-acsabm-9b01078",
+        "liu2024-acs-nanolett-3c05015",
         "lo2008-1-2995862",
         "maestro2014-la403435v",
         "mathew2017-acssuschemeng-7b00273",
@@ -262930,6 +263264,12 @@
           "doi": "10.1021/acsabm.9b01078",
           "url": "https://doi.org/10.1021/acsabm.9b01078",
           "title": "Polypeptide-Templated Au Nanoclusters with Red and Blue Fluorescence Emissions for Multimodal Imaging of Cell Nuclei"
+        },
+        {
+          "source_group": "liu2024-acs-nanolett-3c05015",
+          "doi": "10.1021/acs.nanolett.3c05015",
+          "url": "https://doi.org/10.1021/acs.nanolett.3c05015",
+          "title": "4D-STEM Mapping of Nanocrystal Reaction Dynamics and Heterogeneity in a Graphene Liquid Cell"
         },
         {
           "source_group": "lo2008-1-2995862",
@@ -263254,6 +263594,7 @@
         "liu2014-cs400913h-au-nanoparticles-cqds-composite-1",
         "liu2020-acsabm-9b01078-blue-emission-au-nanoclusters-2",
         "liu2020-acsabm-9b01078-red-emission-au-nanoclusters-1",
+        "liu2024-acs-nanolett-3c05015-gold-nanorods-gnrs-1",
         "lo2008-1-2995862-au-nanocrystals-embedded-in-al2o3-hfo2-s-1",
         "maestro2014-la403435v-gncs-4",
         "mathew2017-acssuschemeng-7b00273-auqc-gluten-1",
@@ -276394,7 +276735,7 @@
         "Before the Danek1996 addition: Seven direct routes: Murray3, Peng2, Nakonechnyi2. Public hub count13 also includes six CdSe-core-containing shell-growth records; those are not extra bare-CdSe recipes.",
         "Danek1996 adds three existing route IDs to this hub; the current route contribution count is 16. The shell-overgrowth route is distinct from the two matrix-film routes; component links do not create standalone CdSe or ZnSe synthesis recipes."
       ],
-      "direct_synthesis_route_variant_count": 435,
+      "direct_synthesis_route_variant_count": 436,
       "direct_route_record_ids": [
         "abe2011-nn204008q-cdse-qds-1",
         "abecassis2015-acs-nanolett-5b00199-cdse-quantum-dots-1",
@@ -276791,6 +277132,7 @@
         "xie1999-cdse-solvothermal-120c-6h",
         "xing2008-jp8045577-cdse-qds-1",
         "xu2011-s11426-010-4170-1-cdse-qds-sensitized-tio2-electrode-1",
+        "yamada2025-chemrxiv-2025-6ngh9-cdse-qds-1",
         "yan2011-ma200591w-paa2-capped-cdse-quantum-dots-2",
         "yang2005-cdse-spherical",
         "yang2005-cdse-tetrahedral-30min",
@@ -276882,7 +277224,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 855,
+      "public_hub_route_contributions": 856,
       "component_route_contribution_count": 420,
       "component_route_record_ids": [
         "a2021-j-cap-2021-07-001-cdse-zns-qds-1",
@@ -277805,6 +278147,7 @@
         "xie2017-c7nr05370c",
         "xing2008-jp8045577",
         "xu2011-s11426-010-4170-1",
+        "yamada2025-chemrxiv-2025-6ngh9",
         "yan2011-ma200591w",
         "yang2005-anie200502279",
         "yang2011-jp201214k",
@@ -280825,6 +281168,12 @@
           "title": "Electrochemical impedance spectra of CdSe quantume dots sensitized nanocrystalline TiO2 solar cells"
         },
         {
+          "source_group": "yamada2025-chemrxiv-2025-6ngh9",
+          "doi": "10.26434/chemrxiv-2025-6ngh9",
+          "url": "https://doi.org/10.26434/chemrxiv-2025-6ngh9",
+          "title": "Structure–Property Relationship between Copper Ions and Hot Electron Relaxation in Colloidal Quantum Dots"
+        },
+        {
           "source_group": "yan2011-ma200591w",
           "doi": "10.1021/ma200591w",
           "url": "https://doi.org/10.1021/ma200591w",
@@ -281456,6 +281805,7 @@
         "xie1999-cdse-jssc19998179-solvothermal-en",
         "xing2008-jp8045577-cdse-qds-1",
         "xu2011-s11426-010-4170-1-cdse-qds-sensitized-tio2-electrode-1",
+        "yamada2025-chemrxiv-2025-6ngh9-cdse-qds-1",
         "yan2011-ma200591w-paa2-capped-cdse-quantum-dots-2",
         "yang2005-noninjection",
         "yang2011-jp201214k-cdse-core-1-1",
@@ -301211,6 +301561,78 @@
       ]
     },
     {
+      "material_system": "Cu:CdSe",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "yamada2025-chemrxiv-2025-6ngh9-cu-cdse-qds-2"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "cu-cdse-91b637",
+      "material_hub_url": "material.html?id=cu-cdse-91b637",
+      "source_groups": [
+        "yamada2025-chemrxiv-2025-6ngh9"
+      ],
+      "source_links": [
+        {
+          "source_group": "yamada2025-chemrxiv-2025-6ngh9",
+          "doi": "10.26434/chemrxiv-2025-6ngh9",
+          "url": "https://doi.org/10.26434/chemrxiv-2025-6ngh9",
+          "title": "Structure–Property Relationship between Copper Ions and Hot Electron Relaxation in Colloidal Quantum Dots"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "yamada2025-chemrxiv-2025-6ngh9-cu-cdse-qds-2"
+      ]
+    },
+    {
+      "material_system": "Cu:InP",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "yamada2025-chemrxiv-2025-6ngh9-cu-inp-qds-4"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "cu-inp-77f84a",
+      "material_hub_url": "material.html?id=cu-inp-77f84a",
+      "source_groups": [
+        "yamada2025-chemrxiv-2025-6ngh9"
+      ],
+      "source_links": [
+        {
+          "source_group": "yamada2025-chemrxiv-2025-6ngh9",
+          "doi": "10.26434/chemrxiv-2025-6ngh9",
+          "url": "https://doi.org/10.26434/chemrxiv-2025-6ngh9",
+          "title": "Structure–Property Relationship between Copper Ions and Hot Electron Relaxation in Colloidal Quantum Dots"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "yamada2025-chemrxiv-2025-6ngh9-cu-inp-qds-4"
+      ]
+    },
+    {
       "material_system": "CuAlO2",
       "notes": [],
       "direct_synthesis_route_variant_count": 2,
@@ -319781,7 +320203,7 @@
     {
       "material_system": "InP",
       "notes": [],
-      "direct_synthesis_route_variant_count": 145,
+      "direct_synthesis_route_variant_count": 146,
       "direct_route_record_ids": [
         "ahrenkiel2003-nl034152e-inp-quantum-rods-1",
         "akopian2010-nl903534n-inp-nanowire-with-crystal-phase-heterost-1",
@@ -319924,6 +320346,7 @@
         "xie2007-ja076363h-inp-nanocrystals-1",
         "xie2015-acs-chemmater-5b01626-inp-qds-with-high-water-content-2",
         "xie2015-acs-chemmater-5b01626-inp-qds-with-low-water-content-1",
+        "yamada2025-chemrxiv-2025-6ngh9-inp-qds-3",
         "yu2021-acsenergylett-1c01067-inp-qds-2",
         "zarezin2023-s1063778823110480-inp-quantum-dots-1",
         "zhou2022-inp-multishell-acsanm2c04509-inp-core",
@@ -319958,7 +320381,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 252,
+      "public_hub_route_contributions": 253,
       "component_route_contribution_count": 107,
       "component_route_record_ids": [
         "achorn2020-acs-chemmater-0c01906-inp-znse-core-shell-qds-1",
@@ -320181,6 +320604,7 @@
         "xie2007-ja076363h",
         "xie2015-acs-chemmater-5b01626",
         "yamada2025-acs-nanolett-5c04666",
+        "yamada2025-chemrxiv-2025-6ngh9",
         "yim2025-acs-jpclett-5c00188",
         "yoon2022-sdtp-15764",
         "yu2021-acsenergylett-1c01067",
@@ -320841,6 +321265,12 @@
           "title": "Structure–Property Relationship between Heterometal Ions and Hot Electron Relaxation in Colloidal Quantum Dots"
         },
         {
+          "source_group": "yamada2025-chemrxiv-2025-6ngh9",
+          "doi": "10.26434/chemrxiv-2025-6ngh9",
+          "url": "https://doi.org/10.26434/chemrxiv-2025-6ngh9",
+          "title": "Structure–Property Relationship between Copper Ions and Hot Electron Relaxation in Colloidal Quantum Dots"
+        },
+        {
           "source_group": "yim2025-acs-jpclett-5c00188",
           "doi": "10.1021/acs.jpclett.5c00188",
           "url": "https://doi.org/10.1021/acs.jpclett.5c00188",
@@ -320950,6 +321380,7 @@
         "xie2007-ja076363h-inp-nanocrystals-1",
         "xie2015-acs-chemmater-5b01626-inp-qds-with-high-water-content-2",
         "xie2015-acs-chemmater-5b01626-inp-qds-with-low-water-content-1",
+        "yamada2025-chemrxiv-2025-6ngh9-inp-qds-3",
         "yu2021-acsenergylett-1c01067-inp-qds-2",
         "zarezin2023-s1063778823110480-inp-quantum-dots-1",
         "zhou2022-inp-multishell-acsanm2c04509",
@@ -328092,13 +328523,14 @@
       "notes": [
         "Reported source contexts retain their individual recipe and sample-link limits."
       ],
-      "direct_synthesis_route_variant_count": 8,
+      "direct_synthesis_route_variant_count": 9,
       "direct_route_record_ids": [
         "bonetti1998-1-368639-nanocrystalline-nickel-1",
         "host1998-jmr-1998-0355-graphite-encapsulated-nickel-nanocrystal-1",
         "kramer1990-bf02396095-nanocrystalline-ni-2",
         "neltner2010-nn100346h-10-ni-ceo2-untemplated-2",
         "pan2007-nl071093m-nanocrystalline-ni-nc-ni-films-1",
+        "sasaki2022-acsami-1c20599-ni-nanocrystals-1",
         "trusov1995-bf00349669-nanocrystalline-nickel-with-mean-grain-s-2",
         "yadav2018-s11664-018-6200-2-ni-nanocrystals-2-610-nm-1",
         "yingjie1994-bf00270948-nanocrystalline-nickel-powders-1"
@@ -328111,7 +328543,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 17,
+      "public_hub_route_contributions": 18,
       "component_route_contribution_count": 9,
       "component_route_record_ids": [
         "aurongzeb2003-1-1637155-ni-al-multilayer-1",
@@ -328139,6 +328571,7 @@
         "neltner2010-nn100346h",
         "pan2007-nl071093m",
         "reddy2011-jp2003084",
+        "sasaki2022-acsami-1c20599",
         "siah2013-cg4001973",
         "trusov1995-bf00349669",
         "yadav2018-s11664-018-6200-2",
@@ -328212,6 +328645,12 @@
           "title": "High Temperature Water Gas Shift Reaction over Nanocrystalline Copper Codoped-Modified Ferrites"
         },
         {
+          "source_group": "sasaki2022-acsami-1c20599",
+          "doi": "10.1021/acsami.1c20599",
+          "url": "https://doi.org/10.1021/acsami.1c20599",
+          "title": "Tuning Exchange Coupling in a New Family of Nanocrystal-Based Granular Multiferroics Using an Applied Electric Field"
+        },
+        {
           "source_group": "siah2013-cg4001973",
           "doi": "10.1021/cg4001973",
           "url": "https://doi.org/10.1021/cg4001973",
@@ -328242,6 +328681,7 @@
         "kramer1990-bf02396095-nanocrystalline-ni-2",
         "neltner2010-nn100346h-10-ni-ceo2-untemplated-2",
         "pan2007-nl071093m-nanocrystalline-ni-nc-ni-films-1",
+        "sasaki2022-acsami-1c20599-ni-nanocrystals-1",
         "trusov1995-bf00349669-nanocrystalline-nickel-with-mean-grain-s-2",
         "yadav2018-s11664-018-6200-2-ni-nanocrystals-2-610-nm-1",
         "yingjie1994-bf00270948-nanocrystalline-nickel-powders-1"
@@ -360765,8 +361205,8 @@
   "provenance": {
     "mode": "deterministic_build_output",
     "baseline_inventory_sha256": "50722472316cf532ff12b4fc765bb80a658661d69172adec6e4439936b2221e8",
-    "reviewed_evidence_sha256": "9b7b97996e5fb5c6e9184cca0fb0b4ea981bb060aea835a99b38a249fa8b9c68",
-    "record_ids_sha256": "19df00b6bea9a59ab90047e1a05e1caf3accbde6f889439088d4af42a7c56205",
+    "reviewed_evidence_sha256": "a2f5e891f2ddef171b205d3848ec9e19a38f0a60cdf39cd8a6f5fa16d647696f",
+    "record_ids_sha256": "b67e152dac24dde93fcf566512e07b9ac3e2ba1479fd0c7f1b560900328946bb",
     "generated_dataset_version_observed": "0.41.2",
     "publication_verification": "Separate live deployment receipt; generation alone grants no publication credit."
   }

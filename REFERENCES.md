@@ -2,7 +2,7 @@
 
 ## Papers used in the published website
 
-Dataset **0.41.2** · **3595 primary source groups** · release `tanjin-x18b-part06-exact-conditions`. Records are not independent experiments.
+Dataset **0.41.2** · **3598 primary source groups** · release `tanjin-x-release12`. Records are not independent experiments.
 
 - not reported (year unrecorded). 10.1007_s11051-010-0042-z. [10.1007/s11051-010-0042-z](https://doi.org/10.1007/s11051-010-0042-z). Review scope remains stated in the linked website records.
 
@@ -6268,6 +6268,8 @@ Dataset **0.41.2** · **3595 primary source groups** · release `tanjin-x18b-par
 
 - Faying Li; Daniele Benetti; Min Zhang; Li Shi; Jinhui Feng; Qin Wei; Federico Rosei (2022). Tunable 0D/2D/2D Nanocomposite Based on Green Zn-Doped CuInS2 Quantum Dots and MoS2/rGO as Photoelectrodes for Solar Hydrogen Production. [10.1021/acsami.2c17625](https://doi.org/10.1021/acsami.2c17625). Review scope remains stated in the linked website records.
 
+- Stephen S. Sasaki; Oleg G. Udalov; Jeffrey A. Kurish; Momoko Ishii; Igor S. Beloborodov; Sarah H. Tolbert (2022). Tuning Exchange Coupling in a New Family of Nanocrystal-Based Granular Multiferroics Using an Applied Electric Field. [10.1021/acsami.1c20599](https://doi.org/10.1021/acsami.1c20599). Review scope remains stated in the linked website records.
+
 - Melissa Guarino-Hotz, Jeremy L. Barnett, Liem B. Pham, Allison A. Win, Vivien L. Cherrette, and Jin Z. Zhang (2022). Tuning between Methylammonium Lead Bromide Perovskite Magic-Sized Clusters and Quantum Dots through Ligand Assisted Reprecipitation at Elevated Temperatures. [10.1021/acs.jpcc.2c04384](https://doi.org/10.1021/acs.jpcc.2c04384). Review scope remains stated in the linked website records.
 
 - Kun-Bin Cai; Hsiu-Ying Huang; Meng-Lin Hsieh; Po-Wen Chen; Shou-En Chiang; Sheng Hsiung Chang; Ji-Lin Shen; Wei-Ren Liu; Chi-Tsu Yuan (2022). Two-Dimensional Self-Assembly of Boric Acid-Functionalized Graphene Quantum Dots: Tunable and Superior Optical Properties for Efficient Eco-Friendly Luminescent Solar Concentrators. [10.1021/acsnano.1c09582](https://doi.org/10.1021/acsnano.1c09582). Review scope remains stated in the linked website records.
@@ -6483,6 +6485,8 @@ Dataset **0.41.2** · **3595 primary source groups** · release `tanjin-x18b-par
 - Matthew W. Brett; Liselotte C. Nass; Calum K. Gordon; Lara D. Browne; Bridget L. Stocker; Michael B. Price; Mattie S. M. Timmer; Nathaniel J. L. K. Davis (2023). Wavelength Dependent Photoluminescence Efficiency Enhancement in PbS/CdS Quantum Dot Hybrid Systems via Novel Tetracene-Based Chromophore Ligands. [10.1021/acs.jpcc.3c03837](https://doi.org/10.1021/acs.jpcc.3c03837). Review scope remains stated in the linked website records.
 
 - Judith Zander; Roland Marschall (2024). 1 min synthesis of phase-pure nanocrystalline high-entropy sulphides for efficient water electrolysis. [10.26434/chemrxiv-2024-n5r4n](https://doi.org/10.26434/chemrxiv-2024-n5r4n). Review scope remains stated in the linked website records.
+
+- Chang Liu; Oliver Lin; Saran Pidaparthy; Haoyang Ni; Zhiheng Lyu; Jian-Min Zuo; Qian Chen (2024). 4D-STEM Mapping of Nanocrystal Reaction Dynamics and Heterogeneity in a Graphene Liquid Cell. [10.1021/acs.nanolett.3c05015](https://doi.org/10.1021/acs.nanolett.3c05015). Review scope remains stated in the linked website records.
 
 - Suhui Wang; Yi Wang; Tengxiao Guo; Shuya Cao (2024). A Long Wave-Infrared Miniatured Quantum Dot Spectrometer. [10.1021/acs.analchem.4c00695](https://doi.org/10.1021/acs.analchem.4c00695). Review scope remains stated in the linked website records.
 
@@ -6969,6 +6973,8 @@ Dataset **0.41.2** · **3595 primary source groups** · release `tanjin-x18b-par
 - Alise Podelinska; Elina Neilande; Viktorija Pankratova; Vera Serga; Hanna Bandarenka; Aliaksandr Burko; Sergei Piskunov; Vladimir A. Pankratov; Anatolijs Sarakovskis; Anatoli I. Popov; Dmitry V. Bocharov (2025). Structural and Spectroscopic Characterization of TiO2 Nanocrystalline Materials Synthesized by Different Methods. [10.3390/nano15070498](https://doi.org/10.3390/nano15070498). Review scope remains stated in the linked website records.
 
 - Preeti Prabha Sarangi; Kundan Kumar Das; Jyotirmayee Sahu; Upali Aparajita Mohanty; Dipti Prava Sahoo; Kulamani Parida (2025). Structurally Modulated NiV-LDH with CdMoSe-Quantum Dots: Unlocking the Active Centers at S-Scheme Heterojunctions for Stimulating Photocatalytic H2O2 Production and H2 Evolution. [10.1021/acs.inorgchem.4c04513](https://doi.org/10.1021/acs.inorgchem.4c04513). Review scope remains stated in the linked website records.
+
+- Ayari Yamada; Daichi Eguchi; Tokuhisa Kawawaki; Yuichi Negishi; Naoto Tamai (2025). Structure–Property Relationship between Copper Ions and Hot Electron Relaxation in Colloidal Quantum Dots. [10.26434/chemrxiv-2025-6ngh9](https://doi.org/10.26434/chemrxiv-2025-6ngh9). Review scope remains stated in the linked website records.
 
 - Ayari Yamada; Miku Taniguchi; Daichi Eguchi; Tokuhisa Kawawaki; Soichi Kikkawa; I-Ya Chang; Yoichi Kobayashi; Seiji Yamazoe; Yuichi Negishi; Naoto Tamai (2025). Structure–Property Relationship between Heterometal Ions and Hot Electron Relaxation in Colloidal Quantum Dots. [10.1021/acs.nanolett.5c04666](https://doi.org/10.1021/acs.nanolett.5c04666). Review scope remains stated in the linked website records.
 
