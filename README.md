@@ -9,7 +9,7 @@ NanoXtalSyn organizes source-attributed synthesis, characterization and property
 <!-- mattersyn-generated-references:start -->
 ## Papers used in the published website
 
-Dataset **0.41.2** · **3607 primary source groups** · release `tanjin-x-release15`. Records are not independent experiments.
+Dataset **0.41.2** · **3610 primary source groups** · release `tanjin-x-release16`. Records are not independent experiments.
 
 - not reported (year unrecorded). 10.1007_s11051-010-0042-z. [10.1007/s11051-010-0042-z](https://doi.org/10.1007/s11051-010-0042-z). Review scope remains stated in the linked website records.
 
@@ -2993,6 +2993,8 @@ Dataset **0.41.2** · **3607 primary source groups** · release `tanjin-x-releas
 
 - Navneethakrishnan Salivati, Nimrod Shuall, Joseph M. McCrate, and John G. Ekerdt (2010). Chemistry of Silicon Nanocrystal Surfaces Exposed to Ammonia. [10.1021/jp912052u](https://doi.org/10.1021/jp912052u). Review scope remains stated in the linked website records.
 
+- Pravin P. Ingole; Rajiv M. Abhyankar; B.L.V. Prasad; Santosh K. Haram (2010). Citrate-capped quantum dots of CdSe for the selective photometric detection of silver ions in aqueous solutions. [10.1016/j.mseb.2009.10.033](https://doi.org/10.1016/j.mseb.2009.10.033). Review scope remains stated in the linked website records.
+
 - Hongwei Liu; Zhanfeng Zheng; Dongjiang Yang; Xuebin Ke; Esa Jaatinen; Jin-Cai Zhao; Huai Yong Zhu (2010). Coherent Interfaces between Crystals in Nanocrystal Composites. [10.1021/nn101708q](https://doi.org/10.1021/nn101708q). Review scope remains stated in the linked website records.
 
 - M. H. Phan, S. Chandra, N. S. Bingham, H. Srikanth, C. L. Zhang, S. W. Cheong, T. D. Hoang, and H. D. Chinh (2010). Collapse of charge ordering and enhancement of magnetocaloric effect in nanocrystalline La0.35Pr0.275Ca0.375MnO3. [10.1063/1.3526380](https://doi.org/10.1063/1.3526380). Review scope remains stated in the linked website records.
@@ -3212,6 +3214,8 @@ Dataset **0.41.2** · **3607 primary source groups** · release `tanjin-x-releas
 - E. Clarke, P. Howe, M. Taylor, P. Spencer, E. Harbord, R. Murray, S. Kadkhodazadeh, D. W. McComb, B. J. Stevens, and R. A. Hogg (2010). Persistent template effect in InAs/GaAs quantum dot bilayers. [10.1063/1.3429226](https://doi.org/10.1063/1.3429226). Review scope remains stated in the linked website records.
 
 - O. M. Feroughi, C. Sternemann, Ch. J. Sahle, M. A. Schroer, H. Sternemann, H. Conrad, A. Hohl, G. T. Seidler, J. Bradley, T. T. Fister, M. Balasubramanian, A. Sakko, K. Pirkkalainen, K. Hämäläinen, and M. Tolan (2010). Phase separation and Si nanocrystal formation in bulk SiO studied by x-ray scattering. [10.1063/1.3323106](https://doi.org/10.1063/1.3323106). Review scope remains stated in the linked website records.
+
+- Lan Wang; Xiudong Sun; Wenjing Liu; Xin Yu (2010). Phosphine-free synthesis of high quality zinc-blende CdSe nanocrystals in air. [10.1016/j.colsurfa.2009.11.018](https://doi.org/10.1016/j.colsurfa.2009.11.018). Review scope remains stated in the linked website records.
 
 - J. M. Pietraszek, A. L. Rogach, A. K. K. Kyaw, A. L. Efros, and A. J. Nozik (2010). Photogenerated Exciton Dissociation in Highly Coupled Lead Salt Nanocrystal Assemblies. [10.1021/nl100498e](https://doi.org/10.1021/nl100498e). Review scope remains stated in the linked website records.
 
@@ -6360,6 +6364,8 @@ Dataset **0.41.2** · **3607 primary source groups** · release `tanjin-x-releas
 - Jiabin Liu; Shuai Yue; Hui Zhang; Chao Wang; David Barba; François Vidal; Shuhui Sun; Zhiming M. Wang; Jiming Bao; Haiguang Zhao; Gurpreet Singh Selopal; Federico Rosei (2023). Efficient Photoelectrochemical Hydrogen Generation Using Eco-Friendly “Giant” InP/ZnSe Core/Shell Quantum Dots. [10.1021/acsami.3c04900](https://doi.org/10.1021/acsami.3c04900). Review scope remains stated in the linked website records.
 
 - Yonatan Ossia; Adar Levi; Yossef E. Panfil; Somnath Koley; Einav Scharf; Nadav Chefetz; Sergei Remennik; Atzmon Vakahi; Uri Banin (2023). Electric-field-induced colour switching in colloidal quantum dot molecules at room temperature. [10.1038/s41563-023-01606-0](https://doi.org/10.1038/s41563-023-01606-0). Review scope remains stated in the linked website records.
+
+- Hossein Khosropour; Marziyeh Saboohi; Mansoureh Keramat; Behzad Rezaei; Ali A. Ensafi (2023). Electrochemical molecularly imprinted polymer sensor for ultrasensitive indoxacarb detection by tin disulfide quantum dots/carbon nitride/multiwalled carbon nanotubes as a nanocomposite. [10.1016/j.snb.2023.133652](https://doi.org/10.1016/j.snb.2023.133652). Review scope remains stated in the linked website records.
 
 - Mehraneh Fakheri; Shohreh Fatemi (2023). Electrophoretic Deposition of Fluorine–Nitrogen Graphene Quantum Dots with Highly Luminescent Upconversion Properties for Solar Cell Applications. [10.1021/acs.iecr.3c00274](https://doi.org/10.1021/acs.iecr.3c00274). Review scope remains stated in the linked website records.
 

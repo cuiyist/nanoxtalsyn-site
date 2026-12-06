@@ -10,12 +10,12 @@
     "historical_augmented_library_groups": 4214,
     "frozen_intake_local_paper_groups": 4176,
     "curated_library_additions": 2426,
-    "canonical_records": 7876,
-    "reviewed_literature_records": 7776,
-    "reviewed_literature_source_groups": 3606,
+    "canonical_records": 7879,
+    "reviewed_literature_records": 7779,
+    "reviewed_literature_source_groups": 3609,
     "published_benchmark_rows": 100,
     "published_benchmark_source_groups": 1,
-    "total_canonical_source_groups": 3607,
+    "total_canonical_source_groups": 3610,
     "formal_full_main_and_matched_si_reviews": 41,
     "formal_full_review_pages": 793,
     "formal_full_main_reviews_si_unverified": 104,
@@ -27,38 +27,38 @@
     "legacy_main_article_reviews_si_unverified": 2,
     "legacy_main_pages_inspected": 13,
     "selected_recipe_figure_review_sources": 93,
-    "local_groups_without_canonical_records": 2995,
-    "synthesis_route_variant_records": 6047,
+    "local_groups_without_canonical_records": 2992,
+    "synthesis_route_variant_records": 6050,
     "contextual_control_variant_records": 108,
     "shared_preparation_workup_characterization_assay_procedures": 1018,
-    "nonprocedure_literature_records": 6758,
+    "nonprocedure_literature_records": 6761,
     "literature_record_type_counts": {
       "experiment": 45,
-      "literature_protocol": 5846,
+      "literature_protocol": 5849,
       "observation": 565,
       "procedure": 1018,
       "protocol_variant": 302
     },
     "canonical_record_type_counts": {
       "experiment": 145,
-      "literature_protocol": 5846,
+      "literature_protocol": 5849,
       "observation": 565,
       "procedure": 1018,
       "protocol_variant": 302
     },
-    "literature_recipe_family_ids": 5287,
-    "primary_synthesis_recipe_family_ids": 5225,
-    "public_material_hubs": 1601,
-    "direct_synthesis_target_systems": 1427,
+    "literature_recipe_family_ids": 5290,
+    "primary_synthesis_recipe_family_ids": 5228,
+    "public_material_hubs": 1602,
+    "direct_synthesis_target_systems": 1428,
     "component_only_hubs": 174,
-    "all_nonprocedure_literature_product_identity_categories_including_controls": 1533,
+    "all_nonprocedure_literature_product_identity_categories_including_controls": 1534,
     "independent_experiment_count": null,
     "full_corpus_distinct_synthesized_material_count": null,
     "full_corpus_recipe_count": null,
     "verified_exact_structure_recipe_pairs": 0,
     "exact_coordinate_training_ready_records": 0,
     "contextual_observation_records": 565,
-    "recipe_or_control_literature_records": 6155,
+    "recipe_or_control_literature_records": 6158,
     "contextual_observation_family_ids": 118,
     "source_checked_synthesis_structure_rows": 864,
     "source_groups_with_synthesis_structure_rows": 193,
@@ -1302,6 +1302,7 @@
       "SnO2–CNT",
       "SnOx",
       "SnS",
+      "SnS2",
       "SnSe",
       "SnTe",
       "SnTe/ZnTe",
@@ -81789,6 +81790,74 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "ingole2010-j-mseb-2009-10-033",
+      "paper_id": "ingole2010-j-mseb-2009-10-033",
+      "doi": "10.1016/j.mseb.2009.10.033",
+      "url": "https://doi.org/10.1016/j.mseb.2009.10.033",
+      "title": "Citrate-capped quantum dots of CdSe for the selective photometric detection of silver ions in aqueous solutions",
+      "year": 2010,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 6,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/ingole2010-j-mseb-2009-10-033-citrate-capped-q-cdse-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "ingole2010-j-mseb-2009-10-033-citrate-capped-q-cdse-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 2,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "ingole2010-j-mseb-2009-10-033-citrate-capped-q-cdse-1"
+      ],
+      "direct_route_material_systems": [
+        "CdSe"
+      ],
+      "record_urls": {
+        "ingole2010-j-mseb-2009-10-033-citrate-capped-q-cdse-1": "records/ingole2010-j-mseb-2009-10-033-citrate-capped-q-cdse-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "inoue2008-1-2837453",
       "paper_id": "inoue2008-1-2837453",
       "doi": "10.1063/1.2837453",
@@ -95562,6 +95631,78 @@
       ],
       "record_urls": {
         "kholmicheva2014-nn505375n-pbs-cds-core-shell-nanocrystals-2": "records/kholmicheva2014-nn505375n-pbs-cds-core-shell-nanocrystals-2.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "khosropour2023-j-snb-2023-133652",
+      "paper_id": "khosropour2023-j-snb-2023-133652",
+      "doi": "10.1016/j.snb.2023.133652",
+      "url": "https://doi.org/10.1016/j.snb.2023.133652",
+      "title": "Electrochemical molecularly imprinted polymer sensor for ultrasensitive indoxacarb detection by tin disulfide quantum dots/carbon nitride/multiwalled carbon nanotubes as a nanocomposite",
+      "year": 2023,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 8,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/khosropour2023-j-snb-2023-133652-mip-sns2-qds-pg-c3n4-mwcnts-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "khosropour2023-j-snb-2023-133652-mip-sns2-qds-pg-c3n4-mwcnts-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "khosropour2023-j-snb-2023-133652-mip-sns2-qds-pg-c3n4-mwcnts-1"
+      ],
+      "direct_route_material_systems": [
+        "SnS2"
+      ],
+      "record_urls": {
+        "khosropour2023-j-snb-2023-133652-mip-sns2-qds-pg-c3n4-mwcnts-1": "records/khosropour2023-j-snb-2023-133652-mip-sns2-qds-pg-c3n4-mwcnts-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -213402,6 +213543,74 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "wang2010-j-colsurfa-2009-11-018",
+      "paper_id": "wang2010-j-colsurfa-2009-11-018",
+      "doi": "10.1016/j.colsurfa.2009.11.018",
+      "url": "https://doi.org/10.1016/j.colsurfa.2009.11.018",
+      "title": "Phosphine-free synthesis of high quality zinc-blende CdSe nanocrystals in air",
+      "year": 2010,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 6,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/wang2010-j-colsurfa-2009-11-018-cdse-nanocrystals-zb-phase-2-6-nm-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "wang2010-j-colsurfa-2009-11-018-cdse-nanocrystals-zb-phase-2-6-nm-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 2,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "wang2010-j-colsurfa-2009-11-018-cdse-nanocrystals-zb-phase-2-6-nm-1"
+      ],
+      "direct_route_material_systems": [
+        "CdSe"
+      ],
+      "record_urls": {
+        "wang2010-j-colsurfa-2009-11-018-cdse-nanocrystals-zb-phase-2-6-nm-1": "records/wang2010-j-colsurfa-2009-11-018-cdse-nanocrystals-zb-phase-2-6-nm-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "wang2010-jp9075756",
       "paper_id": "wang2010-jp9075756",
       "doi": "10.1021/jp9075756",
@@ -277434,7 +277643,7 @@
         "Before the Danek1996 addition: Seven direct routes: Murray3, Peng2, Nakonechnyi2. Public hub count13 also includes six CdSe-core-containing shell-growth records; those are not extra bare-CdSe recipes.",
         "Danek1996 adds three existing route IDs to this hub; the current route contribution count is 16. The shell-overgrowth route is distinct from the two matrix-film routes; component links do not create standalone CdSe or ZnSe synthesis recipes."
       ],
-      "direct_synthesis_route_variant_count": 437,
+      "direct_synthesis_route_variant_count": 439,
       "direct_route_record_ids": [
         "abe2011-nn204008q-cdse-qds-1",
         "abecassis2015-acs-nanolett-5b00199-cdse-quantum-dots-1",
@@ -277569,6 +277778,7 @@
         "iii2010-cm102370a-cdse446-nm-2",
         "iii2010-cm102370a-cdse490-nm-3",
         "im2010-la1034382-cdse-qds-having-a-zns-glue-layer-1",
+        "ingole2010-j-mseb-2009-10-033-citrate-capped-q-cdse-1",
         "ja056494n-cdse-qds-1",
         "jarosz2004-physrevb-70-195327-cdse-quantum-dots-qds-with-a-diameter-of-1",
         "jasieniak2005-cdse-jp054289o-phosphinefree",
@@ -277814,6 +278024,7 @@
         "wang1999-ja9832414-cdse-2",
         "wang2004-jmr-2004-0420-cdse-magic-sized-nanoclusters-1",
         "wang2006-cm061051j-oleylamine-capped-cdse-qd-sample-a-1",
+        "wang2010-j-colsurfa-2009-11-018-cdse-nanocrystals-zb-phase-2-6-nm-1",
         "wang2012-jp209987q-tga-capped-cdse-qds-ex-situ-assembled-on-2",
         "wang2012-jp209987q-tga-capped-cdse-qds-in-situ-assembled-wi-1",
         "wang2013-jp3112843-poss-cdse-qds-1",
@@ -277924,7 +278135,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 857,
+      "public_hub_route_contributions": 859,
       "component_route_contribution_count": 420,
       "component_route_record_ids": [
         "a2021-j-cap-2021-07-001-cdse-zns-qds-1",
@@ -278533,6 +278744,7 @@
         "huynh1999-sici-1521-4095-199908-11-11-92",
         "iii2010-cm102370a",
         "im2010-la1034382",
+        "ingole2010-j-mseb-2009-10-033",
         "ithurria2012-ja308088d",
         "itzhakov2011-aenm-201100110",
         "itzhakov2013-jp312190x",
@@ -278824,6 +279036,7 @@
         "wang2009-analsci-25-1409",
         "wang2009-la900614e",
         "wang2009-s10853-008-3138-4",
+        "wang2010-j-colsurfa-2009-11-018",
         "wang2012-jp209987q",
         "wang2012-jp210062x",
         "wang2013-ja4079804",
@@ -279983,6 +280196,12 @@
           "doi": "10.1021/la1034382",
           "url": "https://doi.org/10.1021/la1034382",
           "title": "Quantum-Dot-Sensitized Solar Cells Fabricated by the Combined Process of the Direct Attachment of Colloidal CdSe Quantum Dots Having a ZnS Glue Layer and Spray Pyrolysis Deposition"
+        },
+        {
+          "source_group": "ingole2010-j-mseb-2009-10-033",
+          "doi": "10.1016/j.mseb.2009.10.033",
+          "url": "https://doi.org/10.1016/j.mseb.2009.10.033",
+          "title": "Citrate-capped quantum dots of CdSe for the selective photometric detection of silver ions in aqueous solutions"
         },
         {
           "source_group": "ithurria2012-ja308088d",
@@ -281731,6 +281950,12 @@
           "title": "Preparation of photostable quantum dot-polystyrene microbeads through covalent organosilane coupling of CdSe@Zns quantum dots"
         },
         {
+          "source_group": "wang2010-j-colsurfa-2009-11-018",
+          "doi": "10.1016/j.colsurfa.2009.11.018",
+          "url": "https://doi.org/10.1016/j.colsurfa.2009.11.018",
+          "title": "Phosphine-free synthesis of high quality zinc-blende CdSe nanocrystals in air"
+        },
+        {
           "source_group": "wang2012-jp209987q",
           "doi": "10.1021/jp209987q",
           "url": "https://doi.org/10.1021/jp209987q",
@@ -282288,6 +282513,7 @@
         "iii2010-cm102370a-cdse446-nm-2",
         "iii2010-cm102370a-cdse490-nm-3",
         "im2010-la1034382-cdse-qds-having-a-zns-glue-layer-1",
+        "ingole2010-j-mseb-2009-10-033-citrate-capped-q-cdse-1",
         "ja056494n-cdse-qds-1",
         "jarosz2004-physrevb-70-195327-cdse-quantum-dots-qds-with-a-diameter-of-1",
         "jasieniak2005-cdse-jp054289o",
@@ -282495,6 +282721,7 @@
         "wang1999-ja9832414-cdse-2",
         "wang2004-jmr-2004-0420-cdse-magic-sized-nanoclusters-1",
         "wang2006-cm061051j-oleylamine-capped-cdse-qd-sample-a-1",
+        "wang2010-j-colsurfa-2009-11-018-cdse-nanocrystals-zb-phase-2-6-nm-1",
         "wang2012-jp209987q-tga-capped-cdse-qds-ex-situ-assembled-on-2",
         "wang2012-jp209987q-tga-capped-cdse-qds-in-situ-assembled-wi-1",
         "wang2013-jp3112843-poss-cdse-qds-1",
@@ -345195,6 +345422,42 @@
       ]
     },
     {
+      "material_system": "SnS2",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "khosropour2023-j-snb-2023-133652-mip-sns2-qds-pg-c3n4-mwcnts-1"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "sns2-682eb2",
+      "material_hub_url": "material.html?id=sns2-682eb2",
+      "source_groups": [
+        "khosropour2023-j-snb-2023-133652"
+      ],
+      "source_links": [
+        {
+          "source_group": "khosropour2023-j-snb-2023-133652",
+          "doi": "10.1016/j.snb.2023.133652",
+          "url": "https://doi.org/10.1016/j.snb.2023.133652",
+          "title": "Electrochemical molecularly imprinted polymer sensor for ultrasensitive indoxacarb detection by tin disulfide quantum dots/carbon nitride/multiwalled carbon nanotubes as a nanocomposite"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "khosropour2023-j-snb-2023-133652-mip-sns2-qds-pg-c3n4-mwcnts-1"
+      ]
+    },
+    {
       "material_system": "SnSe",
       "notes": [],
       "direct_synthesis_route_variant_count": 6,
@@ -362020,8 +362283,8 @@
   "provenance": {
     "mode": "deterministic_build_output",
     "baseline_inventory_sha256": "50722472316cf532ff12b4fc765bb80a658661d69172adec6e4439936b2221e8",
-    "reviewed_evidence_sha256": "0f10bbfd3e47c9c190b91bc449539da02847f33b60e06ec65b5c05d3b8f78642",
-    "record_ids_sha256": "3d9f3a289f10944a64e8109aced65c3a7ced03f0ed6ec42e8d06f55d3f408745",
+    "reviewed_evidence_sha256": "a278986b14270bb89e30e3d540024ff9f676ae26d2d90eedb4f0765fc4534a73",
+    "record_ids_sha256": "657caeb49d7ce215d27e38b2835ee66758c875c395d3f26999069a65824d2750",
     "generated_dataset_version_observed": "0.41.2",
     "publication_verification": "Separate live deployment receipt; generation alone grants no publication credit."
   }
