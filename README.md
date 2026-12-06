@@ -9,7 +9,7 @@ NanoXtalSyn organizes source-attributed synthesis, characterization and property
 <!-- mattersyn-generated-references:start -->
 ## Papers used in the published website
 
-Dataset **0.41.2** · **3604 primary source groups** · release `tanjin-x-release14`. Records are not independent experiments.
+Dataset **0.41.2** · **3607 primary source groups** · release `tanjin-x-release15`. Records are not independent experiments.
 
 - not reported (year unrecorded). 10.1007_s11051-010-0042-z. [10.1007/s11051-010-0042-z](https://doi.org/10.1007/s11051-010-0042-z). Review scope remains stated in the linked website records.
 
@@ -932,6 +932,8 @@ Dataset **0.41.2** · **3604 primary source groups** · release `tanjin-x-releas
 - Yu, W. W.; Qu, L.; Guo, W.; Peng, X. (2003). Formation and Stability of CdTe Nanocrystals. [10.1021/cm034729t](https://doi.org/10.1021/cm034729t). Review scope remains stated in the linked website records.
 
 - Rudeesun Songmuang, Suwit Kiravittaya, and Oliver G. Schmidt (2003). Formation of lateral quantum dot molecules around self-assembled nanoholes. [10.1063/1.1569992](https://doi.org/10.1063/1.1569992). Review scope remains stated in the linked website records.
+
+- Rong He; Xue-feng Qian; Jie Yin; Hong-an Xi; Li-juan Bian; Zi-kang Zhu (2003). Formation of monodispersed PVP-capped ZnS and CdS nanocrystals under microwave irradiation. [10.1016/s0927-7757(03)00072-4](https://doi.org/10.1016/s0927-7757(03)00072-4). Review scope remains stated in the linked website records.
 
 - A. A. El-Emawy, S. Birudavolu, and P. S. Wong, Y.-B. Jiang and H. Xu, S. Huang and D. L. Huffaker (2003). Formation trends in quantum dot growth using metalorganic chemical vapor deposition. [10.1063/1.1543647](https://doi.org/10.1063/1.1543647). Review scope remains stated in the linked website records.
 
@@ -4361,6 +4363,8 @@ Dataset **0.41.2** · **3604 primary source groups** · release `tanjin-x-releas
 
 - Jing Chen; Jiangyong Pan; Du Qingguo; G. Alagappan; Wei Lei; Qing Li; Jun Xia (2014). Highly efficient white quantum dot light-emitting diode based on ZnO quantum dot. [10.1007/s00339-014-8707-6](https://doi.org/10.1007/s00339-014-8707-6). Review scope remains stated in the linked website records.
 
+- Ti-Wen Sung; Yu-Lung Lo; I-Ling Chang (2014). Highly sensitive and selective fluorescence probe for Cr3+ ion detection using water-soluble CdSe QDs. [10.1016/j.snb.2014.05.101](https://doi.org/10.1016/j.snb.2014.05.101). Review scope remains stated in the linked website records.
+
 - Nuri Yazdani; Deniz Bozyigit; Olesya Yarema; Maksym Yarema; Vanessa Wood (2014). Hole Mobility in Nanocrystal Solids as a Function of Constituent Nanocrystal Size. [10.1021/jz5015086](https://doi.org/10.1021/jz5015086). Review scope remains stated in the linked website records.
 
 - Mohamed Abdellah, Rebecca Marschan, Karel Žídek, Maria E. Messing, Abdallah Abdelwahab, Pavel Chábera, Kaibo Zheng, and To̟nu Pullerits (2014). Hole Trapping: The Critical Factor for Quantum Dot Sensitized Solar Cell Performance. [10.1021/jp5086284](https://doi.org/10.1021/jp5086284). Review scope remains stated in the linked website records.
@@ -4730,6 +4734,8 @@ Dataset **0.41.2** · **3604 primary source groups** · release `tanjin-x-releas
 - Minh Q. Ho; Richard J Alan Esteves; Gotluru Kedarnath; Indika U. Arachchige (2015). Size-Dependent Optical Properties of Luminescent Zn                     3                     P                     2                     Quantum Dots. [10.1021/acs.jpcc.5b01747](https://doi.org/10.1021/acs.jpcc.5b01747). Review scope remains stated in the linked website records.
 
 - Daniela Caruntu; Taha Rostamzadeh; Tommaso Costanzo; Saman Salemizadeh Parizi; Gabriel Caruntu (2015). Solvothermal synthesis and controlled self-assembly of monodisperse titanium-based perovskite colloidal nanocrystals. [10.1039/c5nr00737b](https://doi.org/10.1039/c5nr00737b). Review scope remains stated in the linked website records.
+
+- Lei Zhu; Tong-So Park; Kwang-Youn Cho; Won-Chun Oh (2015). Sonochemical synthesis of graphene based PbSe nanocomposite as efficient catalytic counter electrode for dye-sensitized solar cell. [10.1007/s10854-015-3992-1](https://doi.org/10.1007/s10854-015-3992-1). Review scope remains stated in the linked website records.
 
 - Linjing Zhang; Ning Li; Borong Wu; Hongliang Xu; Lei Wang; Xiao-Qing Yang; Feng Wu (2015). Sphere-Shaped Hierarchical Cathode with Enhanced Growth of Nanocrystal Planes for High-Rate and Cycling-Stable Li-Ion Batteries. [10.1021/nl5041594](https://doi.org/10.1021/nl5041594). Review scope remains stated in the linked website records.
 
