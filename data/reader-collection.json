@@ -1431,12 +1431,12 @@
     "γ-Fe2O3/HgS",
     "γ-Fe2O3/ZnS"
   ],
-  "contributing_papers": 3601,
+  "contributing_papers": 3604,
   "source_coverage": {
-    "total_contributing_papers": 3601,
+    "total_contributing_papers": 3604,
     "reviewed_contributing_papers": 244,
     "audited_contributing_papers": 244,
-    "machine_extracted_contributing_papers": 3357,
+    "machine_extracted_contributing_papers": 3360,
     "audited_primary_dois": [
       "10.1002/1521-4095(20021002)14:19<1405::aid-adma1405>3.0.co;2-b",
       "10.1002/adfm.200500603",
@@ -1811,6 +1811,7 @@
       "10.1002/pssa.200776326",
       "10.1002/pssa.200776711",
       "10.1002/pssa.200779439",
+      "10.1002/pssa.200824446",
       "10.1002/pssa.200925636",
       "10.1002/pssa.201329136",
       "10.1002/pssa.2211580211",
@@ -2142,6 +2143,7 @@
       "10.1016/j.infrared.2010.12.031",
       "10.1016/j.inoche.2019.01.001",
       "10.1016/j.jallcom.2009.07.166",
+      "10.1016/j.jallcom.2015.09.229",
       "10.1016/j.jallcom.2019.01.120",
       "10.1016/j.jallcom.2019.01.317",
       "10.1016/j.jallcom.2021.159527",
@@ -4007,6 +4009,7 @@
       "10.1038/nnano.2012.127",
       "10.1038/nnano.2013.85",
       "10.1038/nphoton.2009.72",
+      "10.1038/s41428-021-00597-6",
       "10.1038/s41467-017-02267-9",
       "10.1038/s41467-018-03550-z",
       "10.1038/s41467-019-08432-6",
@@ -5044,14 +5047,14 @@
     ],
     "count_definition": "Distinct primary sources represented in regular material pages, separated by review status. Each paper counts once regardless of variants; supporting citations do not add papers. Source-extracted contributions are not independently audited or training eligible."
   },
-  "synthesis_structure_pairs": 5746,
+  "synthesis_structure_pairs": 5751,
   "audited_synthesis_structure_pairs": 864,
-  "source_extracted_record_pairs": 4882,
+  "source_extracted_record_pairs": 4887,
   "more_comprehensive_pairs": 6,
-  "partial_pairs": 5740,
+  "partial_pairs": 5745,
   "count_definition": "Audited recipe/sample rows retain their existing definition and identifiers. The display also includes one row per additional source-linked record, including supporting and assembly records. Missing product or structural details remain blank. Multiple measurements do not add rows. This display count does not grant training eligibility or establish independent physical batches.",
   "documentation_rubric": "More comprehensive means at least two source-backed quantified synthesis inputs, two source-located operations, reported temperature and duration, sample-linked phase, morphology and dimensions, and an available reference unit cell. Partial pairs lack one or more of these categories. Neither category implies a complete laboratory SOP or training readiness.",
-  "all_records": 7867,
+  "all_records": 7872,
   "experimental_series_rows": 100,
   "pairs": [
     {
@@ -423544,6 +423547,191 @@
       }
     },
     {
+      "pair_row_id": "fang2016-j-jallcom-2015-09-229-cds-qds-mwcnts-nanocomposites-1::display",
+      "record_id": "fang2016-j-jallcom-2015-09-229-cds-qds-mwcnts-nanocomposites-1",
+      "record_page_path": "records/fang2016-j-jallcom-2015-09-229-cds-qds-mwcnts-nanocomposites-1.html",
+      "source_group": "fang2016-j-jallcom-2015-09-229",
+      "title": "Shanshan Fang; Manyou Sun; Yawen Zhou; Qian Liang; Zhongyu Li; Song Xu (2016): CdS QDs/MWCNTs nanocomposites",
+      "doi": "10.1016/j.jallcom.2015.09.229",
+      "year": 2016,
+      "method": "Solvothermal",
+      "recipe_label": "Shanshan Fang; Manyou Sun; Yawen Zhou; Qian Liang; Zhongyu Li; Song Xu (2016): CdS QDs/MWCNTs nanocomposites",
+      "sample_id": "fang2016-j-jallcom-2015-09-229-cds-qds-mwcnts-nanocomposites-1--product",
+      "source_sample_label": "CdS QDs/MWCNTs nanocomposites",
+      "composition": {
+        "value": "CdS",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "fang2016-j-jallcom-2015-09-229",
+            "locator": "Main PDF p.1"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "fang2016-j-jallcom-2015-09-229",
+          "locator": "Main PDF p.2"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "value": "crystalline",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "fang2016-j-jallcom-2015-09-229",
+                "locator": "Main PDF p.2"
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "nanoparticle",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "fang2016-j-jallcom-2015-09-229",
+                "locator": "Main PDF p.2"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": false,
+          "reported_phase": true,
+          "reported_morphology": true,
+          "reported_dimensions": false,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "quantified_recipe_and_ordered_conditions",
+          "reported_dimensions",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "fang2016-j-jallcom-2015-09-229-cds-qds-mwcnts-nanocomposites-1--cadmium-acetate-dihydrate-cd-ch3coo-22h2",
+            "fang2016-j-jallcom-2015-09-229-cds-qds-mwcnts-nanocomposites-1--ethylene-glycol",
+            "fang2016-j-jallcom-2015-09-229-cds-qds-mwcnts-nanocomposites-1--polyvinylpyrrolidone-pvp",
+            "fang2016-j-jallcom-2015-09-229-cds-qds-mwcnts-nanocomposites-1--thioacetamide"
+          ],
+          "fields": [
+            {
+              "material_id": "fang2016-j-jallcom-2015-09-229-cds-qds-mwcnts-nanocomposites-1--cadmium-acetate-dihydrate-cd-ch3coo-22h2",
+              "pointer": "/materials/1/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.4608,
+                "minimum": null,
+                "maximum": null,
+                "unit": "g",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.4608 g",
+                "evidence": [
+                  {
+                    "source_id": "fang2016-j-jallcom-2015-09-229",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "fang2016-j-jallcom-2015-09-229-cds-qds-mwcnts-nanocomposites-1--thioacetamide",
+              "pointer": "/materials/2/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.1299,
+                "minimum": null,
+                "maximum": null,
+                "unit": "g",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.1299 g",
+                "evidence": [
+                  {
+                    "source_id": "fang2016-j-jallcom-2015-09-229",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "fang2016-j-jallcom-2015-09-229-cds-qds-mwcnts-nanocomposites-1--polyvinylpyrrolidone-pvp",
+              "pointer": "/materials/3/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.172,
+                "minimum": null,
+                "maximum": null,
+                "unit": "g",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.172 g",
+                "evidence": [
+                  {
+                    "source_id": "fang2016-j-jallcom-2015-09-229",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "fang2016-j-jallcom-2015-09-229-cds-qds-mwcnts-nanocomposites-1--ethylene-glycol",
+              "pointer": "/materials/4/quantities/volume",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 70,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mL",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "70 mL",
+                "evidence": [
+                  {
+                    "source_id": "fang2016-j-jallcom-2015-09-229",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
       "pair_row_id": "fang2018-s11051-018-4415-z-m-sio2-qd-znpc-hollow-nanorods-1::display",
       "record_id": "fang2018-s11051-018-4415-z-m-sio2-qd-znpc-hollow-nanorods-1",
       "record_page_path": "records/fang2018-s11051-018-4415-z-m-sio2-qd-znpc-hollow-nanorods-1.html",
@@ -459361,6 +459549,417 @@
                   {
                     "source_id": "hao2020-s41560-019-0535-7",
                     "locator": "Main PDF p.8"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
+      "pair_row_id": "hara2009-pssa-200824446-zno-nanorods-1-1-sol-1::display",
+      "record_id": "hara2009-pssa-200824446-zno-nanorods-1-1-sol-1",
+      "record_page_path": "records/hara2009-pssa-200824446-zno-nanorods-1-1-sol-1.html",
+      "source_group": "hara2009-pssa-200824446",
+      "title": "Yukihiro Hara; Jeffrey Brownson; Marc Anderson (2009): ZnO nanorods (1:1 sol)",
+      "doi": "10.1002/pssa.200824446",
+      "year": 2009,
+      "method": "Solvothermal",
+      "recipe_label": "Yukihiro Hara; Jeffrey Brownson; Marc Anderson (2009): ZnO nanorods (1:1 sol)",
+      "sample_id": "hara2009-pssa-200824446-zno-nanorods-1-1-sol-1--product",
+      "source_sample_label": "ZnO nanorods (1:1 sol)",
+      "composition": {
+        "value": "ZnO",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "hara2009-pssa-200824446",
+            "locator": "Main PDF p.6"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "hara2009-pssa-200824446",
+          "locator": "Main PDF p.6"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "value": "wurtzite",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "hara2009-pssa-200824446",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "rod",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "hara2009-pssa-200824446",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": false,
+          "reported_phase": true,
+          "reported_morphology": true,
+          "reported_dimensions": false,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "quantified_recipe_and_ordered_conditions",
+          "reported_dimensions",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "hara2009-pssa-200824446-zno-nanorods-1-1-sol-1--lithium-hydroxide",
+            "hara2009-pssa-200824446-zno-nanorods-1-1-sol-1--zinc-acetate"
+          ],
+          "fields": [
+            {
+              "material_id": "hara2009-pssa-200824446-zno-nanorods-1-1-sol-1--zinc-acetate",
+              "pointer": "/materials/0/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.1,
+                "minimum": null,
+                "maximum": null,
+                "unit": "M",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.1 M",
+                "evidence": [
+                  {
+                    "source_id": "hara2009-pssa-200824446",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "hara2009-pssa-200824446-zno-nanorods-1-1-sol-1--lithium-hydroxide",
+              "pointer": "/materials/1/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.14,
+                "minimum": null,
+                "maximum": null,
+                "unit": "M",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.14 M",
+                "evidence": [
+                  {
+                    "source_id": "hara2009-pssa-200824446",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
+      "pair_row_id": "hara2009-pssa-200824446-zno-nanorods-3-1-sol-2::display",
+      "record_id": "hara2009-pssa-200824446-zno-nanorods-3-1-sol-2",
+      "record_page_path": "records/hara2009-pssa-200824446-zno-nanorods-3-1-sol-2.html",
+      "source_group": "hara2009-pssa-200824446",
+      "title": "Yukihiro Hara; Jeffrey Brownson; Marc Anderson (2009): ZnO nanorods (3:1 sol)",
+      "doi": "10.1002/pssa.200824446",
+      "year": 2009,
+      "method": "Solvothermal",
+      "recipe_label": "Yukihiro Hara; Jeffrey Brownson; Marc Anderson (2009): ZnO nanorods (3:1 sol)",
+      "sample_id": "hara2009-pssa-200824446-zno-nanorods-3-1-sol-2--product",
+      "source_sample_label": "ZnO nanorods (3:1 sol)",
+      "composition": {
+        "value": "ZnO",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "hara2009-pssa-200824446",
+            "locator": "Main PDF p.6"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "hara2009-pssa-200824446",
+          "locator": "Main PDF p.6"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "value": "wurtzite",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "hara2009-pssa-200824446",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "rod",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "hara2009-pssa-200824446",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": false,
+          "reported_phase": true,
+          "reported_morphology": true,
+          "reported_dimensions": false,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "quantified_recipe_and_ordered_conditions",
+          "reported_dimensions",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "hara2009-pssa-200824446-zno-nanorods-3-1-sol-2--lithium-hydroxide",
+            "hara2009-pssa-200824446-zno-nanorods-3-1-sol-2--zinc-acetate"
+          ],
+          "fields": [
+            {
+              "material_id": "hara2009-pssa-200824446-zno-nanorods-3-1-sol-2--zinc-acetate",
+              "pointer": "/materials/0/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.3,
+                "minimum": null,
+                "maximum": null,
+                "unit": "M",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.3 M",
+                "evidence": [
+                  {
+                    "source_id": "hara2009-pssa-200824446",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "hara2009-pssa-200824446-zno-nanorods-3-1-sol-2--lithium-hydroxide",
+              "pointer": "/materials/1/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.14,
+                "minimum": null,
+                "maximum": null,
+                "unit": "M",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.14 M",
+                "evidence": [
+                  {
+                    "source_id": "hara2009-pssa-200824446",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
+      "pair_row_id": "hara2009-pssa-200824446-zno-nanorods-3-3-sol-3::display",
+      "record_id": "hara2009-pssa-200824446-zno-nanorods-3-3-sol-3",
+      "record_page_path": "records/hara2009-pssa-200824446-zno-nanorods-3-3-sol-3.html",
+      "source_group": "hara2009-pssa-200824446",
+      "title": "Yukihiro Hara; Jeffrey Brownson; Marc Anderson (2009): ZnO nanorods (3:3 sol)",
+      "doi": "10.1002/pssa.200824446",
+      "year": 2009,
+      "method": "Solvothermal",
+      "recipe_label": "Yukihiro Hara; Jeffrey Brownson; Marc Anderson (2009): ZnO nanorods (3:3 sol)",
+      "sample_id": "hara2009-pssa-200824446-zno-nanorods-3-3-sol-3--product",
+      "source_sample_label": "ZnO nanorods (3:3 sol)",
+      "composition": {
+        "value": "ZnO",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "hara2009-pssa-200824446",
+            "locator": "Main PDF p.6"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "hara2009-pssa-200824446",
+          "locator": "Main PDF p.6"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "value": "wurtzite",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "hara2009-pssa-200824446",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "rod",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "hara2009-pssa-200824446",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": false,
+          "reported_phase": true,
+          "reported_morphology": true,
+          "reported_dimensions": false,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "quantified_recipe_and_ordered_conditions",
+          "reported_dimensions",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "hara2009-pssa-200824446-zno-nanorods-3-3-sol-3--lithium-hydroxide",
+            "hara2009-pssa-200824446-zno-nanorods-3-3-sol-3--zinc-acetate"
+          ],
+          "fields": [
+            {
+              "material_id": "hara2009-pssa-200824446-zno-nanorods-3-3-sol-3--zinc-acetate",
+              "pointer": "/materials/0/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.3,
+                "minimum": null,
+                "maximum": null,
+                "unit": "M",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.3 M",
+                "evidence": [
+                  {
+                    "source_id": "hara2009-pssa-200824446",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "hara2009-pssa-200824446-zno-nanorods-3-3-sol-3--lithium-hydroxide",
+              "pointer": "/materials/1/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.42,
+                "minimum": null,
+                "maximum": null,
+                "unit": "M",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.42 M",
+                "evidence": [
+                  {
+                    "source_id": "hara2009-pssa-200824446",
+                    "locator": "Main PDF p.2"
                   }
                 ],
                 "derivation": null
@@ -891817,6 +892416,173 @@
         "quantified_input_evidence": {
           "material_ids": [],
           "fields": [],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
+      "pair_row_id": "yoshida2022-s41428-021-00597-6-pndi-sh-pbs-qd-70-30-w-w-1::display",
+      "record_id": "yoshida2022-s41428-021-00597-6-pndi-sh-pbs-qd-70-30-w-w-1",
+      "record_page_path": "records/yoshida2022-s41428-021-00597-6-pndi-sh-pbs-qd-70-30-w-w-1.html",
+      "source_group": "yoshida2022-s41428-021-00597-6",
+      "title": "Keita Yoshida; Jia-Fu Chang; Chu-Chen Chueh; Tomoya Higashihara (2022): PNDI-SH:PbS-QD (70:30, w-w)",
+      "doi": "10.1038/s41428-021-00597-6",
+      "year": 2022,
+      "method": "Ligand exchange",
+      "recipe_label": "Keita Yoshida; Jia-Fu Chang; Chu-Chen Chueh; Tomoya Higashihara (2022): PNDI-SH:PbS-QD (70:30, w-w)",
+      "sample_id": "yoshida2022-s41428-021-00597-6-pndi-sh-pbs-qd-70-30-w-w-1--product",
+      "source_sample_label": "PNDI-SH:PbS-QD (70:30, w-w)",
+      "composition": {
+        "value": "PbS",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "yoshida2022-s41428-021-00597-6",
+            "locator": "Main PDF p.1"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "yoshida2022-s41428-021-00597-6",
+          "locator": "Main PDF p.4"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "value": "nanocrystalline",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "yoshida2022-s41428-021-00597-6",
+                "locator": "Main PDF p.1"
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "nanoclusters",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "yoshida2022-s41428-021-00597-6",
+                "locator": "Main PDF p.1"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [
+        {
+          "measurement_id": "yoshida2022-s41428-021-00597-6-pndi-sh-pbs-qd-70-30-w-w-1--size",
+          "property": "diameter",
+          "descriptor_field": "morphology.dimensions",
+          "value": {
+            "value": 4.5,
+            "minimum": null,
+            "maximum": null,
+            "unit": "nm",
+            "status": "reported",
+            "approximate": false,
+            "qualifier": "",
+            "basis": "",
+            "raw_text": "4.5 nm",
+            "evidence": [
+              {
+                "source_id": "yoshida2022-s41428-021-00597-6",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "derivation": null
+          },
+          "technique": "TEM",
+          "conditions": "",
+          "evidence": [
+            {
+              "source_id": "yoshida2022-s41428-021-00597-6",
+              "locator": "Main PDF p.3"
+            }
+          ]
+        }
+      ],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": true,
+          "reported_phase": true,
+          "reported_morphology": true,
+          "reported_dimensions": true,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "yoshida2022-s41428-021-00597-6-pndi-sh-pbs-qd-70-30-w-w-1--pbs-oa",
+            "yoshida2022-s41428-021-00597-6-pndi-sh-pbs-qd-70-30-w-w-1--pndi-sh"
+          ],
+          "fields": [
+            {
+              "material_id": "yoshida2022-s41428-021-00597-6-pndi-sh-pbs-qd-70-30-w-w-1--pndi-sh",
+              "pointer": "/materials/0/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 120,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mg",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "120 mg",
+                "evidence": [
+                  {
+                    "source_id": "yoshida2022-s41428-021-00597-6",
+                    "locator": "Main PDF p.4"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "yoshida2022-s41428-021-00597-6-pndi-sh-pbs-qd-70-30-w-w-1--pbs-oa",
+              "pointer": "/materials/1/quantities/volume",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 5.1,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mL",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "5.1 mL",
+                "evidence": [
+                  {
+                    "source_id": "yoshida2022-s41428-021-00597-6",
+                    "locator": "Main PDF p.4"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
           "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
         },
         "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."

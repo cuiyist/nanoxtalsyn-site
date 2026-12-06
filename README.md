@@ -9,7 +9,7 @@ NanoXtalSyn organizes source-attributed synthesis, characterization and property
 <!-- mattersyn-generated-references:start -->
 ## Papers used in the published website
 
-Dataset **0.41.2** · **3601 primary source groups** · release `v1-figure-citations-x13-r01`. Records are not independent experiments.
+Dataset **0.41.2** · **3604 primary source groups** · release `tanjin-x-release14`. Records are not independent experiments.
 
 - not reported (year unrecorded). 10.1007_s11051-010-0042-z. [10.1007/s11051-010-0042-z](https://doi.org/10.1007/s11051-010-0042-z). Review scope remains stated in the linked website records.
 
@@ -2855,6 +2855,8 @@ Dataset **0.41.2** · **3601 primary source groups** · release `v1-figure-citat
 
 - Jianhua Liao; Liyi Shi; Shuai Yuan; Yin Zhao; Jianhui Fang (2009). Solvothermal Synthesis of TiO2 Nanocrystal Colloids from Peroxotitanate Complex Solution and Their Photocatalytic Activities. *J.Phys.Chem.C*, 113, 18778–18783. [10.1021/jp905720g](https://doi.org/10.1021/jp905720g). [Source review and scope](https://cuiyist.github.io/nanoxtalsyn-site/paper-review.html?id=liao2009-tio2-jp905720g).
 
+- Yukihiro Hara; Jeffrey Brownson; Marc Anderson (2009). Solvothermal fabrication of ZnO nanorods using ethanolic quantum dot precursors. [10.1002/pssa.200824446](https://doi.org/10.1002/pssa.200824446). Review scope remains stated in the linked website records.
+
 - Dianying Chen, Eric H Jordan (2009). Sol–gel synthesis and characterization of Al2O3–TiO2 nanocrystalline powder. [10.1007/s10971-009-1897-2](https://doi.org/10.1007/s10971-009-1897-2). Review scope remains stated in the linked website records.
 
 - Euidock Ryu; Sungwoo Kim; Eunjoo Jang; Shinae Jun; Hyosook Jang; Byungki Kim; Sang-Wook Kim (2009). Step-Wise Synthesis of InP/ZnS Core−Shell Quantum Dots and the Role of Zinc Acetate. [10.1021/cm803084p](https://doi.org/10.1021/cm803084p). Review scope remains stated in the linked website records.
@@ -4953,6 +4955,8 @@ Dataset **0.41.2** · **3601 primary source groups** · release `v1-figure-citat
 
 - Peizhi Guo; Meng Lv; Guangting Han; Changna Wen; Qianbin Wang; Hongliang Li; Xiu Song Zhao (2016). Solvothermal Synthesis of Hierarchical Colloidal Nanocrystal Assemblies of ZnFe2O4 and Their Application in Water Treatment. [10.3390/ma9100806](https://doi.org/10.3390/ma9100806). Review scope remains stated in the linked website records.
 
+- Shanshan Fang; Manyou Sun; Yawen Zhou; Qian Liang; Zhongyu Li; Song Xu (2016). Solvothermal synthesis of CdS QDs/MWCNTs nanocomposites with high efficient photocatalytic activity under visible light irradiation. [10.1016/j.jallcom.2015.09.229](https://doi.org/10.1016/j.jallcom.2015.09.229). Review scope remains stated in the linked website records.
+
 - Debjit Roy; Tapan Routh; Aswin Vijai Asaithambi; Saptarshi Mandal; Prasun K. Mandal (2016). Spectral and Temporal Optical Behavior of Blue-, Green-, Orange-, and Red-Emitting CdSe-Based Core/Gradient Alloy Shell/Shell Quantum Dots: Ensemble and Single-Particle Investigation Results. [10.1021/acs.jpcc.5b10051](https://doi.org/10.1021/acs.jpcc.5b10051). Review scope remains stated in the linked website records.
 
 - Gerard M. Carroll; Emily Y. Tsui; Carl K. Brozek; Daniel R. Gamelin (2016). Spectroelectrochemical Measurement of Surface Electrostatic Contributions to Colloidal CdSe Nanocrystal Redox Potentials. [10.1021/acs.chemmater.6b03493](https://doi.org/10.1021/acs.chemmater.6b03493). Review scope remains stated in the linked website records.
@@ -6186,6 +6190,8 @@ Dataset **0.41.2** · **3601 primary source groups** · release `v1-figure-citat
 - Ömer Kaan Koç, Ayşem Üzer, Reşat Apak (2022). High Quantum Yield Nitrogen-Doped Carbon Quantum Dot-Based Fluorescent Probes for Selective Sensing of 2,4,6-Trinitrotoluene. [10.1021/acsanm.2c00717](https://doi.org/10.1021/acsanm.2c00717). Review scope remains stated in the linked website records.
 
 - Asim Onal; Guncem Ozgun Eren; Sadra Sadeghi; Rustamzhon Melikov; Mertcan Han; Onuralp Karatum; Melek Sermin Ozer; Houman Bahmani Jalali; Itir Bakis Dogru-Yuksel; Iskender Yilgor; Önder Metin; Sedat Nizamoglu (2022). High-Performance White Light-Emitting Diodes over 150 lm/W Using Near-Unity-Emitting Quantum Dots in a Liquid Matrix. [10.1021/acsphotonics.1c01805](https://doi.org/10.1021/acsphotonics.1c01805). Review scope remains stated in the linked website records.
+
+- Keita Yoshida; Jia-Fu Chang; Chu-Chen Chueh; Tomoya Higashihara (2022). Hybridization of an n-type semiconducting polymer with PbS quantum dots and their photovoltaic investigation. [10.1038/s41428-021-00597-6](https://doi.org/10.1038/s41428-021-00597-6). Review scope remains stated in the linked website records.
 
 - Quanshou Feng; Zehu Xie; Hongze Liang; Zhenbin Zhang; Yinghua Yan; Chuan‐Fan Ding (2022). Hydrophilic, dual amino acid–functionalized zinc sulfide quantum dot for specific identification of N ‐glycopeptides from biological samples. [10.1002/rcm.9405](https://doi.org/10.1002/rcm.9405). Review scope remains stated in the linked website records.
 
