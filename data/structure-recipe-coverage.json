@@ -17,12 +17,12 @@
   },
   "ready_record_ids": [],
   "exclusion_reason_record_counts": {
-    "audited_task_profile_missing": 7888,
+    "audited_task_profile_missing": 7891,
     "explicit_sample_recipe_link_missing": 21,
     "measured_label_not_approved": 38,
-    "no_sample_coordinate_asset": 7828,
-    "source_review_required": 5003,
-    "task_not_requested": 7863
+    "no_sample_coordinate_asset": 7831,
+    "source_review_required": 5006,
+    "task_not_requested": 7866
   },
   "records": [
     {
@@ -60078,6 +60078,41 @@
     {
       "record_id": "ge2010-b915622d-tga-capped-cdte-qds-1",
       "source_group": "ge2010-b915622d",
+      "measured_product_assets": [],
+      "exact_structure_recipe": {
+        "eligible": false,
+        "reason": "This record has not completed source review. Exact structure–recipe training has not been requested for this record. No canonical measured-sample coordinate asset is recorded; phase/size observations and reference viewers are separate. No independently audited completeness profile defines this task’s required recipe fields. Completeness is unassessed, not established.",
+        "reason_codes": [
+          "source_review_required",
+          "task_not_requested",
+          "no_sample_coordinate_asset",
+          "audited_task_profile_missing"
+        ],
+        "reasons": [
+          {
+            "code": "source_review_required",
+            "message": "This record has not completed source review."
+          },
+          {
+            "code": "task_not_requested",
+            "message": "Exact structure–recipe training has not been requested for this record."
+          },
+          {
+            "code": "no_sample_coordinate_asset",
+            "message": "No canonical measured-sample coordinate asset is recorded; phase/size observations and reference viewers are separate."
+          },
+          {
+            "code": "audited_task_profile_missing",
+            "message": "No independently audited completeness profile defines this task’s required recipe fields. Completeness is unassessed, not established."
+          }
+        ],
+        "profile_id": null,
+        "selected_asset_ids": []
+      }
+    },
+    {
+      "record_id": "ge2018-j-bios-2018-04-008-bipo4-3dngh-nanocomposites-1",
+      "source_group": "ge2018-j-bios-2018-04-008",
       "measured_product_assets": [],
       "exact_structure_recipe": {
         "eligible": false,
@@ -129389,6 +129424,41 @@
       }
     },
     {
+      "record_id": "lv2024-d3sm01349a-au-nr-pc258-template-1",
+      "source_group": "lv2024-d3sm01349a",
+      "measured_product_assets": [],
+      "exact_structure_recipe": {
+        "eligible": false,
+        "reason": "This record has not completed source review. Exact structure–recipe training has not been requested for this record. No canonical measured-sample coordinate asset is recorded; phase/size observations and reference viewers are separate. No independently audited completeness profile defines this task’s required recipe fields. Completeness is unassessed, not established.",
+        "reason_codes": [
+          "source_review_required",
+          "task_not_requested",
+          "no_sample_coordinate_asset",
+          "audited_task_profile_missing"
+        ],
+        "reasons": [
+          {
+            "code": "source_review_required",
+            "message": "This record has not completed source review."
+          },
+          {
+            "code": "task_not_requested",
+            "message": "Exact structure–recipe training has not been requested for this record."
+          },
+          {
+            "code": "no_sample_coordinate_asset",
+            "message": "No canonical measured-sample coordinate asset is recorded; phase/size observations and reference viewers are separate."
+          },
+          {
+            "code": "audited_task_profile_missing",
+            "message": "No independently audited completeness profile defines this task’s required recipe fields. Completeness is unassessed, not established."
+          }
+        ],
+        "profile_id": null,
+        "selected_asset_ids": []
+      }
+    },
+    {
       "record_id": "lyubina2004-1-1652393-fe50pt50-powder-annealed-at-450-c-for-48-1",
       "source_group": "lyubina2004-1-1652393",
       "measured_product_assets": [],
@@ -138531,6 +138601,41 @@
     {
       "record_id": "mohan2025-acsomega-5c05954-nio-qds-1",
       "source_group": "mohan2025-acsomega-5c05954",
+      "measured_product_assets": [],
+      "exact_structure_recipe": {
+        "eligible": false,
+        "reason": "This record has not completed source review. Exact structure–recipe training has not been requested for this record. No canonical measured-sample coordinate asset is recorded; phase/size observations and reference viewers are separate. No independently audited completeness profile defines this task’s required recipe fields. Completeness is unassessed, not established.",
+        "reason_codes": [
+          "source_review_required",
+          "task_not_requested",
+          "no_sample_coordinate_asset",
+          "audited_task_profile_missing"
+        ],
+        "reasons": [
+          {
+            "code": "source_review_required",
+            "message": "This record has not completed source review."
+          },
+          {
+            "code": "task_not_requested",
+            "message": "Exact structure–recipe training has not been requested for this record."
+          },
+          {
+            "code": "no_sample_coordinate_asset",
+            "message": "No canonical measured-sample coordinate asset is recorded; phase/size observations and reference viewers are separate."
+          },
+          {
+            "code": "audited_task_profile_missing",
+            "message": "No independently audited completeness profile defines this task’s required recipe fields. Completeness is unassessed, not established."
+          }
+        ],
+        "profile_id": null,
+        "selected_asset_ids": []
+      }
+    },
+    {
+      "record_id": "mohanan2014-j-colsurfb-2013-10-033-dextran-coated-ferrite-nanomaterials-dfn-1",
+      "source_group": "mohanan2014-j-colsurfb-2013-10-033",
       "measured_product_assets": [],
       "exact_structure_recipe": {
         "eligible": false,

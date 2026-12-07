@@ -1,6 +1,6 @@
 {
   "schema_version": "mattersyn.reader-collection/1",
-  "material_families": 1431,
+  "material_families": 1432,
   "material_family_definition": "Distinct directly synthesized material systems; component-only cross-links excluded.",
   "material_systems": [
     "(4-FPEA)4AgBiI8",
@@ -182,6 +182,7 @@
     "BiOCl",
     "BiOCl-1",
     "BiOCl-2",
+    "BiPO4",
     "BiSbO4",
     "BiSe",
     "BiVO4/CQD",
@@ -1435,12 +1436,12 @@
     "γ-Fe2O3/HgS",
     "γ-Fe2O3/ZnS"
   ],
-  "contributing_papers": 3619,
+  "contributing_papers": 3622,
   "source_coverage": {
-    "total_contributing_papers": 3619,
+    "total_contributing_papers": 3622,
     "reviewed_contributing_papers": 244,
     "audited_contributing_papers": 244,
-    "machine_extracted_contributing_papers": 3375,
+    "machine_extracted_contributing_papers": 3378,
     "audited_primary_dois": [
       "10.1002/1521-4095(20021002)14:19<1405::aid-adma1405>3.0.co;2-b",
       "10.1002/adfm.200500603",
@@ -2127,6 +2128,7 @@
       "10.1016/j.apsusc.2024.160228",
       "10.1016/j.apsusc.2024.160949",
       "10.1016/j.bios.2017.03.046",
+      "10.1016/j.bios.2018.04.008",
       "10.1016/j.cap.2019.05.016",
       "10.1016/j.cap.2021.07.001",
       "10.1016/j.carbon.2018.01.070",
@@ -2137,6 +2139,7 @@
       "10.1016/j.cej.2024.155999",
       "10.1016/j.cej.2024.158969",
       "10.1016/j.colsurfa.2009.11.018",
+      "10.1016/j.colsurfb.2013.10.033",
       "10.1016/j.colsurfb.2020.110984",
       "10.1016/j.cplett.2008.10.014",
       "10.1016/j.cplett.2020.137454",
@@ -4189,6 +4192,7 @@
       "10.1039/d3dt01171b",
       "10.1039/d3nh00456b",
       "10.1039/d3ra00334e",
+      "10.1039/d3sm01349a",
       "10.1039/d3tc01698f",
       "10.1039/d3tc02894a",
       "10.1039/d4mh01182a",
@@ -5066,14 +5070,14 @@
     ],
     "count_definition": "Distinct primary sources represented in regular material pages, separated by review status. Each paper counts once regardless of variants; supporting citations do not add papers. Source-extracted contributions are not independently audited or training eligible."
   },
-  "synthesis_structure_pairs": 5767,
+  "synthesis_structure_pairs": 5770,
   "audited_synthesis_structure_pairs": 864,
-  "source_extracted_record_pairs": 4903,
+  "source_extracted_record_pairs": 4906,
   "more_comprehensive_pairs": 6,
-  "partial_pairs": 5761,
+  "partial_pairs": 5764,
   "count_definition": "Audited recipe/sample rows retain their existing definition and identifiers. The display also includes one row per additional source-linked record, including supporting and assembly records. Missing product or structural details remain blank. Multiple measurements do not add rows. This display count does not grant training eligibility or establish independent physical batches.",
   "documentation_rubric": "More comprehensive means at least two source-backed quantified synthesis inputs, two source-located operations, reported temperature and duration, sample-linked phase, morphology and dimensions, and an available reference unit cell. Partial pairs lack one or more of these categories. Neither category implies a complete laboratory SOP or training readiness.",
-  "all_records": 7888,
+  "all_records": 7891,
   "experimental_series_rows": 100,
   "pairs": [
     {
@@ -436620,6 +436624,166 @@
       }
     },
     {
+      "pair_row_id": "ge2018-j-bios-2018-04-008-bipo4-3dngh-nanocomposites-1::display",
+      "record_id": "ge2018-j-bios-2018-04-008-bipo4-3dngh-nanocomposites-1",
+      "record_page_path": "records/ge2018-j-bios-2018-04-008-bipo4-3dngh-nanocomposites-1.html",
+      "source_group": "ge2018-j-bios-2018-04-008",
+      "title": "Lan Ge; Henan Li; Xiaojiao Du; Mingyue Zhu; Wei Chen; Tingyan Shi; Nan Hao; Qian Liu; Kun Wang (2018): BiPO4/3DNGH nanocomposites",
+      "doi": "10.1016/j.bios.2018.04.008",
+      "year": 2018,
+      "method": "Hydrothermal",
+      "recipe_label": "Lan Ge; Henan Li; Xiaojiao Du; Mingyue Zhu; Wei Chen; Tingyan Shi; Nan Hao; Qian Liu; Kun Wang (2018): BiPO4/3DNGH nanocomposites",
+      "sample_id": "ge2018-j-bios-2018-04-008-bipo4-3dngh-nanocomposites-1--product",
+      "source_sample_label": "BiPO4/3DNGH nanocomposites",
+      "composition": {
+        "value": "BiPO4",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "ge2018-j-bios-2018-04-008",
+            "locator": "Main PDF p.1"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "ge2018-j-bios-2018-04-008",
+          "locator": "Main PDF p.2"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "value": "monoclinic",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "ge2018-j-bios-2018-04-008",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "nanorod",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "ge2018-j-bios-2018-04-008",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": true,
+          "reported_phase": true,
+          "reported_morphology": true,
+          "reported_dimensions": false,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "reported_dimensions",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "ge2018-j-bios-2018-04-008-bipo4-3dngh-nanocomposites-1--bi-no3-35h2o",
+            "ge2018-j-bios-2018-04-008-bipo4-3dngh-nanocomposites-1--glycine",
+            "ge2018-j-bios-2018-04-008-bipo4-3dngh-nanocomposites-1--nah2po42h2o"
+          ],
+          "fields": [
+            {
+              "material_id": "ge2018-j-bios-2018-04-008-bipo4-3dngh-nanocomposites-1--bi-no3-35h2o",
+              "pointer": "/materials/0/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.5,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.5 mmol",
+                "evidence": [
+                  {
+                    "source_id": "ge2018-j-bios-2018-04-008",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "ge2018-j-bios-2018-04-008-bipo4-3dngh-nanocomposites-1--nah2po42h2o",
+              "pointer": "/materials/1/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.5,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.5 mmol",
+                "evidence": [
+                  {
+                    "source_id": "ge2018-j-bios-2018-04-008",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "ge2018-j-bios-2018-04-008-bipo4-3dngh-nanocomposites-1--glycine",
+              "pointer": "/materials/2/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 1.3,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "1.3 mmol",
+                "evidence": [
+                  {
+                    "source_id": "ge2018-j-bios-2018-04-008",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
       "pair_row_id": "gebhard2008-1-2965804-inas-ingaalas-inp-quantum-dot-structure-1::display",
       "record_id": "gebhard2008-1-2965804-inas-ingaalas-inp-quantum-dot-structure-1",
       "record_page_path": "records/gebhard2008-1-2965804-inas-ingaalas-inp-quantum-dot-structure-1.html",
@@ -617526,6 +617690,225 @@
       }
     },
     {
+      "pair_row_id": "lv2024-d3sm01349a-au-nr-pc258-template-1::display",
+      "record_id": "lv2024-d3sm01349a-au-nr-pc258-template-1",
+      "record_page_path": "records/lv2024-d3sm01349a-au-nr-pc258-template-1.html",
+      "source_group": "lv2024-d3sm01349a",
+      "title": "Hanlin Lv; Jin Li; Zhengsheng Hu; Yuhang Wang; Yanjun Chen; Yifeng Wang (2024): Au NR/PC258 template",
+      "doi": "10.1039/d3sm01349a",
+      "year": 2024,
+      "method": "Seed mediated growth",
+      "recipe_label": "Hanlin Lv; Jin Li; Zhengsheng Hu; Yuhang Wang; Yanjun Chen; Yifeng Wang (2024): Au NR/PC258 template",
+      "sample_id": "lv2024-d3sm01349a-au-nr-pc258-template-1--product",
+      "source_sample_label": "Au NR/PC258 template",
+      "composition": {
+        "value": "Au",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "lv2024-d3sm01349a",
+            "locator": "Main PDF p.13"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "lv2024-d3sm01349a",
+          "locator": "Main PDF p.13"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "rod",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "lv2024-d3sm01349a",
+                "locator": "Main PDF p.2"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": true,
+          "reported_phase": false,
+          "reported_morphology": true,
+          "reported_dimensions": false,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "reported_phase",
+          "reported_dimensions",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "lv2024-d3sm01349a-au-nr-pc258-template-1--agno3",
+            "lv2024-d3sm01349a-au-nr-pc258-template-1--ascorbic-acid",
+            "lv2024-d3sm01349a-au-nr-pc258-template-1--ctab",
+            "lv2024-d3sm01349a-au-nr-pc258-template-1--haucl4",
+            "lv2024-d3sm01349a-au-nr-pc258-template-1--hydrochloric-acid",
+            "lv2024-d3sm01349a-au-nr-pc258-template-1--nabh4"
+          ],
+          "fields": [
+            {
+              "material_id": "lv2024-d3sm01349a-au-nr-pc258-template-1--haucl4",
+              "pointer": "/materials/0/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.5,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol/L",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.5 mmol/L",
+                "evidence": [
+                  {
+                    "source_id": "lv2024-d3sm01349a",
+                    "locator": "Main PDF p.13"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "lv2024-d3sm01349a-au-nr-pc258-template-1--ctab",
+              "pointer": "/materials/1/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.2,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mol/L",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.2 mol/L",
+                "evidence": [
+                  {
+                    "source_id": "lv2024-d3sm01349a",
+                    "locator": "Main PDF p.13"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "lv2024-d3sm01349a-au-nr-pc258-template-1--nabh4",
+              "pointer": "/materials/2/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.01,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mol/L",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.01 mol/L",
+                "evidence": [
+                  {
+                    "source_id": "lv2024-d3sm01349a",
+                    "locator": "Main PDF p.13"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "lv2024-d3sm01349a-au-nr-pc258-template-1--agno3",
+              "pointer": "/materials/3/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.004,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mol/L",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.004 mol/L",
+                "evidence": [
+                  {
+                    "source_id": "lv2024-d3sm01349a",
+                    "locator": "Main PDF p.13"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "lv2024-d3sm01349a-au-nr-pc258-template-1--ascorbic-acid",
+              "pointer": "/materials/4/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.0788,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mol/L",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.0788 mol/L",
+                "evidence": [
+                  {
+                    "source_id": "lv2024-d3sm01349a",
+                    "locator": "Main PDF p.13"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "lv2024-d3sm01349a-au-nr-pc258-template-1--hydrochloric-acid",
+              "pointer": "/materials/5/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 1,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mol/L",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "1 mol/L",
+                "evidence": [
+                  {
+                    "source_id": "lv2024-d3sm01349a",
+                    "locator": "Main PDF p.13"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
       "pair_row_id": "lyubina2004-1-1652393-fe50pt50-powder-annealed-at-450-c-for-48-1::display",
       "record_id": "lyubina2004-1-1652393-fe50pt50-powder-annealed-at-450-c-for-48-1",
       "record_page_path": "records/lyubina2004-1-1652393-fe50pt50-powder-annealed-at-450-c-for-48-1.html",
@@ -640882,6 +641265,150 @@
                 "evidence": [
                   {
                     "source_id": "mohan2025-acsomega-5c05954",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
+      "pair_row_id": "mohanan2014-j-colsurfb-2013-10-033-dextran-coated-ferrite-nanomaterials-dfn-1::display",
+      "record_id": "mohanan2014-j-colsurfb-2013-10-033-dextran-coated-ferrite-nanomaterials-dfn-1",
+      "record_page_path": "records/mohanan2014-j-colsurfb-2013-10-033-dextran-coated-ferrite-nanomaterials-dfn-1.html",
+      "source_group": "mohanan2014-j-colsurfb-2013-10-033",
+      "title": "P.V. Mohanan; C.S. Geetha; S. Syama; H.K. Varma (2014): dextran coated ferrite nanomaterials (DFNM)",
+      "doi": "10.1016/j.colsurfb.2013.10.033",
+      "year": 2014,
+      "method": "Co-precipitation",
+      "recipe_label": "P.V. Mohanan; C.S. Geetha; S. Syama; H.K. Varma (2014): dextran coated ferrite nanomaterials (DFNM)",
+      "sample_id": "mohanan2014-j-colsurfb-2013-10-033-dextran-coated-ferrite-nanomaterials-dfn-1--product",
+      "source_sample_label": "dextran coated ferrite nanomaterials (DFNM)",
+      "composition": {
+        "value": "Fe3O4",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "mohanan2014-j-colsurfb-2013-10-033",
+            "locator": "Main PDF p.4"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "mohanan2014-j-colsurfb-2013-10-033",
+          "locator": "Main PDF p.2"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "value": "magnetite",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "mohanan2014-j-colsurfb-2013-10-033",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "sphere",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "mohanan2014-j-colsurfb-2013-10-033",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [
+        {
+          "measurement_id": "mohanan2014-j-colsurfb-2013-10-033-dextran-coated-ferrite-nanomaterials-dfn-1--size",
+          "property": "diameter",
+          "descriptor_field": "morphology.dimensions",
+          "value": {
+            "value": 25.0,
+            "minimum": null,
+            "maximum": null,
+            "unit": "nm",
+            "status": "reported",
+            "approximate": false,
+            "qualifier": "",
+            "basis": "",
+            "raw_text": "25 nm",
+            "evidence": [
+              {
+                "source_id": "mohanan2014-j-colsurfb-2013-10-033",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "derivation": null
+          },
+          "technique": "TEM",
+          "conditions": "",
+          "evidence": [
+            {
+              "source_id": "mohanan2014-j-colsurfb-2013-10-033",
+              "locator": "Main PDF p.4"
+            }
+          ]
+        }
+      ],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": false,
+          "reported_phase": true,
+          "reported_morphology": true,
+          "reported_dimensions": true,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "quantified_recipe_and_ordered_conditions",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "mohanan2014-j-colsurfb-2013-10-033-dextran-coated-ferrite-nanomaterials-dfn-1--naoh"
+          ],
+          "fields": [
+            {
+              "material_id": "mohanan2014-j-colsurfb-2013-10-033-dextran-coated-ferrite-nanomaterials-dfn-1--naoh",
+              "pointer": "/materials/2/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 3,
+                "minimum": null,
+                "maximum": null,
+                "unit": "M",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "3 M",
+                "evidence": [
+                  {
+                    "source_id": "mohanan2014-j-colsurfb-2013-10-033",
                     "locator": "Main PDF p.2"
                   }
                 ],

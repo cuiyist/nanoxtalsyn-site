@@ -9,7 +9,7 @@ NanoXtalSyn organizes source-attributed synthesis, characterization and property
 <!-- mattersyn-generated-references:start -->
 ## Papers used in the published website
 
-Dataset **0.41.2** · **3619 primary source groups** · release `tanjin-x-release19`. Records are not independent experiments.
+Dataset **0.41.2** · **3622 primary source groups** · release `tanjin-x-release20`. Records are not independent experiments.
 
 - not reported (year unrecorded). 10.1007_s11051-010-0042-z. [10.1007/s11051-010-0042-z](https://doi.org/10.1007/s11051-010-0042-z). Review scope remains stated in the linked website records.
 
@@ -4401,6 +4401,8 @@ Dataset **0.41.2** · **3619 primary source groups** · release `tanjin-x-releas
 
 - Pavel Moroz; Geethika Liyanage; Natalia N. Kholmicheva; Sergii Yakunin; Upendra Rijal; Prakash Uprety; Ebin Bastola; Bryan Mellott; Kamal Subedi; Liangfeng Sun; Maksym V. Kovalenko; Mikhail Zamkov (2014). Infrared Emitting PbS Nanocrystal Solids through Matrix Encapsulation. [10.1021/cm501739h](https://doi.org/10.1021/cm501739h). Review scope remains stated in the linked website records.
 
+- P.V. Mohanan; C.S. Geetha; S. Syama; H.K. Varma (2014). Interfacing of dextran coated ferrite nanomaterials with cellular system and delayed hypersensitivity on Guinea pigs. [10.1016/j.colsurfb.2013.10.033](https://doi.org/10.1016/j.colsurfb.2013.10.033). Review scope remains stated in the linked website records.
+
 - Hai Wang; Irene Barceló; Teresa Lana-Villarreal; Roberto Gómez; Mischa Bonn; Enrique Cánovas (2014). Interplay Between Structure, Stoichiometry, and Electron Transfer Dynamics in SILAR-based Quantum Dot-Sensitized Oxides. [10.1021/nl5026634](https://doi.org/10.1021/nl5026634). Review scope remains stated in the linked website records.
 
 - Dylan C. Gary; Benjamin A. Glassy; Brandi M. Cossairt (2014). Investigation of Indium Phosphide Quantum Dot Nucleation and Growth Utilizing Triarylsilylphosphine Precursors. *Chemistry of Materials*, 26, 1734-1744. [10.1021/cm500102q](https://doi.org/10.1021/cm500102q). [Source review and scope](https://cuiyist.github.io/nanoxtalsyn-site/paper-review.html?id=gary-cossairt-2014).
@@ -5272,6 +5274,8 @@ Dataset **0.41.2** · **3619 primary source groups** · release `tanjin-x-releas
 - Ze Wang; Xiaoyu Zhang; Wei Xin; Dong Yao; Yi Liu; Lening Zhang; Wenyan Liu; Wei Zhang; Weitao Zheng; Bai Yang; Hao Zhang (2018). Facile Synthesis of Cu–In–S/ZnS Core/Shell Quantum Dots in 1-Dodecanethiol for Efficient Light-Emitting Diodes with an External Quantum Efficiency of 7.8%. [10.1021/acs.chemmater.8b04282](https://doi.org/10.1021/acs.chemmater.8b04282). Review scope remains stated in the linked website records.
 
 - Gang Wang; Qinglei Guo; Da Chen; Zhiduo Liu; Xiaohu Zheng; Anli Xu; Siwei Yang; Guqiao Ding (2018). Facile and Highly Effective Synthesis of Controllable Lattice Sulfur-Doped Graphene Quantum Dots via Hydrothermal Treatment of Durian. [10.1021/acsami.7b16002](https://doi.org/10.1021/acsami.7b16002). Review scope remains stated in the linked website records.
+
+- Lan Ge; Henan Li; Xiaojiao Du; Mingyue Zhu; Wei Chen; Tingyan Shi; Nan Hao; Qian Liu; Kun Wang (2018). Facile one-pot synthesis of visible light-responsive BiPO4/nitrogen doped graphene hydrogel for fabricating label-free photoelectrochemical tetracycline aptasensor. [10.1016/j.bios.2018.04.008](https://doi.org/10.1016/j.bios.2018.04.008). Review scope remains stated in the linked website records.
 
 - Sunil Kumar; Ishwar Chandra Maurya; Om Prakash; Pankaj Srivastava; Santanu Das; Pralay Maiti (2018). Functionalized Thermoplastic Polyurethane as Hole Conductor for Quantum Dot-Sensitized Solar Cell. [10.1021/acsaem.8b00783](https://doi.org/10.1021/acsaem.8b00783). Review scope remains stated in the linked website records.
 
@@ -6690,6 +6694,8 @@ Dataset **0.41.2** · **3619 primary source groups** · release `tanjin-x-releas
 - Jiashun Liang; Yangyang Wan; Houfu Lv; Xuan Liu; Fan Lv; Shenzhou Li; Jia Xu; Zhi Deng; Junyi Liu; Siyang Zhang; Yingjun Sun; Mingchuan Luo; Gang Lu; Jiantao Han; Guoxiong Wang; Yunhui Huang; Shaojun Guo; Qing Li (2024). Metal bond strength regulation enables large-scale synthesis of intermetallic nanocrystals for practical fuel cells. [10.1038/s41563-024-01901-4](https://doi.org/10.1038/s41563-024-01901-4). Review scope remains stated in the linked website records.
 
 - Kayode Omotayo Adeniyi; Kayode Oyinlola; Ojodomo J. Achadu; Herve Menard; Federico Grillo; Zhugen Yang; Oluwasesan Adegoke (2024). Molecularly Imprinted Viral Protein Integrated Zn–Cu–In–Se–P Quantum Dots Superlattice for Quantitative Ratiometric Electrochemical Detection of SARS-CoV-2 Spike Protein in Saliva. [10.1021/acsanm.4c02882](https://doi.org/10.1021/acsanm.4c02882). Review scope remains stated in the linked website records.
+
+- Hanlin Lv; Jin Li; Zhengsheng Hu; Yuhang Wang; Yanjun Chen; Yifeng Wang (2024). Multi-stimuli responsive photonic hydrogel based on a novel photonic crystal template containing gold nanorods. [10.1039/d3sm01349a](https://doi.org/10.1039/d3sm01349a). Review scope remains stated in the linked website records.
 
 - Eunjae Lee; Yongju Kwon; Anastasia Agnes; Youngjae Ryu; Sungjee Kim (2024). Multiple Roles of Magic-Sized Clusters in Quantum Dot Synthesis. [10.1021/acs.jpcc.3c07189](https://doi.org/10.1021/acs.jpcc.3c07189). Review scope remains stated in the linked website records.
 
