@@ -4,18 +4,18 @@
   "summary": {
     "candidate_groups_without_local_documents": 394,
     "local_document_files_indexed": 7373,
-    "local_paper_groups_indexed": 6602,
+    "local_paper_groups_indexed": 6603,
     "paper_candidate_groups_total": 4570,
     "unique_document_content_hashes": 6857,
     "historical_augmented_library_groups": 4214,
     "frozen_intake_local_paper_groups": 4176,
-    "curated_library_additions": 2426,
-    "canonical_records": 7879,
-    "reviewed_literature_records": 7779,
-    "reviewed_literature_source_groups": 3609,
+    "curated_library_additions": 2427,
+    "canonical_records": 7882,
+    "reviewed_literature_records": 7782,
+    "reviewed_literature_source_groups": 3612,
     "published_benchmark_rows": 100,
     "published_benchmark_source_groups": 1,
-    "total_canonical_source_groups": 3610,
+    "total_canonical_source_groups": 3613,
     "formal_full_main_and_matched_si_reviews": 41,
     "formal_full_review_pages": 793,
     "formal_full_main_reviews_si_unverified": 104,
@@ -27,27 +27,27 @@
     "legacy_main_article_reviews_si_unverified": 2,
     "legacy_main_pages_inspected": 13,
     "selected_recipe_figure_review_sources": 93,
-    "local_groups_without_canonical_records": 2992,
-    "synthesis_route_variant_records": 6050,
+    "local_groups_without_canonical_records": 2990,
+    "synthesis_route_variant_records": 6053,
     "contextual_control_variant_records": 108,
     "shared_preparation_workup_characterization_assay_procedures": 1018,
-    "nonprocedure_literature_records": 6761,
+    "nonprocedure_literature_records": 6764,
     "literature_record_type_counts": {
       "experiment": 45,
-      "literature_protocol": 5849,
+      "literature_protocol": 5852,
       "observation": 565,
       "procedure": 1018,
       "protocol_variant": 302
     },
     "canonical_record_type_counts": {
       "experiment": 145,
-      "literature_protocol": 5849,
+      "literature_protocol": 5852,
       "observation": 565,
       "procedure": 1018,
       "protocol_variant": 302
     },
-    "literature_recipe_family_ids": 5290,
-    "primary_synthesis_recipe_family_ids": 5228,
+    "literature_recipe_family_ids": 5293,
+    "primary_synthesis_recipe_family_ids": 5231,
     "public_material_hubs": 1602,
     "direct_synthesis_target_systems": 1428,
     "component_only_hubs": 174,
@@ -58,7 +58,7 @@
     "verified_exact_structure_recipe_pairs": 0,
     "exact_coordinate_training_ready_records": 0,
     "contextual_observation_records": 565,
-    "recipe_or_control_literature_records": 6158,
+    "recipe_or_control_literature_records": 6161,
     "contextual_observation_family_ids": 118,
     "source_checked_synthesis_structure_rows": 864,
     "source_groups_with_synthesis_structure_rows": 193,
@@ -166620,6 +166620,94 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "qu2021-physrevb-103-195303",
+      "paper_id": "qu2021-physrevb-103-195303",
+      "doi": "10.1103/physrevb.103.195303",
+      "url": "https://doi.org/10.1103/physrevb.103.195303",
+      "title": "Percolative charge transport in binary nanocrystal solids",
+      "year": 2021,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text and listed supporting information, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 9,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/qu2021-physrevb-103-195303-pbse-ncs-with-diameters-of-6-5-nm-and-5-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "extracted_not_expert_reviewed",
+      "supporting_information_extraction": [
+        {
+          "role": "si",
+          "virtual_page_offset": 9,
+          "page_count": 3,
+          "pages_read": [
+            1,
+            2,
+            3
+          ],
+          "all_text_read": true,
+          "all_visually_reviewed": false
+        }
+      ],
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "qu2021-physrevb-103-195303-pbse-ncs-with-diameters-of-6-5-nm-and-5-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "qu2021-physrevb-103-195303-pbse-ncs-with-diameters-of-6-5-nm-and-5-1"
+      ],
+      "direct_route_material_systems": [
+        "PbSe"
+      ],
+      "record_urls": {
+        "qu2021-physrevb-103-195303-pbse-ncs-with-diameters-of-6-5-nm-and-5-1": "records/qu2021-physrevb-103-195303-pbse-ncs-with-diameters-of-6-5-nm-and-5-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "quan2009-la901056d",
       "paper_id": "quan2009-la901056d",
       "doi": "10.1021/la901056d",
@@ -166877,6 +166965,76 @@
         "que2001-nd2o3-s003390100786-oxide": "records/que2001-nd2o3-s003390100786-oxide.html"
       },
       "source_checked_synthesis_structure_rows": 1
+    },
+    {
+      "source_group": "que2014-j-jpowsour-2014-06-104",
+      "paper_id": "que2014-j-jpowsour-2014-06-104",
+      "doi": "10.1016/j.jpowsour.2014.06.104",
+      "url": "https://doi.org/10.1016/j.jpowsour.2014.06.104",
+      "title": "Titanium dioxide quantum dots: Magic materials for high performance underlayers inserted into dye-sensitized solar cells",
+      "year": 2014,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 7,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/que2014-j-jpowsour-2014-06-104-tio2-quantum-dots-qds-with-size-about-3-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "que2014-j-jpowsour-2014-06-104-tio2-quantum-dots-qds-with-size-about-3-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "que2014-j-jpowsour-2014-06-104-tio2-quantum-dots-qds-with-size-about-3-1"
+      ],
+      "direct_route_material_systems": [
+        "TiO2"
+      ],
+      "record_urls": {
+        "que2014-j-jpowsour-2014-06-104-tio2-quantum-dots-qds-with-size-about-3-1": "records/que2014-j-jpowsour-2014-06-104-tio2-quantum-dots-qds-with-size-about-3-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
     },
     {
       "source_group": "quinelato1999-sici-1099-0739-199907-13-7-501",
@@ -253431,6 +253589,90 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "zhou2021-d1ra04429j",
+      "paper_id": "zhou2021-d1ra04429j",
+      "doi": "10.1039/d1ra04429j",
+      "url": "https://doi.org/10.1039/d1ra04429j",
+      "title": "A novel and facile synthesis strategy for highly stable cesium lead halide nanowires",
+      "year": 2021,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text and listed supporting information, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 7,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/zhou2021-d1ra04429j-cspbi3-nws-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "extracted_not_expert_reviewed",
+      "supporting_information_extraction": [
+        {
+          "role": "si",
+          "virtual_page_offset": 7,
+          "page_count": 3,
+          "pages_read": [
+            1,
+            2,
+            3
+          ],
+          "all_text_read": true,
+          "all_visually_reviewed": false
+        }
+      ],
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "zhou2021-d1ra04429j-cspbi3-nws-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 2,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "zhou2021-d1ra04429j-cspbi3-nws-1"
+      ],
+      "direct_route_material_systems": [
+        "CsPbI3"
+      ],
+      "record_urls": {
+        "zhou2021-d1ra04429j-cspbi3-nws-1": "records/zhou2021-d1ra04429j-cspbi3-nws-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "zhou2022-inp-multishell-acsanm2c04509",
       "paper_id": "zhou2022-inp-multishell-acsanm2c04509",
       "doi": "10.1021/acsanm.2c04509",
@@ -298546,7 +298788,7 @@
     {
       "material_system": "CsPbI3",
       "notes": [],
-      "direct_synthesis_route_variant_count": 22,
+      "direct_synthesis_route_variant_count": 23,
       "direct_route_record_ids": [
         "cai2019-acs-chemmater-8b04049-tmsi-cpi-pqds-1",
         "gaznaghi2025-d4nr04942j-cspbi3-pqds-ligand-ratio-0-9-1",
@@ -298569,7 +298811,8 @@
         "yang2024-acsaelm-4c01495-pqd-ddam-1",
         "yang2024-acsaelm-4c01495-pqd-olam-2",
         "yang2025-acsaem-5c00230-zn2-doped-cspbi3-qds-5-nm-1",
-        "zhang2025-acsenergylett-5c01449-target-pqds-1"
+        "zhang2025-acsenergylett-5c01449-target-pqds-1",
+        "zhou2021-d1ra04429j-cspbi3-nws-1"
       ],
       "contextual_control_count": 0,
       "contextual_control_record_ids": [],
@@ -298579,7 +298822,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 24,
+      "public_hub_route_contributions": 25,
       "component_route_contribution_count": 2,
       "component_route_record_ids": [
         "hu2024-acs-nanolett-4c00651-c-cspbi3-qds-1",
@@ -298609,7 +298852,8 @@
         "xie2021-acs-jpclett-1c03244",
         "yang2024-acsaelm-4c01495",
         "yang2025-acsaem-5c00230",
-        "zhang2025-acsenergylett-5c01449"
+        "zhang2025-acsenergylett-5c01449",
+        "zhou2021-d1ra04429j"
       ],
       "source_links": [
         {
@@ -298737,6 +298981,12 @@
           "doi": "10.1021/acsenergylett.5c01449",
           "url": "https://doi.org/10.1021/acsenergylett.5c01449",
           "title": "Antisolvent Etching-Driven Surface Reconstruction of Perovskite Quantum Dots Enabling Efficient Light-Emitting Diodes"
+        },
+        {
+          "source_group": "zhou2021-d1ra04429j",
+          "doi": "10.1039/d1ra04429j",
+          "url": "https://doi.org/10.1039/d1ra04429j",
+          "title": "A novel and facile synthesis strategy for highly stable cesium lead halide nanowires"
         }
       ],
       "direct_route_recipe_family_ids": [
@@ -298761,7 +299011,8 @@
         "yang2024-acsaelm-4c01495-pqd-ddam-1",
         "yang2024-acsaelm-4c01495-pqd-olam-2",
         "yang2025-acsaem-5c00230-zn2-doped-cspbi3-qds-5-nm-1",
-        "zhang2025-acsenergylett-5c01449-target-pqds-1"
+        "zhang2025-acsenergylett-5c01449-target-pqds-1",
+        "zhou2021-d1ra04429j-cspbi3-nws-1"
       ]
     },
     {
@@ -336045,7 +336296,7 @@
     {
       "material_system": "PbSe",
       "notes": [],
-      "direct_synthesis_route_variant_count": 141,
+      "direct_synthesis_route_variant_count": 142,
       "direct_route_record_ids": [
         "1-2711528-pbse-nanocrystals-1",
         "al2010-cm1006229-pbse-nanocrystals-capped-with-oleic-acid-1",
@@ -336145,6 +336396,7 @@
         "provided2015-cm504716s-pbse-in-n2h5-4ge2s6-3",
         "qi2005-1-1872216-meh-ppv-pbse-1100-nm-composite-photodete-2",
         "qi2005-1-1872216-meh-ppv-pbse-1900-nm-composite-photodete-1",
+        "qu2021-physrevb-103-195303-pbse-ncs-with-diameters-of-6-5-nm-and-5-1",
         "raab2003-physrevb-67-165321-pbse-quantum-dot-superlattices-with-410-1",
         "raab2003-physrevb-67-165321-pbse-quantum-dot-superlattices-with-420-2",
         "raab2003-physrevb-67-165321-pbse-quantum-dot-superlattices-with-420-3",
@@ -336213,7 +336465,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 170,
+      "public_hub_route_contributions": 171,
       "component_route_contribution_count": 29,
       "component_route_record_ids": [
         "behera2024-jacs-4c11172-cspbbr3pbse-epitaxial-heterostructures-1",
@@ -336325,6 +336577,7 @@
         "preske2019-acs-chemmater-9b00962",
         "provided2015-cm504716s",
         "qi2005-1-1872216",
+        "qu2021-physrevb-103-195303",
         "raab2002-1-1447319",
         "raab2003-physrevb-67-165321",
         "sashchiuk2004",
@@ -336816,6 +337069,12 @@
           "title": "Efficient polymer-nanocrystal quantum-dot photodetectors"
         },
         {
+          "source_group": "qu2021-physrevb-103-195303",
+          "doi": "10.1103/physrevb.103.195303",
+          "url": "https://doi.org/10.1103/physrevb.103.195303",
+          "title": "Percolative charge transport in binary nanocrystal solids"
+        },
+        {
           "source_group": "raab2002-1-1447319",
           "doi": "10.1063/1.1447319",
           "url": "https://doi.org/10.1063/1.1447319",
@@ -337133,6 +337392,7 @@
         "provided2015-cm504716s-pbse-in-n2h5-4ge2s6-3",
         "qi2005-1-1872216-meh-ppv-pbse-1100-nm-composite-photodete-2",
         "qi2005-1-1872216-meh-ppv-pbse-1900-nm-composite-photodete-1",
+        "qu2021-physrevb-103-195303-pbse-ncs-with-diameters-of-6-5-nm-and-5-1",
         "raab2003-physrevb-67-165321-pbse-quantum-dot-superlattices-with-410-1",
         "raab2003-physrevb-67-165321-pbse-quantum-dot-superlattices-with-420-2",
         "raab2003-physrevb-67-165321-pbse-quantum-dot-superlattices-with-420-3",
@@ -347134,7 +347394,7 @@
     {
       "material_system": "TiO2",
       "notes": [],
-      "direct_synthesis_route_variant_count": 124,
+      "direct_synthesis_route_variant_count": 125,
       "direct_route_record_ids": [
         "al-s10876-008-0181-x-tio2-nanoparticles-annealed-at-200c-1",
         "al-s10876-008-0181-x-tio2-nanoparticles-annealed-at-250c-2",
@@ -347212,6 +347472,7 @@
         "podelinska2025-nano15070498-tio2-ep-method-500-c-1",
         "potapenko2015-acs-jpcc-5b09341-tio2-nanocrystals-on-au-111-1",
         "praserthdam2004-cg030001d-tio2-1",
+        "que2014-j-jpowsour-2014-06-104-tio2-quantum-dots-qds-with-size-about-3-1",
         "ramachandran2020-d0ra02907f-tio2-nps-2",
         "ratanatawanate2009-tio2-nanotubes",
         "reddy2001-jssc-2001-9090-nanocrystalline-anatase-tio2-0-05-m-2",
@@ -347272,7 +347533,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 146,
+      "public_hub_route_contributions": 147,
       "component_route_contribution_count": 22,
       "component_route_record_ids": [
         "al2003-cm031003o-tio2-hgte-composite-inverse-opals-2",
@@ -347352,6 +347613,7 @@
         "potapenko2015-acs-jpcc-5b09341",
         "pramata2021-acsanm-1c00407",
         "praserthdam2004-cg030001d",
+        "que2014-j-jpowsour-2014-06-104",
         "ramachandran2020-d0ra02907f",
         "ratanatawanate2009-pbs-tio2-jp903050h",
         "reddy2001-jssc-2001-9090",
@@ -347690,6 +347952,12 @@
           "title": "A New Correlation for the Effects of the Crystallite Size and Calcination Temperature on the Single Metal Oxides and Spinel Oxides Nanocrystal"
         },
         {
+          "source_group": "que2014-j-jpowsour-2014-06-104",
+          "doi": "10.1016/j.jpowsour.2014.06.104",
+          "url": "https://doi.org/10.1016/j.jpowsour.2014.06.104",
+          "title": "Titanium dioxide quantum dots: Magic materials for high performance underlayers inserted into dye-sensitized solar cells"
+        },
+        {
           "source_group": "ramachandran2020-d0ra02907f",
           "doi": "10.1039/d0ra02907f",
           "url": "https://doi.org/10.1039/d0ra02907f",
@@ -347967,6 +348235,7 @@
         "podelinska2025-nano15070498-tio2-ep-method-500-c-1",
         "potapenko2015-acs-jpcc-5b09341-tio2-nanocrystals-on-au-111-1",
         "praserthdam2004-cg030001d-tio2-1",
+        "que2014-j-jpowsour-2014-06-104-tio2-quantum-dots-qds-with-size-about-3-1",
         "ramachandran2020-d0ra02907f-tio2-nps-2",
         "ratanatawanate2009-pbs-tio2-jp903050h",
         "reddy2001-jssc-2001-9090-nanocrystalline-anatase-tio2-0-05-m-2",
@@ -362283,8 +362552,8 @@
   "provenance": {
     "mode": "deterministic_build_output",
     "baseline_inventory_sha256": "50722472316cf532ff12b4fc765bb80a658661d69172adec6e4439936b2221e8",
-    "reviewed_evidence_sha256": "a278986b14270bb89e30e3d540024ff9f676ae26d2d90eedb4f0765fc4534a73",
-    "record_ids_sha256": "657caeb49d7ce215d27e38b2835ee66758c875c395d3f26999069a65824d2750",
+    "reviewed_evidence_sha256": "ef44b98ebadd3395bca2555558d43d2b56e5bb6dc3939ef3df77f9728151a4e6",
+    "record_ids_sha256": "0db397631753f0be63efc9395263e192e11c32c2628aa8db69a99ef13e3027f0",
     "generated_dataset_version_observed": "0.41.2",
     "publication_verification": "Separate live deployment receipt; generation alone grants no publication credit."
   }

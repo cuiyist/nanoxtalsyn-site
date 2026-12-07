@@ -9,7 +9,7 @@ NanoXtalSyn organizes source-attributed synthesis, characterization and property
 <!-- mattersyn-generated-references:start -->
 ## Papers used in the published website
 
-Dataset **0.41.2** · **3610 primary source groups** · release `tanjin-x-release16`. Records are not independent experiments.
+Dataset **0.41.2** · **3613 primary source groups** · release `tanjin-x-release17`. Records are not independent experiments.
 
 - not reported (year unrecorded). 10.1007_s11051-010-0042-z. [10.1007/s11051-010-0042-z](https://doi.org/10.1007/s11051-010-0042-z). Review scope remains stated in the linked website records.
 
@@ -4571,6 +4571,8 @@ Dataset **0.41.2** · **3610 primary source groups** · release `tanjin-x-releas
 
 - Anna Loiudice; Giulia Grancini; Antonietta Taurino; Michela Corricelli; Maria R. Belviso; Marinella Striccoli; Angela Agostiano; M. Lucia Curri; Annamaria Petrozza; P. Davide Cozzoli; Aurora Rizzo; Giuseppe Gigli (2014). Three-Dimensional Self-Assembly of Networked Branched TiO 2 Nanocrystal Scaffolds for Efficient Room-Temperature Processed Depleted Bulk Heterojunction Solar Cells. [10.1021/am500110x](https://doi.org/10.1021/am500110x). Review scope remains stated in the linked website records.
 
+- Lanfang Que; Zhang Lan; Wanxia Wu; Jihuai Wu; Jianming Lin; Miaoliang Huang (2014). Titanium dioxide quantum dots: Magic materials for high performance underlayers inserted into dye-sensitized solar cells. [10.1016/j.jpowsour.2014.06.104](https://doi.org/10.1016/j.jpowsour.2014.06.104). Review scope remains stated in the linked website records.
+
 - Xiaoyu Cheng; Stuart B. Lowe; Simone Ciampi; Astrid Magenau; Katharina Gaus; Peter J. Reece; J. Justin Gooding (2014). Versatile “Click Chemistry” Approach to Functionalizing Silicon Quantum Dots: Applications toward Fluorescent Cellular Imaging. [10.1021/la500945f](https://doi.org/10.1021/la500945f). Review scope remains stated in the linked website records.
 
 - Marco Cirillo; Tangi Aubert; Raquel Gomes; Rik Van Deun; Philippe Emplit; Amelie Biermann; Holger Lange; Christian Thomsen; Edouard Brainis; Zeger Hens (2014). “Flash” Synthesis of CdSe/CdS Core–Shell Quantum Dots. [10.1021/cm403518a](https://doi.org/10.1021/cm403518a). Review scope remains stated in the linked website records.
@@ -5917,6 +5919,8 @@ Dataset **0.41.2** · **3610 primary source groups** · release `tanjin-x-releas
 
 - Ü. Akın; F. Özel; A. Sarılmaz; Ö. F. Yüksel; N. Tuğluoğlu (2021). A new penternary semiconductor Cu2CoSn(SSe)4 nanocrystal: a study on structural, dielectric and optical properties. [10.1007/s10854-021-07041-8](https://doi.org/10.1007/s10854-021-07041-8). Review scope remains stated in the linked website records.
 
+- Ranran Zhou; Chi-An Cheng; Siying Qiu; Jiayi Chen; Kun Nie; Mengyun Wu; Panlong Lin; Hua Wang; Luoxin Wang; Lefu Mei (2021). A novel and facile synthesis strategy for highly stable cesium lead halide nanowires. [10.1039/d1ra04429j](https://doi.org/10.1039/d1ra04429j). Review scope remains stated in the linked website records.
+
 - Jari Leemans; Kim C. Dümbgen; Matthias M. Minjauw; Qiang Zhao; André Vantomme; Ivan Infante; Christophe Detavernier; Zeger Hens (2021). Acid–Base Mediated Ligand Exchange on Near-Infrared Absorbing, Indium-Based III–V Colloidal Quantum Dots. [10.1021/jacs.0c12871](https://doi.org/10.1021/jacs.0c12871). Review scope remains stated in the linked website records.
 
 - Hossein Alijani; Amgad R. Rezk; Mohammad Mehdi Khosravi Farsani; Heba Ahmed; Joseph Halim; Philipp Reineck; Billy J. Murdoch; Ahmed El-Ghazaly; Johanna Rosen; Leslie Y. Yeo (2021). Acoustomicrofluidic Synthesis of Pristine Ultrathin Ti3C2Tz MXene Nanosheets and Quantum Dots. [10.1021/acsnano.1c03428](https://doi.org/10.1021/acsnano.1c03428). Review scope remains stated in the linked website records.
@@ -6058,6 +6062,8 @@ Dataset **0.41.2** · **3610 primary source groups** · release `tanjin-x-releas
 - Anna Zacharia; Paris Papagiorgis; Olesya Yarema; Annina Moser; Andreas Othonos; Mathieu Luisier; Vanessa Wood; Maksym Yarema; Grigorios Itskos (2021). Optical Transitions in Silver Indium Selenide Nanocrystals: Implications for Light-Emitting and Light-Imaging Applications. [10.1021/acsanm.1c02685](https://doi.org/10.1021/acsanm.1c02685). Review scope remains stated in the linked website records.
 
 - Michael R. Scimeca; Navkawal Mattu; Ingrid J. Paredes; Minh N. Tran; Shlok Joseph Paul; Eray S. Aydil; Ayaskanta Sahu (2021). Origin of Intraband Optical Transitions in Ag2Se Colloidal Quantum Dots. [10.1021/acs.jpcc.1c05371](https://doi.org/10.1021/acs.jpcc.1c05371). Review scope remains stated in the linked website records.
+
+- Luman Qu; Davis Unruh; Gergely T. Zimanyi (2021). Percolative charge transport in binary nanocrystal solids. [10.1103/physrevb.103.195303](https://doi.org/10.1103/physrevb.103.195303). Review scope remains stated in the linked website records.
 
 - Iva Rreza; Haoran Yang; Leslie Hamachi; Michael Campos; Trevor Hull; Joseph Treadway; Juanita Kurtin; Emory M. Chan; Jonathan S. Owen (2021). Performance of Spherical Quantum Well Down Converters in Solid State Lighting. [10.1021/acsami.0c15161](https://doi.org/10.1021/acsami.0c15161). Review scope remains stated in the linked website records.
 
