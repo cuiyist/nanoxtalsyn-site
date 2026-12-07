@@ -9,7 +9,7 @@ NanoXtalSyn organizes source-attributed synthesis, characterization and property
 <!-- mattersyn-generated-references:start -->
 ## Papers used in the published website
 
-Dataset **0.41.2** · **3613 primary source groups** · release `tanjin-x-release17`. Records are not independent experiments.
+Dataset **0.41.2** · **3616 primary source groups** · release `tanjin-x-release18`. Records are not independent experiments.
 
 - not reported (year unrecorded). 10.1007_s11051-010-0042-z. [10.1007/s11051-010-0042-z](https://doi.org/10.1007/s11051-010-0042-z). Review scope remains stated in the linked website records.
 
@@ -2218,6 +2218,8 @@ Dataset **0.41.2** · **3613 primary source groups** · release `tanjin-x-releas
 - M. Larsson, D. Wallin, and H. Q. Xua (2008). A highly tunable lateral quantum dot realized in InGaAs/InP by an etching technique. [10.1063/1.2905239](https://doi.org/10.1063/1.2905239). Review scope remains stated in the linked website records.
 
 - Juan Yan; Mei Hu; Di Li; Yao He; Rui Zhao; Xingyu Jiang; Shiping Song; Lianhui Wang; Chunhai Fan (2008). A nano- and micro- integrated protein chip based on quantum dot probes and a microfluidic network. [10.1007/s12274-008-8052-1](https://doi.org/10.1007/s12274-008-8052-1). Review scope remains stated in the linked website records.
+
+- Maria Jose Ruedas-Rama; Elizabeth A. H. Hall (2008). A quantum dot–lucigenin probe for Cl−. [10.1039/b801507d](https://doi.org/10.1039/b801507d). Review scope remains stated in the linked website records.
 
 - GANHUA LU, MING LIU, KEHAN YU, and JUNHONG CHEN (2008). Absorption Properties of Hybrid SnO2 Nanocrystal-Carbon Nanotube Structures. [10.1007/s11664-008-0500-x](https://doi.org/10.1007/s11664-008-0500-x). Review scope remains stated in the linked website records.
 
@@ -5613,6 +5615,8 @@ Dataset **0.41.2** · **3613 primary source groups** · release `tanjin-x-releas
 
 - Evert Dhaene; Jonas Billet; Ellie Bennett; Isabel Van Driessche; Jonathan De Roo (2019). The Trouble with ODE: Polymerization during Nanocrystal Synthesis. [10.1021/acs.nanolett.9b03088](https://doi.org/10.1021/acs.nanolett.9b03088). Review scope remains stated in the linked website records.
 
+- Jian-Wen Shi; Diankun Sun; Yajun Zou; Dandan Ma; Chi He; Xin Ji; Chunming Niu (2019). Trap-level-tunable Se doped CdS quantum dots with excellent hydrogen evolution performance without co-catalyst. [10.1016/j.cej.2019.01.147](https://doi.org/10.1016/j.cej.2019.01.147). Review scope remains stated in the linked website records.
+
 - Yuting Cai; Haoran Wang; Ye Li; Le Wang; Ying Lv; Xuyong Yang; Rong-Jun Xie (2019). Trimethylsilyl Iodine-Mediated Synthesis of Highly Bright Red-Emitting CsPbI3 Perovskite Quantum Dots with Significantly Improved Stability. [10.1021/acs.chemmater.8b04049](https://doi.org/10.1021/acs.chemmater.8b04049). Review scope remains stated in the linked website records.
 
 - Xiaoli Xu; Haiping He; Zhishan Fang; Haoran Lou; Chen Lin; Lingxiang Chen; Zhizhen Ye (2019). Ultrasonication-Assisted Ambient-Air Synthesis of Monodispersed Blue-Emitting CsPbBr3 Quantum Dots for White Light Emission. [10.1021/acsanm.9b01315](https://doi.org/10.1021/acsanm.9b01315). Review scope remains stated in the linked website records.
@@ -6252,6 +6256,8 @@ Dataset **0.41.2** · **3613 primary source groups** · release `tanjin-x-releas
 - Dheeraj Kumar, Sweety Rani, Bhanu Nandan, and Rajiv K. Srivastava (2022). Nonpolar Graphene Quantum Dot-Based Hydrophobic Coating from Microwave-Assisted Treatment of Styrofoam Waste. [10.1021/acssuschemeng.1c08002](https://doi.org/10.1021/acssuschemeng.1c08002). Review scope remains stated in the linked website records.
 
 - Mahshid Hashemkhani; Marilena Loizidou; Alexander J. MacRobert; Havva Yagci Acar (2022). One-Step Aqueous Synthesis of Anionic and Cationic AgInS 2 Quantum Dots and Their Utility in Improving the Efficacy of ALA-Based Photodynamic Therapy. [10.1021/acs.inorgchem.1c03298](https://doi.org/10.1021/acs.inorgchem.1c03298). Review scope remains stated in the linked website records.
+
+- Ding Jiang; Meng Wei; Xiaojiao Du; Ming Qin; Xueling Shan; Zhidong Chen (2022). One-pot synthesis of ZnO quantum dots/N-doped Ti3C2 MXene: Tunable nitrogen-doping properties and efficient electrochemiluminescence sensing. [10.1016/j.cej.2021.132771](https://doi.org/10.1016/j.cej.2021.132771). Review scope remains stated in the linked website records.
 
 - Sohel Das; Subhankar Paul (2022). Optimized one‐pot synthesis of CdSe quantum dot capped with 3‐mercaptopropionic acid as an efficient fluorescent probe for selective detection of Hg (II). [10.1111/wej.12785](https://doi.org/10.1111/wej.12785). Review scope remains stated in the linked website records.
 

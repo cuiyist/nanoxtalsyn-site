@@ -4,18 +4,18 @@
   "summary": {
     "candidate_groups_without_local_documents": 394,
     "local_document_files_indexed": 7373,
-    "local_paper_groups_indexed": 6603,
+    "local_paper_groups_indexed": 6604,
     "paper_candidate_groups_total": 4570,
     "unique_document_content_hashes": 6857,
     "historical_augmented_library_groups": 4214,
     "frozen_intake_local_paper_groups": 4176,
-    "curated_library_additions": 2427,
-    "canonical_records": 7882,
-    "reviewed_literature_records": 7782,
-    "reviewed_literature_source_groups": 3612,
+    "curated_library_additions": 2428,
+    "canonical_records": 7885,
+    "reviewed_literature_records": 7785,
+    "reviewed_literature_source_groups": 3615,
     "published_benchmark_rows": 100,
     "published_benchmark_source_groups": 1,
-    "total_canonical_source_groups": 3613,
+    "total_canonical_source_groups": 3616,
     "formal_full_main_and_matched_si_reviews": 41,
     "formal_full_review_pages": 793,
     "formal_full_main_reviews_si_unverified": 104,
@@ -27,38 +27,38 @@
     "legacy_main_article_reviews_si_unverified": 2,
     "legacy_main_pages_inspected": 13,
     "selected_recipe_figure_review_sources": 93,
-    "local_groups_without_canonical_records": 2990,
-    "synthesis_route_variant_records": 6053,
+    "local_groups_without_canonical_records": 2988,
+    "synthesis_route_variant_records": 6056,
     "contextual_control_variant_records": 108,
     "shared_preparation_workup_characterization_assay_procedures": 1018,
-    "nonprocedure_literature_records": 6764,
+    "nonprocedure_literature_records": 6767,
     "literature_record_type_counts": {
       "experiment": 45,
-      "literature_protocol": 5852,
+      "literature_protocol": 5855,
       "observation": 565,
       "procedure": 1018,
       "protocol_variant": 302
     },
     "canonical_record_type_counts": {
       "experiment": 145,
-      "literature_protocol": 5852,
+      "literature_protocol": 5855,
       "observation": 565,
       "procedure": 1018,
       "protocol_variant": 302
     },
-    "literature_recipe_family_ids": 5293,
-    "primary_synthesis_recipe_family_ids": 5231,
-    "public_material_hubs": 1602,
-    "direct_synthesis_target_systems": 1428,
+    "literature_recipe_family_ids": 5296,
+    "primary_synthesis_recipe_family_ids": 5234,
+    "public_material_hubs": 1604,
+    "direct_synthesis_target_systems": 1430,
     "component_only_hubs": 174,
-    "all_nonprocedure_literature_product_identity_categories_including_controls": 1534,
+    "all_nonprocedure_literature_product_identity_categories_including_controls": 1536,
     "independent_experiment_count": null,
     "full_corpus_distinct_synthesized_material_count": null,
     "full_corpus_recipe_count": null,
     "verified_exact_structure_recipe_pairs": 0,
     "exact_coordinate_training_ready_records": 0,
     "contextual_observation_records": 565,
-    "recipe_or_control_literature_records": 6161,
+    "recipe_or_control_literature_records": 6164,
     "contextual_observation_family_ids": 118,
     "source_checked_synthesis_structure_rows": 864,
     "source_groups_with_synthesis_structure_rows": 193,
@@ -380,6 +380,7 @@
       "CdS/polyurethane",
       "CdS0.34Se0.66",
       "CdS0.75Se0.25",
+      "CdS0.9Se0.1",
       "CdS1-xSex",
       "CdS1−xSex",
       "CdS:Mn/ZnS",
@@ -1417,6 +1418,7 @@
       "ZnO-PbS",
       "ZnO/CsPbBr3",
       "ZnO/MgO",
+      "ZnO/N-Ti3C2",
       "ZnO/PbS",
       "ZnO:Al",
       "ZnO:As",
@@ -87065,6 +87067,82 @@
       ],
       "record_urls": {
         "jiang2016-c6ra22858e-rgo-inp-qd-hybrids-1": "records/jiang2016-c6ra22858e-rgo-inp-qd-hybrids-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "jiang2022-j-cej-2021-132771",
+      "paper_id": "jiang2022-j-cej-2021-132771",
+      "doi": "10.1016/j.cej.2021.132771",
+      "url": "https://doi.org/10.1016/j.cej.2021.132771",
+      "title": "One-pot synthesis of ZnO quantum dots/N-doped Ti3C2 MXene: Tunable nitrogen-doping properties and efficient electrochemiluminescence sensing",
+      "year": 2022,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 10,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/jiang2022-j-cej-2021-132771-zno-n-ti3c2-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "jiang2022-j-cej-2021-132771-zno-n-ti3c2-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 0,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "jiang2022-j-cej-2021-132771-zno-n-ti3c2-1"
+      ],
+      "direct_route_material_systems": [
+        "ZnO/N-Ti3C2"
+      ],
+      "record_urls": {
+        "jiang2022-j-cej-2021-132771-zno-n-ti3c2-1": "records/jiang2022-j-cej-2021-132771-zno-n-ti3c2-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -175153,6 +175231,84 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "ruedas-rama2008-b801507d",
+      "paper_id": "ruedas-rama2008-b801507d",
+      "doi": "10.1039/b801507d",
+      "url": "https://doi.org/10.1039/b801507d",
+      "title": "A quantum dot–lucigenin probe for Cl−",
+      "year": 2008,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 11,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/ruedas-rama2008-b801507d-qd620mpalucigenin-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "ruedas-rama2008-b801507d-qd620mpalucigenin-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 2,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "ruedas-rama2008-b801507d-qd620mpalucigenin-1"
+      ],
+      "direct_route_material_systems": [
+        "CdSe-ZnS"
+      ],
+      "record_urls": {
+        "ruedas-rama2008-b801507d-qd620mpalucigenin-1": "records/ruedas-rama2008-b801507d-qd620mpalucigenin-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "ruiyi2022-j-saa-2022-121028",
       "paper_id": "ruiyi2022-j-saa-2022-121028",
       "doi": "10.1016/j.saa.2022.121028",
@@ -186355,6 +186511,80 @@
         "shi2012-ac2033968-cds-carbon-paper-phosphate-buffer": "records/shi2012-ac2033968-cds-carbon-paper-phosphate-buffer.html"
       },
       "source_checked_synthesis_structure_rows": 6
+    },
+    {
+      "source_group": "shi2019-j-cej-2019-01-147",
+      "paper_id": "shi2019-j-cej-2019-01-147",
+      "doi": "10.1016/j.cej.2019.01.147",
+      "url": "https://doi.org/10.1016/j.cej.2019.01.147",
+      "title": "Trap-level-tunable Se doped CdS quantum dots with excellent hydrogen evolution performance without co-catalyst",
+      "year": 2019,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 9,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/shi2019-j-cej-2019-01-147-cds0-9se0-1-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "shi2019-j-cej-2019-01-147-cds0-9se0-1-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 2,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "shi2019-j-cej-2019-01-147-cds0-9se0-1-1"
+      ],
+      "direct_route_material_systems": [
+        "CdS0.9Se0.1"
+      ],
+      "record_urls": {
+        "shi2019-j-cej-2019-01-147-cds0-9se0-1-1": "records/shi2019-j-cej-2019-01-147-cds0-9se0-1-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
     },
     {
       "source_group": "shi2021-acs-inorgchem-1c02931",
@@ -277575,6 +277805,42 @@
       ]
     },
     {
+      "material_system": "CdS0.9Se0.1",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "shi2019-j-cej-2019-01-147-cds0-9se0-1-1"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "cds0-9se0-1-20b31c",
+      "material_hub_url": "material.html?id=cds0-9se0-1-20b31c",
+      "source_groups": [
+        "shi2019-j-cej-2019-01-147"
+      ],
+      "source_links": [
+        {
+          "source_group": "shi2019-j-cej-2019-01-147",
+          "doi": "10.1016/j.cej.2019.01.147",
+          "url": "https://doi.org/10.1016/j.cej.2019.01.147",
+          "title": "Trap-level-tunable Se doped CdS quantum dots with excellent hydrogen evolution performance without co-catalyst"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "shi2019-j-cej-2019-01-147-cds0-9se0-1-1"
+      ]
+    },
+    {
       "material_system": "CdS1-xSex",
       "notes": [],
       "direct_synthesis_route_variant_count": 2,
@@ -278377,8 +278643,8 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 859,
-      "component_route_contribution_count": 420,
+      "public_hub_route_contributions": 860,
+      "component_route_contribution_count": 421,
       "component_route_record_ids": [
         "a2021-j-cap-2021-07-001-cdse-zns-qds-1",
         "achermann2003-jp036497r-topo-top-capped-cdse-zns-core-shell-nqds-2",
@@ -278690,6 +278956,7 @@
         "roventa2006-pssc-200564694-cdse-zn-s-se-quantum-dot-stacks-sample-b-2",
         "roventa2006-pssc-200564694-cdse-zn-s-se-quantum-dot-stacks-sample-c-3",
         "roventa2006-pssc-200564694-cdse-zn-s-se-quantum-dot-stacks-sample-d-4",
+        "ruedas-rama2008-b801507d-qd620mpalucigenin-1",
         "sabah2020-acs-jpcc-9b11656-cdse-cds-zns-coremulti-shell-quantum-dot-1",
         "sallen2009-physrevb-80-085310-cdse-quantum-dot-embedded-in-a-znse-nano-1",
         "samanta2012-la300515a-cdte-cdse-zns-2",
@@ -279212,6 +279479,7 @@
         "roventa2006-pssc-200564694",
         "rowland2015-nmat4231",
         "roy2016-acs-jpcc-5b10051",
+        "ruedas-rama2008-b801507d",
         "sabah2020-acs-jpcc-9b11656",
         "salant2010-nn1018208",
         "sallen2009-physrevb-80-085310",
@@ -281796,6 +282064,12 @@
           "title": "Spectral and Temporal Optical Behavior of Blue-, Green-, Orange-, and Red-Emitting CdSe-Based Core/Gradient Alloy Shell/Shell Quantum Dots: Ensemble and Single-Particle Investigation Results"
         },
         {
+          "source_group": "ruedas-rama2008-b801507d",
+          "doi": "10.1039/b801507d",
+          "url": "https://doi.org/10.1039/b801507d",
+          "title": "A quantum dot–lucigenin probe for Cl−"
+        },
+        {
           "source_group": "sabah2020-acs-jpcc-9b11656",
           "doi": "10.1021/acs.jpcc.9b11656",
           "url": "https://doi.org/10.1021/acs.jpcc.9b11656",
@@ -283470,7 +283744,7 @@
     {
       "material_system": "CdSe-ZnS",
       "notes": [],
-      "direct_synthesis_route_variant_count": 14,
+      "direct_synthesis_route_variant_count": 15,
       "direct_route_record_ids": [
         "al2007-la701012j-qdps-colloids-4-m-540-nm-1",
         "al2007-la701012j-qdps-colloids-5-m-590-nm-2",
@@ -283478,6 +283752,7 @@
         "breus2007-jp075848p-cdse-zns-core-shell-quantum-dots-1",
         "huang2011-bm200889k-cdse-zns-core-shell-qds-1",
         "jie2011-dendrimer-qd-ac200383z-qd-synthesis",
+        "ruedas-rama2008-b801507d-qd620mpalucigenin-1",
         "uyeda2005-ja044031w-cdse-zns-core-shell-qds-capped-with-dhla-1",
         "uyeda2005-ja044031w-cdse-zns-core-shell-qds-capped-with-dhla-2",
         "yang2013-smll-201301199-cdse-zns-core-shell-qds-1",
@@ -283495,7 +283770,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 14,
+      "public_hub_route_contributions": 15,
       "component_route_contribution_count": 0,
       "component_route_record_ids": [],
       "primary_reviewed_source_count": 1,
@@ -283506,6 +283781,7 @@
         "breus2007-jp075848p",
         "huang2011-bm200889k",
         "jie2011-dendrimer-qd-ac200383z",
+        "ruedas-rama2008-b801507d",
         "uyeda2005-ja044031w",
         "yang2013-smll-201301199",
         "yang2014-am503580j",
@@ -283538,6 +283814,12 @@
           "doi": "10.1021/ac200383z",
           "url": "https://doi.org/10.1021/ac200383z",
           "title": "Versatile Electrochemiluminescence Assays for Cancer Cells Based on Dendrimer/CdSe-ZnS-Quantum Dot Nanoclusters"
+        },
+        {
+          "source_group": "ruedas-rama2008-b801507d",
+          "doi": "10.1039/b801507d",
+          "url": "https://doi.org/10.1039/b801507d",
+          "title": "A quantum dot–lucigenin probe for Cl−"
         },
         {
           "source_group": "uyeda2005-ja044031w",
@@ -283589,6 +283871,7 @@
         "breus2007-jp075848p-cdse-zns-core-shell-quantum-dots-1",
         "huang2011-bm200889k-cdse-zns-core-shell-qds-1",
         "jie2011-dendrimer-qd-ac200383z",
+        "ruedas-rama2008-b801507d-qd620mpalucigenin-1",
         "uyeda2005-ja044031w-cdse-zns-core-shell-qds-capped-with-dhla-1",
         "uyeda2005-ja044031w-cdse-zns-core-shell-qds-capped-with-dhla-2",
         "yang2013-smll-201301199-cdse-zns-core-shell-qds-1",
@@ -328277,9 +328560,10 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": true,
-      "public_hub_route_contributions": 3,
-      "component_route_contribution_count": 3,
+      "public_hub_route_contributions": 4,
+      "component_route_contribution_count": 4,
       "component_route_record_ids": [
+        "jiang2022-j-cej-2021-132771-zno-n-ti3c2-1",
         "perera2026-acsomega-5c12972-cunc-single-atom-catalyst-l2-aw-1",
         "xue2019-acsaelm-9b00460-n-gqd-cspbbr3-composite-1",
         "zou2018-acs-jpcc-8b01206-n-cdse-qds-1"
@@ -328288,11 +328572,18 @@
       "material_hub_id": "n-8ce86a",
       "material_hub_url": "material.html?id=n-8ce86a",
       "source_groups": [
+        "jiang2022-j-cej-2021-132771",
         "perera2026-acsomega-5c12972",
         "xue2019-acsaelm-9b00460",
         "zou2018-acs-jpcc-8b01206"
       ],
       "source_links": [
+        {
+          "source_group": "jiang2022-j-cej-2021-132771",
+          "doi": "10.1016/j.cej.2021.132771",
+          "url": "https://doi.org/10.1016/j.cej.2021.132771",
+          "title": "One-pot synthesis of ZnO quantum dots/N-doped Ti3C2 MXene: Tunable nitrogen-doping properties and efficient electrochemiluminescence sensing"
+        },
         {
           "source_group": "perera2026-acsomega-5c12972",
           "doi": "10.1021/acsomega.5c12972",
@@ -347149,9 +347440,11 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 5,
-      "component_route_contribution_count": 0,
-      "component_route_record_ids": [],
+      "public_hub_route_contributions": 6,
+      "component_route_contribution_count": 1,
+      "component_route_record_ids": [
+        "jiang2022-j-cej-2021-132771-zno-n-ti3c2-1"
+      ],
       "primary_reviewed_source_count": 0,
       "material_hub_id": "ti3c2-7b938f",
       "material_hub_url": "material.html?id=ti3c2-7b938f",
@@ -347160,6 +347453,7 @@
         "alijani2021-acsnano-1c03428",
         "bera2026-acsanm-6c00268",
         "chen2025-acsanm-4c07332",
+        "jiang2022-j-cej-2021-132771",
         "wan2022-acsanm-2c02699"
       ],
       "source_links": [
@@ -347186,6 +347480,12 @@
           "doi": "10.1021/acsanm.4c07332",
           "url": "https://doi.org/10.1021/acsanm.4c07332",
           "title": "Ratio Fluorescence Detection of Salicylic Acid Based on Ti3C2 Quantum Dots"
+        },
+        {
+          "source_group": "jiang2022-j-cej-2021-132771",
+          "doi": "10.1016/j.cej.2021.132771",
+          "url": "https://doi.org/10.1016/j.cej.2021.132771",
+          "title": "One-pot synthesis of ZnO quantum dots/N-doped Ti3C2 MXene: Tunable nitrogen-doping properties and efficient electrochemiluminescence sensing"
         },
         {
           "source_group": "wan2022-acsanm-2c02699",
@@ -352540,8 +352840,8 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 129,
-      "component_route_contribution_count": 12,
+      "public_hub_route_contributions": 130,
+      "component_route_contribution_count": 13,
       "component_route_record_ids": [
         "aldeek2009-jp905695f-cdte-cds-zno-mpa-qds-zn-cd-0-8-1",
         "borhade2012-s11164-012-0693-8-5-fe-zno-1",
@@ -352549,6 +352849,7 @@
         "hassan2019-j-materresbull-2019-110588-zno-cds-nc-4",
         "hassan2019-j-materresbull-2019-110588-zno-pbs-nc-2",
         "j-jcat-2016-11-028-cqds-zno-ga-zno-composite-nanorod-array-1",
+        "jiang2022-j-cej-2021-132771-zno-n-ti3c2-1",
         "lee2011-jp205844r-cdse-cds-zno-nw-1",
         "park2023-acs-inorgchem-3c00161-inp-zno-qds-1",
         "rai2014-s10854-014-1954-7-ceo2-zno-nrs-1",
@@ -352588,6 +352889,7 @@
         "j-jcat-2016-11-028",
         "jang2024-mi15111297",
         "jasieniak2011-nl201282v",
+        "jiang2022-j-cej-2021-132771",
         "kahraman2024-acs-jpclett-3c03519",
         "kameyama2014-jp408360j",
         "kathirgamanathan2018-c8ra08136k",
@@ -352829,6 +353131,12 @@
           "doi": "10.1021/nl201282v",
           "url": "https://doi.org/10.1021/nl201282v",
           "title": "Solution-Processed Sintered Nanocrystal Solar Cells via Layer-by-Layer Assembly"
+        },
+        {
+          "source_group": "jiang2022-j-cej-2021-132771",
+          "doi": "10.1016/j.cej.2021.132771",
+          "url": "https://doi.org/10.1016/j.cej.2021.132771",
+          "title": "One-pot synthesis of ZnO quantum dots/N-doped Ti3C2 MXene: Tunable nitrogen-doping properties and efficient electrochemiluminescence sensing"
         },
         {
           "source_group": "kahraman2024-acs-jpclett-3c03519",
@@ -353559,6 +353867,42 @@
       ]
     },
     {
+      "material_system": "ZnO/N-Ti3C2",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "jiang2022-j-cej-2021-132771-zno-n-ti3c2-1"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "zno-n-ti3c2-241628",
+      "material_hub_url": "material.html?id=zno-n-ti3c2-241628",
+      "source_groups": [
+        "jiang2022-j-cej-2021-132771"
+      ],
+      "source_links": [
+        {
+          "source_group": "jiang2022-j-cej-2021-132771",
+          "doi": "10.1016/j.cej.2021.132771",
+          "url": "https://doi.org/10.1016/j.cej.2021.132771",
+          "title": "One-pot synthesis of ZnO quantum dots/N-doped Ti3C2 MXene: Tunable nitrogen-doping properties and efficient electrochemiluminescence sensing"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "jiang2022-j-cej-2021-132771-zno-n-ti3c2-1"
+      ]
+    },
+    {
       "material_system": "ZnO/PbS",
       "notes": [],
       "direct_synthesis_route_variant_count": 3,
@@ -354034,8 +354378,8 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 453,
-      "component_route_contribution_count": 412,
+      "public_hub_route_contributions": 454,
+      "component_route_contribution_count": 413,
       "component_route_record_ids": [
         "1-1863445-cds-zns-nc-silica-composite-film-1",
         "a2021-j-cap-2021-07-001-cdse-zns-qds-1",
@@ -354322,6 +354666,7 @@
         "rodriguez-viejo1997-1-119043-cdse-zns-quantum-dot-composites-33-a-dia-1",
         "rodriguez-viejo1997-1-119043-cdse-zns-quantum-dot-composites-42-a-dia-2",
         "roullier2008-cm801423r-fe2o3-qd605-hybrid-micelles-1",
+        "ruedas-rama2008-b801507d-qd620mpalucigenin-1",
         "ryu2009-cm803084p-inp-zns-core-shell-quantum-dots-1",
         "sabah2020-acs-jpcc-9b11656-cdse-cds-zns-coremulti-shell-quantum-dot-1",
         "samanta2012-la300515a-cdte-cds-zns-1",
@@ -354689,6 +355034,7 @@
         "rivaux2022-acs-jpcc-2c06849",
         "rodriguez-viejo1997-1-119043",
         "roullier2008-cm801423r",
+        "ruedas-rama2008-b801507d",
         "ryu2009-cm803084p",
         "sabah2020-acs-jpcc-9b11656",
         "samanta2012-la300515a",
@@ -356199,6 +356545,12 @@
           "doi": "10.1021/cm801423r",
           "url": "https://doi.org/10.1021/cm801423r",
           "title": "Small Bioactivated Magnetic Quantum Dot Micelles"
+        },
+        {
+          "source_group": "ruedas-rama2008-b801507d",
+          "doi": "10.1039/b801507d",
+          "url": "https://doi.org/10.1039/b801507d",
+          "title": "A quantum dot–lucigenin probe for Cl−"
         },
         {
           "source_group": "ryu2009-cm803084p",
@@ -362552,8 +362904,8 @@
   "provenance": {
     "mode": "deterministic_build_output",
     "baseline_inventory_sha256": "50722472316cf532ff12b4fc765bb80a658661d69172adec6e4439936b2221e8",
-    "reviewed_evidence_sha256": "ef44b98ebadd3395bca2555558d43d2b56e5bb6dc3939ef3df77f9728151a4e6",
-    "record_ids_sha256": "0db397631753f0be63efc9395263e192e11c32c2628aa8db69a99ef13e3027f0",
+    "reviewed_evidence_sha256": "5ec99d0b4bf8fa7d9fbe00b2ab6b69de8df2d9f97a52d8aac7f19a87c8e35c21",
+    "record_ids_sha256": "f372279ef0acfba71a2a4b342fd97b1fd1a5a95a470171c08ce9e449395151be",
     "generated_dataset_version_observed": "0.41.2",
     "publication_verification": "Separate live deployment receipt; generation alone grants no publication credit."
   }

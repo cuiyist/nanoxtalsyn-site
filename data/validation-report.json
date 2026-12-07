@@ -1,12 +1,12 @@
 {
   "status": "passed",
   "dataset_version": "0.41.2",
-  "records": 7882,
-  "recipe_records": 6299,
+  "records": 7885,
+  "recipe_records": 6302,
   "shared_procedures": 1018,
   "independent_experiment_count": null,
-  "source_groups": 3613,
-  "families": 1595,
+  "source_groups": 3616,
+  "families": 1597,
   "eligible_by_task": {
     "precursor_selection": 97,
     "partial_protocol": 139,
@@ -31,7 +31,7 @@
     "PbS benchmark rows are published numeric experiments, not individually reviewed complete protocols. The baseline is evaluated separately within that study.",
     "Five selected PbS failure rows are retained as evidence with null continuous targets."
   ],
-  "curated_recipes": 6199,
+  "curated_recipes": 6202,
   "contextual_observation_records": 565,
   "published_benchmark_rows": 100,
   "structure_recipe_coverage": {
@@ -53,12 +53,12 @@
     },
     "ready_record_ids": [],
     "exclusion_reason_record_counts": {
-      "audited_task_profile_missing": 7882,
+      "audited_task_profile_missing": 7885,
       "explicit_sample_recipe_link_missing": 21,
       "measured_label_not_approved": 38,
-      "no_sample_coordinate_asset": 7822,
-      "source_review_required": 4997,
-      "task_not_requested": 7857
+      "no_sample_coordinate_asset": 7825,
+      "source_review_required": 5000,
+      "task_not_requested": 7860
     }
   },
   "structure_outcome_coverage": {
@@ -74,7 +74,7 @@
   },
   "reader_collection": {
     "schema_version": "mattersyn.reader-collection/1",
-    "material_families": 1428,
+    "material_families": 1430,
     "material_family_definition": "Distinct directly synthesized material systems; component-only cross-links excluded.",
     "material_systems": [
       "(4-FPEA)4AgBiI8",
@@ -368,6 +368,7 @@
       "CdS/polyurethane",
       "CdS0.34Se0.66",
       "CdS0.75Se0.25",
+      "CdS0.9Se0.1",
       "CdS1-xSex",
       "CdS1−xSex",
       "CdS:Mn/ZnS",
@@ -1405,6 +1406,7 @@
       "ZnO-PbS",
       "ZnO/CsPbBr3",
       "ZnO/MgO",
+      "ZnO/N-Ti3C2",
       "ZnO/PbS",
       "ZnO:Al",
       "ZnO:As",
@@ -1506,12 +1508,12 @@
       "γ-Fe2O3/HgS",
       "γ-Fe2O3/ZnS"
     ],
-    "contributing_papers": 3613,
+    "contributing_papers": 3616,
     "source_coverage": {
-      "total_contributing_papers": 3613,
+      "total_contributing_papers": 3616,
       "reviewed_contributing_papers": 244,
       "audited_contributing_papers": 244,
-      "machine_extracted_contributing_papers": 3369,
+      "machine_extracted_contributing_papers": 3372,
       "audited_primary_dois": [
         "10.1002/1521-4095(20021002)14:19<1405::aid-adma1405>3.0.co;2-b",
         "10.1002/adfm.200500603",
@@ -2201,7 +2203,9 @@
         "10.1016/j.cap.2019.05.016",
         "10.1016/j.cap.2021.07.001",
         "10.1016/j.carbon.2018.01.070",
+        "10.1016/j.cej.2019.01.147",
         "10.1016/j.cej.2020.124525",
+        "10.1016/j.cej.2021.132771",
         "10.1016/j.cej.2024.150840",
         "10.1016/j.cej.2024.155999",
         "10.1016/j.cej.2024.158969",
@@ -4151,6 +4155,7 @@
         "10.1039/b708269j",
         "10.1039/b718730k",
         "10.1039/b800028j",
+        "10.1039/b801507d",
         "10.1039/b815034f",
         "10.1039/b817000b",
         "10.1039/b818825d",
@@ -5131,14 +5136,14 @@
       ],
       "count_definition": "Distinct primary sources represented in regular material pages, separated by review status. Each paper counts once regardless of variants; supporting citations do not add papers. Source-extracted contributions are not independently audited or training eligible."
     },
-    "synthesis_structure_pairs": 5761,
+    "synthesis_structure_pairs": 5764,
     "audited_synthesis_structure_pairs": 864,
-    "source_extracted_record_pairs": 4897,
+    "source_extracted_record_pairs": 4900,
     "more_comprehensive_pairs": 6,
-    "partial_pairs": 5755,
+    "partial_pairs": 5758,
     "count_definition": "Audited recipe/sample rows retain their existing definition and identifiers. The display also includes one row per additional source-linked record, including supporting and assembly records. Missing product or structural details remain blank. Multiple measurements do not add rows. This display count does not grant training eligibility or establish independent physical batches.",
     "documentation_rubric": "More comprehensive means at least two source-backed quantified synthesis inputs, two source-located operations, reported temperature and duration, sample-linked phase, morphology and dimensions, and an available reference unit cell. Partial pairs lack one or more of these categories. Neither category implies a complete laboratory SOP or training readiness.",
-    "all_records": 7882,
+    "all_records": 7885,
     "experimental_series_rows": 100
   },
   "queue_count": 37,
@@ -5147,21 +5152,21 @@
     "schema": "nanoxtalsyn-record-export/1",
     "download_name": "records.jsonl",
     "encoding": "utf-8",
-    "record_count": 7882,
-    "bytes": 122296612,
-    "sha256": "f471d660229d481a193e2decf33b63290e1dfa42ca32d29e38a47ac8a0bbaf68",
+    "record_count": 7885,
+    "bytes": 122342546,
+    "sha256": "94f5aeb72999be3191c4a033cf421d1144e436f99cf0851747ec672505af8428",
     "parts": [
       {
         "path": "records.part0001.jsonl",
-        "bytes": 83879361,
-        "record_count": 5175,
-        "sha256": "0c328e82a5441b47a00481b790304fc298bacb88500ca7437d14736aa1de5f85"
+        "bytes": 83883908,
+        "record_count": 5174,
+        "sha256": "5c13b9b2da961ac6c8794890ade82e3f0d127f8f9e39b0b7aca87716c86ba529"
       },
       {
         "path": "records.part0002.jsonl",
-        "bytes": 38417251,
-        "record_count": 2707,
-        "sha256": "20dc666c93038aafda9be849e1eec346ac10e783b8d01a25571f473f00bd3486"
+        "bytes": 38458638,
+        "record_count": 2711,
+        "sha256": "e89dfc1ab971544aaf77c7311c1d5bf65f0e54ca1a74ef4ed368a136892ec7d9"
       }
     ]
   }
