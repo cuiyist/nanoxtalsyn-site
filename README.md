@@ -9,7 +9,7 @@ NanoXtalSyn organizes source-attributed synthesis, characterization and property
 <!-- mattersyn-generated-references:start -->
 ## Papers used in the published website
 
-Dataset **0.41.2** · **3616 primary source groups** · release `tanjin-x-release18`. Records are not independent experiments.
+Dataset **0.41.2** · **3619 primary source groups** · release `tanjin-x-release19`. Records are not independent experiments.
 
 - not reported (year unrecorded). 10.1007_s11051-010-0042-z. [10.1007/s11051-010-0042-z](https://doi.org/10.1007/s11051-010-0042-z). Review scope remains stated in the linked website records.
 
@@ -5433,6 +5433,8 @@ Dataset **0.41.2** · **3616 primary source groups** · release `tanjin-x-releas
 
 - Artur Feld; Agnes Weimer; Andreas Kornowski; Naomi Winckelmans; Jan-Philip Merkl; Hauke Kloust; Robert Zierold; Christian Schmidtke; Theo Schotten; Maria Riedner; Sara Bals; Horst Weller (2019). Chemistry of Shape-Controlled Iron Oxide Nanocrystal Formation. [10.1021/acsnano.8b05032](https://doi.org/10.1021/acsnano.8b05032). [Source review and scope](https://cuiyist.github.io/nanoxtalsyn-site/paper-review.html?id=feld2019).
 
+- Wen Yang; Yang Sun; Peizhi Yang; Xiaobo Chen (2019). CoS/Nanocarbon Composite as a Catalytic Counter Electrode for Improved Performance of Quantum Dot-Sensitized Solar Cells. [10.1155/2019/2710712](https://doi.org/10.1155/2019/2710712). Review scope remains stated in the linked website records.
+
 - Houman Bahmani Jalali; Sadra Sadeghi; Mehmet Sahin; Hande Ozturk; Cleva W. Ow-Yang; Sedat Nizamoglu (2019). Colloidal Aluminum Antimonide Quantum Dots. [10.1021/acs.chemmater.9b00905](https://doi.org/10.1021/acs.chemmater.9b00905). Review scope remains stated in the linked website records.
 
 - Zhongyang Zhang, Yu Wang, Yongheng Jiang, Yi Feng, Helin Wang, Tieqiang Zhang, Xingwei Zhuang, Jia Zhang, Yue Ma, Xiaoxue Xing, Siyao Yu, and William W Yu (2019). Colloidal PbSe quantum dot-filled liquid-core optical fiber for temperature sensing. [10.1088/2053-1591/ab167b](https://doi.org/10.1088/2053-1591/ab167b). Review scope remains stated in the linked website records.
@@ -5568,6 +5570,8 @@ Dataset **0.41.2** · **3616 primary source groups** · release `tanjin-x-releas
 - Bhagwati Sharma, Swati Tanwar, and Tapasi Sen (2019). One Pot Green Synthesis of Si Quantum Dots and Catalytic Au Nanoparticle−Si Quantum Dot Nanocomposite. [10.1021/acssuschemeng.8b05345](https://doi.org/10.1021/acssuschemeng.8b05345). Review scope remains stated in the linked website records.
 
 - Kollur Shiva Prasad; Govindaraju Shruthi; Chandan Shivamallu (2019). One-pot synthesis of aqueous carbon quantum dots using bibenzoimidazolyl derivative and their antitumor activity against breast cancer cell lines. [10.1016/j.inoche.2019.01.001](https://doi.org/10.1016/j.inoche.2019.01.001). Review scope remains stated in the linked website records.
+
+- E. V. Mostovshchikova; A. Ye. Yermakov; M. A. Uimin; A. S. Minin (2019). Optical Properties of a Nanocrystalline Co-Doped TiO2 after Various Treatments. [10.1134/s1063783419050202](https://doi.org/10.1134/s1063783419050202). Review scope remains stated in the linked website records.
 
 - Kuo-Yen Huang, Yi-Hsiang Luo, Hsin-Ming Cheng, Jau Tang, Jin-Hua Huang (2019). Performance Enhancement of CdS/CdSe Quantum Dot-Sensitized Solar Cells with (001)-Oriented Anatase TiO2 Nanosheets Photoanode. [10.1186/s11671-018-2842-5](https://doi.org/10.1186/s11671-018-2842-5). Review scope remains stated in the linked website records.
 
@@ -6428,6 +6432,8 @@ Dataset **0.41.2** · **3616 primary source groups** · release `tanjin-x-releas
 - Chao Pang; Yu-Hao Deng; Ezat Kheradmand; Nithin Poonkottil; Robin Petit; Lukas Elsinger; Christophe Detavernier; Pieter Geiregat; Zeger Hens; Dries Van Thourhout (2023). Integrated PbS Colloidal Quantum Dot Photodiodes on Silicon Nitride Waveguides. [10.1021/acsphotonics.3c00945](https://doi.org/10.1021/acsphotonics.3c00945). Review scope remains stated in the linked website records.
 
 - Marco Ruggieri; Elisabetta Colantoni; Eleonora Marconi; Andrea Fabbri; Paolo Branchini; Lorenzo Colace; Luca Tortora; Andrea De Iacovo (2023). Low-Voltage and Highly Sensitive PbS Quantum Dot Thin-Film X-ray Monitors. [10.1021/acsaelm.3c00986](https://doi.org/10.1021/acsaelm.3c00986). Review scope remains stated in the linked website records.
+
+- Subodhana Praballian Aswathy; Sadasivan Sasikala devi Vaisakh (2023). MPTS Modified ZnS-Mn2+ Quantum Dot Probes for Cu2+ Ions Fluorescent Sensing in Aqueous Solution. [10.1134/s1061934823020028](https://doi.org/10.1134/s1061934823020028). Review scope remains stated in the linked website records.
 
 - Jungang He; Xianchang Zhou; Ya Wang; Mohan Yuan; Hang Xia; Xiao Chen; You Ge; Xia Wang; Liang Gao; Jiang Tang (2023). Mid-infrared response of PbS colloidal quantum dot solids. [10.1039/d3tc01698f](https://doi.org/10.1039/d3tc01698f). Review scope remains stated in the linked website records.
 
