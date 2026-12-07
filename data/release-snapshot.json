@@ -1,12 +1,12 @@
 {
   "schema": "mattersyn-generated-release-metadata/1",
-  "release_id": "tanjin-x-release20",
-  "updated_at": "2026-12-07T07:15:59.474844+00:00",
-  "source_commit": "723a8330a129bd495ab9f92284cc38f80f04a68b",
-  "canonical_records": 7891,
-  "primary_sources": 3622,
-  "manifest_sha256": "ca64cb78237b83ba9016170b46e414088bbfbec5085f4ddb994cf28b39702bc2",
+  "release_id": "tanjin-x-release21",
+  "updated_at": "2026-12-07T10:09:49.096819+00:00",
+  "source_commit": "b183193a0461114ced3e0c1d94b59abac86a00ce",
+  "canonical_records": 7898,
+  "primary_sources": 3629,
+  "manifest_sha256": "8cafede2c0023472df8e6aae54e168a48334afae14bf11781ca9305d61c7c31a",
   "progress_public": false,
   "progress_sha256": null,
-  "bibliography_sha256": "df95a96bbbb1a20a27faaa9b43248a4961ba483fb607429c96392c3a81f3ceb5"
+  "bibliography_sha256": "e2b9eadd18a34050a0750fb959a74321fa9d16df245e956b6500a1db80ec2966"
 }

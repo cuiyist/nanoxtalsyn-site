@@ -1,6 +1,6 @@
 {
   "schema_version": "mattersyn.reader-collection/1",
-  "material_families": 1432,
+  "material_families": 1433,
   "material_family_definition": "Distinct directly synthesized material systems; component-only cross-links excluded.",
   "material_systems": [
     "(4-FPEA)4AgBiI8",
@@ -89,6 +89,7 @@
     "AgInTe2",
     "AgInTe2/ZnS",
     "AgInxGa1−xS2",
+    "AgMn:In2S3/ZnS",
     "AgPd",
     "AgSbSe2",
     "AgSePh",
@@ -1436,12 +1437,12 @@
     "γ-Fe2O3/HgS",
     "γ-Fe2O3/ZnS"
   ],
-  "contributing_papers": 3622,
+  "contributing_papers": 3629,
   "source_coverage": {
-    "total_contributing_papers": 3622,
+    "total_contributing_papers": 3629,
     "reviewed_contributing_papers": 244,
     "audited_contributing_papers": 244,
-    "machine_extracted_contributing_papers": 3378,
+    "machine_extracted_contributing_papers": 3385,
     "audited_primary_dois": [
       "10.1002/1521-4095(20021002)14:19<1405::aid-adma1405>3.0.co;2-b",
       "10.1002/adfm.200500603",
@@ -2123,6 +2124,8 @@
       "10.1007/s42250-025-01301-4",
       "10.1007/s43630-022-00256-6",
       "10.1007/s44371-025-00374-x",
+      "10.1016/j.actbio.2016.12.028",
+      "10.1016/j.apcatb.2017.09.028",
       "10.1016/j.apsusc.2010.10.092",
       "10.1016/j.apsusc.2010.11.082",
       "10.1016/j.apsusc.2024.160228",
@@ -2132,6 +2135,7 @@
       "10.1016/j.cap.2019.05.016",
       "10.1016/j.cap.2021.07.001",
       "10.1016/j.carbon.2018.01.070",
+      "10.1016/j.cej.2016.11.049",
       "10.1016/j.cej.2019.01.147",
       "10.1016/j.cej.2020.124525",
       "10.1016/j.cej.2021.132771",
@@ -2166,6 +2170,7 @@
       "10.1016/j.jcrysgro.2010.10.136",
       "10.1016/j.jcrysgro.2012.12.099",
       "10.1016/j.jcrysgro.2020.125652",
+      "10.1016/j.jelechem.2005.01.043",
       "10.1016/j.jelechem.2011.05.018",
       "10.1016/j.jiec.2025.04.043",
       "10.1016/j.jphotobiol.2017.10.020",
@@ -2179,6 +2184,7 @@
       "10.1016/j.materresbull.2019.110588",
       "10.1016/j.mseb.2009.10.033",
       "10.1016/j.mseb.2024.117417",
+      "10.1016/j.optmat.2007.06.001",
       "10.1016/j.orgel.2016.03.023",
       "10.1016/j.orgel.2018.05.037",
       "10.1016/j.physe.2006.08.013",
@@ -4980,6 +4986,7 @@
       "10.1246/cl.2006.1344",
       "10.1246/cl.2007.912",
       "10.1360/02wb0203",
+      "10.1557/adv.2020.254",
       "10.1557/jmr.1992.0973",
       "10.1557/jmr.1998.0355",
       "10.1557/jmr.1999.0015",
@@ -5005,6 +5012,7 @@
       "10.1557/jmr.2014.154",
       "10.1557/mrs2005.8",
       "10.1557/s0883769400052477",
+      "10.1557/s43578-022-00654-7",
       "10.1889/1.1833941",
       "10.2116/analsci.25.1409",
       "10.21203/rs.3.rs-1424634/v1",
@@ -5070,14 +5078,14 @@
     ],
     "count_definition": "Distinct primary sources represented in regular material pages, separated by review status. Each paper counts once regardless of variants; supporting citations do not add papers. Source-extracted contributions are not independently audited or training eligible."
   },
-  "synthesis_structure_pairs": 5770,
+  "synthesis_structure_pairs": 5777,
   "audited_synthesis_structure_pairs": 864,
-  "source_extracted_record_pairs": 4906,
+  "source_extracted_record_pairs": 4913,
   "more_comprehensive_pairs": 6,
-  "partial_pairs": 5764,
+  "partial_pairs": 5771,
   "count_definition": "Audited recipe/sample rows retain their existing definition and identifiers. The display also includes one row per additional source-linked record, including supporting and assembly records. Missing product or structural details remain blank. Multiple measurements do not add rows. This display count does not grant training eligibility or establish independent physical batches.",
   "documentation_rubric": "More comprehensive means at least two source-backed quantified synthesis inputs, two source-located operations, reported temperature and duration, sample-linked phase, morphology and dimensions, and an available reference unit cell. Partial pairs lack one or more of these categories. Neither category implies a complete laboratory SOP or training readiness.",
-  "all_records": 7891,
+  "all_records": 7898,
   "experimental_series_rows": 100,
   "pairs": [
     {
@@ -333407,6 +333415,111 @@
       }
     },
     {
+      "pair_row_id": "bera2008-j-optmat-2007-06-001-zno-quantum-dots-qdots-1::display",
+      "record_id": "bera2008-j-optmat-2007-06-001-zno-quantum-dots-qdots-1",
+      "record_page_path": "records/bera2008-j-optmat-2007-06-001-zno-quantum-dots-qdots-1.html",
+      "source_group": "bera2008-j-optmat-2007-06-001",
+      "title": "Debasis Bera; Lei Qian; Subir Sabui; Swadeshmukul Santra; Paul H. Holloway (2008): ZnO quantum dots (Qdots)",
+      "doi": "10.1016/j.optmat.2007.06.001",
+      "year": 2008,
+      "method": "Solvothermal",
+      "recipe_label": "Debasis Bera; Lei Qian; Subir Sabui; Swadeshmukul Santra; Paul H. Holloway (2008): ZnO quantum dots (Qdots)",
+      "sample_id": "bera2008-j-optmat-2007-06-001-zno-quantum-dots-qdots-1--product",
+      "source_sample_label": "ZnO quantum dots (Qdots)",
+      "composition": {
+        "value": "ZnO",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "bera2008-j-optmat-2007-06-001",
+            "locator": "Main PDF p.1"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "bera2008-j-optmat-2007-06-001",
+          "locator": "Main PDF p.2"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "sphere",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "bera2008-j-optmat-2007-06-001",
+                "locator": "Main PDF p.2"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [
+        {
+          "measurement_id": "bera2008-j-optmat-2007-06-001-zno-quantum-dots-qdots-1--size",
+          "property": "particle_size",
+          "descriptor_field": "morphology.dimensions",
+          "value": {
+            "value": 3.5,
+            "minimum": null,
+            "maximum": null,
+            "unit": "nm",
+            "status": "reported",
+            "approximate": false,
+            "qualifier": "",
+            "basis": "",
+            "raw_text": "3.5 nm",
+            "evidence": [
+              {
+                "source_id": "bera2008-j-optmat-2007-06-001",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "derivation": null
+          },
+          "technique": "not reported",
+          "conditions": "",
+          "evidence": [
+            {
+              "source_id": "bera2008-j-optmat-2007-06-001",
+              "locator": "Main PDF p.3"
+            }
+          ]
+        }
+      ],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": false,
+          "reported_phase": false,
+          "reported_morphology": true,
+          "reported_dimensions": true,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "quantified_recipe_and_ordered_conditions",
+          "reported_phase",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [],
+          "fields": [],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
       "pair_row_id": "bera2020-acs-jpcc-0c03947-cu3bis3-nanoplatelets-platelet-a-1::display",
       "record_id": "bera2020-acs-jpcc-0c03947-cu3bis3-nanoplatelets-platelet-a-1",
       "record_page_path": "records/bera2020-acs-jpcc-0c03947-cu3bis3-nanoplatelets-platelet-a-1.html",
@@ -416542,6 +416655,221 @@
         "quantified_input_evidence": {
           "material_ids": [],
           "fields": [],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
+      "pair_row_id": "dutta2022-s43578-022-00654-7-zn1xcoxo-x-0-04-1::display",
+      "record_id": "dutta2022-s43578-022-00654-7-zn1xcoxo-x-0-04-1",
+      "record_page_path": "records/dutta2022-s43578-022-00654-7-zn1xcoxo-x-0-04-1.html",
+      "source_group": "dutta2022-s43578-022-00654-7",
+      "title": "Arpita Dutta; Karabi Chatterjee; Shubhankar Mishra; Sudip K. Saha; Abu Jahid Akhtar (2022): Zn1−xCoxO (x = 0.04)",
+      "doi": "10.1557/s43578-022-00654-7",
+      "year": 2022,
+      "method": "Precipitation",
+      "recipe_label": "Arpita Dutta; Karabi Chatterjee; Shubhankar Mishra; Sudip K. Saha; Abu Jahid Akhtar (2022): Zn1−xCoxO (x = 0.04)",
+      "sample_id": "dutta2022-s43578-022-00654-7-zn1xcoxo-x-0-04-1--product",
+      "source_sample_label": "Zn1−xCoxO (x = 0.04)",
+      "composition": {
+        "value": "ZnO",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "dutta2022-s43578-022-00654-7",
+            "locator": "Main PDF p.2"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "dutta2022-s43578-022-00654-7",
+          "locator": "Main PDF p.7"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "value": "wurtzite",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "dutta2022-s43578-022-00654-7",
+                "locator": "Main PDF p.2"
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "sphere",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "dutta2022-s43578-022-00654-7",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [
+        {
+          "measurement_id": "dutta2022-s43578-022-00654-7-zn1xcoxo-x-0-04-1--size",
+          "property": "diameter",
+          "descriptor_field": "morphology.dimensions",
+          "value": {
+            "value": 6,
+            "minimum": null,
+            "maximum": null,
+            "unit": "nm",
+            "status": "reported",
+            "approximate": false,
+            "qualifier": "",
+            "basis": "",
+            "raw_text": "6 nm",
+            "evidence": [
+              {
+                "source_id": "dutta2022-s43578-022-00654-7",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "derivation": null
+          },
+          "technique": "TEM",
+          "conditions": "",
+          "evidence": [
+            {
+              "source_id": "dutta2022-s43578-022-00654-7",
+              "locator": "Main PDF p.3"
+            }
+          ]
+        }
+      ],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": true,
+          "reported_phase": true,
+          "reported_morphology": true,
+          "reported_dimensions": true,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "dutta2022-s43578-022-00654-7-zn1xcoxo-x-0-04-1--cobalt-chloride-hexahydrate",
+            "dutta2022-s43578-022-00654-7-zn1xcoxo-x-0-04-1--n-hexane",
+            "dutta2022-s43578-022-00654-7-zn1xcoxo-x-0-04-1--sodium-hydroxide",
+            "dutta2022-s43578-022-00654-7-zn1xcoxo-x-0-04-1--zinc-acetate-dihydrate"
+          ],
+          "fields": [
+            {
+              "material_id": "dutta2022-s43578-022-00654-7-zn1xcoxo-x-0-04-1--zinc-acetate-dihydrate",
+              "pointer": "/materials/0/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.1,
+                "minimum": null,
+                "maximum": null,
+                "unit": "M",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.1 M",
+                "evidence": [
+                  {
+                    "source_id": "dutta2022-s43578-022-00654-7",
+                    "locator": "Main PDF p.7"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "dutta2022-s43578-022-00654-7-zn1xcoxo-x-0-04-1--sodium-hydroxide",
+              "pointer": "/materials/1/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.5,
+                "minimum": null,
+                "maximum": null,
+                "unit": "M",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.5 M",
+                "evidence": [
+                  {
+                    "source_id": "dutta2022-s43578-022-00654-7",
+                    "locator": "Main PDF p.7"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "dutta2022-s43578-022-00654-7-zn1xcoxo-x-0-04-1--n-hexane",
+              "pointer": "/materials/3/quantities/volume",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 30,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mL",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "30 mL",
+                "evidence": [
+                  {
+                    "source_id": "dutta2022-s43578-022-00654-7",
+                    "locator": "Main PDF p.7"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "dutta2022-s43578-022-00654-7-zn1xcoxo-x-0-04-1--cobalt-chloride-hexahydrate",
+              "pointer": "/materials/4/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 9.2,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "9.2 mmol",
+                "evidence": [
+                  {
+                    "source_id": "dutta2022-s43578-022-00654-7",
+                    "locator": "Main PDF p.7"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
           "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
         },
         "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
@@ -560952,6 +561280,259 @@
       }
     },
     {
+      "pair_row_id": "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1::display",
+      "record_id": "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1",
+      "record_page_path": "records/lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1.html",
+      "source_group": "lai2017-j-actbio-2016-12-028",
+      "title": "Pei-Yu Lai; Chih-Ching Huang; Tzung-Han Chou; Keng-Liang Ou; Jia-Yaw Chang (2017): AgMn:In2S3/ZnS core/shell QDs",
+      "doi": "10.1016/j.actbio.2016.12.028",
+      "year": 2017,
+      "method": "Synthesis as described in the source",
+      "recipe_label": "Pei-Yu Lai; Chih-Ching Huang; Tzung-Han Chou; Keng-Liang Ou; Jia-Yaw Chang (2017): AgMn:In2S3/ZnS core/shell QDs",
+      "sample_id": "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--product",
+      "source_sample_label": "AgMn:In2S3/ZnS core/shell QDs",
+      "composition": {
+        "value": "AgMn:In2S3/ZnS",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "lai2017-j-actbio-2016-12-028",
+            "locator": "Main PDF p.1"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "lai2017-j-actbio-2016-12-028",
+          "locator": "Main PDF p.2"
+        }
+      ],
+      "product_structure_fields": [],
+      "structural_measurements": [],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": true,
+          "reported_phase": false,
+          "reported_morphology": false,
+          "reported_dimensions": false,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "reported_phase",
+          "reported_morphology",
+          "reported_dimensions",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--agno3",
+            "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--gsh",
+            "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--in-no3-3",
+            "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--mn-oac-2",
+            "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--na2s",
+            "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--sodium-citrate",
+            "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--sodium-thiosulfate",
+            "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--zn-oac-2"
+          ],
+          "fields": [
+            {
+              "material_id": "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--agno3",
+              "pointer": "/materials/0/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.01,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.01 mmol",
+                "evidence": [
+                  {
+                    "source_id": "lai2017-j-actbio-2016-12-028",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--mn-oac-2",
+              "pointer": "/materials/1/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.002,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.002 mmol",
+                "evidence": [
+                  {
+                    "source_id": "lai2017-j-actbio-2016-12-028",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--in-no3-3",
+              "pointer": "/materials/2/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.08,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.08 mmol",
+                "evidence": [
+                  {
+                    "source_id": "lai2017-j-actbio-2016-12-028",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--sodium-citrate",
+              "pointer": "/materials/3/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.14,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.14 mmol",
+                "evidence": [
+                  {
+                    "source_id": "lai2017-j-actbio-2016-12-028",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--gsh",
+              "pointer": "/materials/4/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.04,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.04 mmol",
+                "evidence": [
+                  {
+                    "source_id": "lai2017-j-actbio-2016-12-028",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--na2s",
+              "pointer": "/materials/5/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.16,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.16 mmol",
+                "evidence": [
+                  {
+                    "source_id": "lai2017-j-actbio-2016-12-028",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--zn-oac-2",
+              "pointer": "/materials/6/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.8,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.8 mmol",
+                "evidence": [
+                  {
+                    "source_id": "lai2017-j-actbio-2016-12-028",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "lai2017-j-actbio-2016-12-028-agmn-in2s3-zns-core-shell-qds-1--sodium-thiosulfate",
+              "pointer": "/materials/7/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 2.4,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "2.4 mmol",
+                "evidence": [
+                  {
+                    "source_id": "lai2017-j-actbio-2016-12-028",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
       "pair_row_id": "lai2022-acsanm-2c00732-cspbi3-pncs-1::display",
       "record_id": "lai2022-acsanm-2c00732-cspbi3-pncs-1",
       "record_page_path": "records/lai2022-acsanm-2c00732-cspbi3-pncs-1.html",
@@ -616484,6 +617065,190 @@
       }
     },
     {
+      "pair_row_id": "luo2018-j-apcatb-2017-09-028-cis-qds-bwo-1::display",
+      "record_id": "luo2018-j-apcatb-2017-09-028-cis-qds-bwo-1",
+      "record_page_path": "records/luo2018-j-apcatb-2017-09-028-cis-qds-bwo-1.html",
+      "source_group": "luo2018-j-apcatb-2017-09-028",
+      "title": "Sheng Luo; Jun Ke; Mengqian Yuan; Qi Zhang; Peng Xie; Lidan Deng; Shaobin Wang (2018): CIS-QDs/BWO",
+      "doi": "10.1016/j.apcatb.2017.09.028",
+      "year": 2018,
+      "method": "Solvothermal",
+      "recipe_label": "Sheng Luo; Jun Ke; Mengqian Yuan; Qi Zhang; Peng Xie; Lidan Deng; Shaobin Wang (2018): CIS-QDs/BWO",
+      "sample_id": "luo2018-j-apcatb-2017-09-028-cis-qds-bwo-1--product",
+      "source_sample_label": "CIS-QDs/BWO",
+      "composition": {
+        "value": "CuInS2",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "luo2018-j-apcatb-2017-09-028",
+            "locator": "Main PDF p.1"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "luo2018-j-apcatb-2017-09-028",
+          "locator": "Main PDF p.2"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "value": "chalcopyrite",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "luo2018-j-apcatb-2017-09-028",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "sphere",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "luo2018-j-apcatb-2017-09-028",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": true,
+          "reported_phase": true,
+          "reported_morphology": true,
+          "reported_dimensions": false,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "reported_dimensions",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "luo2018-j-apcatb-2017-09-028-cis-qds-bwo-1--1-dodecanethiol",
+            "luo2018-j-apcatb-2017-09-028-cis-qds-bwo-1--1-octadecene",
+            "luo2018-j-apcatb-2017-09-028-cis-qds-bwo-1--cucl",
+            "luo2018-j-apcatb-2017-09-028-cis-qds-bwo-1--incl34h2o"
+          ],
+          "fields": [
+            {
+              "material_id": "luo2018-j-apcatb-2017-09-028-cis-qds-bwo-1--cucl",
+              "pointer": "/materials/0/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.2,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.2 mmol",
+                "evidence": [
+                  {
+                    "source_id": "luo2018-j-apcatb-2017-09-028",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "luo2018-j-apcatb-2017-09-028-cis-qds-bwo-1--incl34h2o",
+              "pointer": "/materials/1/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.2,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.2 mmol",
+                "evidence": [
+                  {
+                    "source_id": "luo2018-j-apcatb-2017-09-028",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "luo2018-j-apcatb-2017-09-028-cis-qds-bwo-1--1-dodecanethiol",
+              "pointer": "/materials/2/quantities/volume",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 2,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mL",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "2 mL",
+                "evidence": [
+                  {
+                    "source_id": "luo2018-j-apcatb-2017-09-028",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "luo2018-j-apcatb-2017-09-028-cis-qds-bwo-1--1-octadecene",
+              "pointer": "/materials/3/quantities/volume",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 12,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mL",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "12 mL",
+                "evidence": [
+                  {
+                    "source_id": "luo2018-j-apcatb-2017-09-028",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
       "pair_row_id": "luo2019-c8sc04408b-cspbclxbr3x-perovskite-ncstca-complexes-1::display",
       "record_id": "luo2019-c8sc04408b-cspbclxbr3x-perovskite-ncstca-complexes-1",
       "record_page_path": "records/luo2019-c8sc04408b-cspbclxbr3x-perovskite-ncstca-complexes-1.html",
@@ -653914,6 +654679,166 @@
         "quantified_input_evidence": {
           "material_ids": [],
           "fields": [],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
+      "pair_row_id": "nakotte2020-adv-2020-254-pbse-qds-with-ola-ligands-1::display",
+      "record_id": "nakotte2020-adv-2020-254-pbse-qds-with-ola-ligands-1",
+      "record_page_path": "records/nakotte2020-adv-2020-254-pbse-qds-with-ola-ligands-1.html",
+      "source_group": "nakotte2020-adv-2020-254",
+      "title": "Tom Nakotte; Hongmei Luo; Jeff Pietryga (2020): PbSe QDs with OLA ligands",
+      "doi": "10.1557/adv.2020.254",
+      "year": 2020,
+      "method": "Hot injection",
+      "recipe_label": "Tom Nakotte; Hongmei Luo; Jeff Pietryga (2020): PbSe QDs with OLA ligands",
+      "sample_id": "nakotte2020-adv-2020-254-pbse-qds-with-ola-ligands-1--product",
+      "source_sample_label": "PbSe QDs with OLA ligands",
+      "composition": {
+        "value": "PbSe",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "nakotte2020-adv-2020-254",
+            "locator": "Main PDF p.2"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "nakotte2020-adv-2020-254",
+          "locator": "Main PDF p.2"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "value": "crystal",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "nakotte2020-adv-2020-254",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "sphere",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "nakotte2020-adv-2020-254",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": true,
+          "reported_phase": true,
+          "reported_morphology": true,
+          "reported_dimensions": false,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "reported_dimensions",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "nakotte2020-adv-2020-254-pbse-qds-with-ola-ligands-1--1-octadecene",
+            "nakotte2020-adv-2020-254-pbse-qds-with-ola-ligands-1--oleylamine-ola",
+            "nakotte2020-adv-2020-254-pbse-qds-with-ola-ligands-1--pbbr2"
+          ],
+          "fields": [
+            {
+              "material_id": "nakotte2020-adv-2020-254-pbse-qds-with-ola-ligands-1--pbbr2",
+              "pointer": "/materials/0/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 4,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "4 mmol",
+                "evidence": [
+                  {
+                    "source_id": "nakotte2020-adv-2020-254",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "nakotte2020-adv-2020-254-pbse-qds-with-ola-ligands-1--oleylamine-ola",
+              "pointer": "/materials/1/quantities/volume",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 4,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mL",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "4 mL",
+                "evidence": [
+                  {
+                    "source_id": "nakotte2020-adv-2020-254",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "nakotte2020-adv-2020-254-pbse-qds-with-ola-ligands-1--1-octadecene",
+              "pointer": "/materials/2/quantities/volume",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 12,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mL",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "12 mL",
+                "evidence": [
+                  {
+                    "source_id": "nakotte2020-adv-2020-254",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
           "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
         },
         "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
@@ -786428,6 +787353,184 @@
       }
     },
     {
+      "pair_row_id": "su2005-j-jelechem-2005-01-043-cdse-nanoparticles-protected-by-mercapto-1::display",
+      "record_id": "su2005-j-jelechem-2005-01-043-cdse-nanoparticles-protected-by-mercapto-1",
+      "record_page_path": "records/su2005-j-jelechem-2005-01-043-cdse-nanoparticles-protected-by-mercapto-1.html",
+      "source_group": "su2005-j-jelechem-2005-01-043",
+      "title": "Bin Su; David J. Fermín; Jean-Pierre Abid; Nicolas Eugster; Hubert H. Girault (2005): CdSe nanoparticles protected by mercaptosuccinic acid",
+      "doi": "10.1016/j.jelechem.2005.01.043",
+      "year": 2005,
+      "method": "Heat-up",
+      "recipe_label": "Bin Su; David J. Fermín; Jean-Pierre Abid; Nicolas Eugster; Hubert H. Girault (2005): CdSe nanoparticles protected by mercaptosuccinic acid",
+      "sample_id": "su2005-j-jelechem-2005-01-043-cdse-nanoparticles-protected-by-mercapto-1--product",
+      "source_sample_label": "CdSe nanoparticles protected by mercaptosuccinic acid",
+      "composition": {
+        "value": "CdSe",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "su2005-j-jelechem-2005-01-043",
+            "locator": "Main PDF p.1"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "su2005-j-jelechem-2005-01-043",
+          "locator": "Main PDF p.2"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "value": "zinc blende",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "su2005-j-jelechem-2005-01-043",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [
+        {
+          "measurement_id": "su2005-j-jelechem-2005-01-043-cdse-nanoparticles-protected-by-mercapto-1--size",
+          "property": "diameter",
+          "descriptor_field": "morphology.dimensions",
+          "value": {
+            "value": 2.8,
+            "minimum": null,
+            "maximum": null,
+            "unit": "nm",
+            "status": "reported",
+            "approximate": false,
+            "qualifier": "",
+            "basis": "",
+            "raw_text": "2.8 nm",
+            "evidence": [
+              {
+                "source_id": "su2005-j-jelechem-2005-01-043",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "derivation": null
+          },
+          "technique": "HRTEM",
+          "conditions": "",
+          "evidence": [
+            {
+              "source_id": "su2005-j-jelechem-2005-01-043",
+              "locator": "Main PDF p.3"
+            }
+          ]
+        }
+      ],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": true,
+          "reported_phase": true,
+          "reported_morphology": false,
+          "reported_dimensions": true,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "reported_morphology",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "su2005-j-jelechem-2005-01-043-cdse-nanoparticles-protected-by-mercapto-1--cdcl2-2h2o",
+            "su2005-j-jelechem-2005-01-043-cdse-nanoparticles-protected-by-mercapto-1--mercaptosuccinic-acid-msa",
+            "su2005-j-jelechem-2005-01-043-cdse-nanoparticles-protected-by-mercapto-1--na2se"
+          ],
+          "fields": [
+            {
+              "material_id": "su2005-j-jelechem-2005-01-043-cdse-nanoparticles-protected-by-mercapto-1--cdcl2-2h2o",
+              "pointer": "/materials/0/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 2.35,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "2.35 mmol",
+                "evidence": [
+                  {
+                    "source_id": "su2005-j-jelechem-2005-01-043",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "su2005-j-jelechem-2005-01-043-cdse-nanoparticles-protected-by-mercapto-1--mercaptosuccinic-acid-msa",
+              "pointer": "/materials/1/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 5.77,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "5.77 mmol",
+                "evidence": [
+                  {
+                    "source_id": "su2005-j-jelechem-2005-01-043",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "su2005-j-jelechem-2005-01-043-cdse-nanoparticles-protected-by-mercapto-1--na2se",
+              "pointer": "/materials/3/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 1.1,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "1.1 mmol",
+                "evidence": [
+                  {
+                    "source_id": "su2005-j-jelechem-2005-01-043",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
       "pair_row_id": "su2006-1-2233808-in0-6al0-4as-gaas-quantum-dot-intersuble-1::display",
       "record_id": "su2006-1-2233808-in0-6al0-4as-gaas-quantum-dot-intersuble-1",
       "record_page_path": "records/su2006-1-2233808-in0-6al0-4as-gaas-quantum-dot-intersuble-1.html",
@@ -901158,6 +902261,171 @@
                 "evidence": [
                   {
                     "source_id": "yuan2017-acs-jpcc-7b00288",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
+      "pair_row_id": "yuan2017-j-cej-2016-11-049-1-5-sns2-qds-rgo-1::display",
+      "record_id": "yuan2017-j-cej-2016-11-049-1-5-sns2-qds-rgo-1",
+      "record_page_path": "records/yuan2017-j-cej-2016-11-049-1-5-sns2-qds-rgo-1.html",
+      "source_group": "yuan2017-j-cej-2016-11-049",
+      "title": "Yong-Jun Yuan; Da-Qin Chen; Xing-Fu Shi; Ji-Ren Tu; Bin Hu; Ling-Xia Yang; Zhen-Tao Yu; Zhi-Gang Zou (2017): 1.5% SnS2 QDs/RGO",
+      "doi": "10.1016/j.cej.2016.11.049",
+      "year": 2017,
+      "method": "Hydrothermal",
+      "recipe_label": "Yong-Jun Yuan; Da-Qin Chen; Xing-Fu Shi; Ji-Ren Tu; Bin Hu; Ling-Xia Yang; Zhen-Tao Yu; Zhi-Gang Zou (2017): 1.5% SnS2 QDs/RGO",
+      "sample_id": "yuan2017-j-cej-2016-11-049-1-5-sns2-qds-rgo-1--product",
+      "source_sample_label": "1.5% SnS2 QDs/RGO",
+      "composition": {
+        "value": "SnS2",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "yuan2017-j-cej-2016-11-049",
+            "locator": "Main PDF p.2"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "yuan2017-j-cej-2016-11-049",
+          "locator": "Main PDF p.2"
+        }
+      ],
+      "product_structure_fields": [],
+      "structural_measurements": [
+        {
+          "measurement_id": "yuan2017-j-cej-2016-11-049-1-5-sns2-qds-rgo-1--size",
+          "property": "diameter",
+          "descriptor_field": "morphology.dimensions",
+          "value": {
+            "value": 5.1,
+            "minimum": null,
+            "maximum": null,
+            "unit": "nm",
+            "status": "reported",
+            "approximate": false,
+            "qualifier": "",
+            "basis": "",
+            "raw_text": "5.1 nm",
+            "evidence": [
+              {
+                "source_id": "yuan2017-j-cej-2016-11-049",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "derivation": null
+          },
+          "technique": "TEM",
+          "conditions": "",
+          "evidence": [
+            {
+              "source_id": "yuan2017-j-cej-2016-11-049",
+              "locator": "Main PDF p.4"
+            }
+          ]
+        }
+      ],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": false,
+          "reported_phase": false,
+          "reported_morphology": false,
+          "reported_dimensions": true,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "quantified_recipe_and_ordered_conditions",
+          "reported_phase",
+          "reported_morphology",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "yuan2017-j-cej-2016-11-049-1-5-sns2-qds-rgo-1--graphene-oxide",
+            "yuan2017-j-cej-2016-11-049-1-5-sns2-qds-rgo-1--l-cysteine",
+            "yuan2017-j-cej-2016-11-049-1-5-sns2-qds-rgo-1--sncl45h2o"
+          ],
+          "fields": [
+            {
+              "material_id": "yuan2017-j-cej-2016-11-049-1-5-sns2-qds-rgo-1--sncl45h2o",
+              "pointer": "/materials/0/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 990,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mg",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "990 mg",
+                "evidence": [
+                  {
+                    "source_id": "yuan2017-j-cej-2016-11-049",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "yuan2017-j-cej-2016-11-049-1-5-sns2-qds-rgo-1--l-cysteine",
+              "pointer": "/materials/1/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 100,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mg",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "100 mg",
+                "evidence": [
+                  {
+                    "source_id": "yuan2017-j-cej-2016-11-049",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "yuan2017-j-cej-2016-11-049-1-5-sns2-qds-rgo-1--graphene-oxide",
+              "pointer": "/materials/2/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 10,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mg",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "10 mg",
+                "evidence": [
+                  {
+                    "source_id": "yuan2017-j-cej-2016-11-049",
                     "locator": "Main PDF p.2"
                   }
                 ],

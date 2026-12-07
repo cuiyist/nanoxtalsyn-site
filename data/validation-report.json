@@ -1,12 +1,12 @@
 {
   "status": "passed",
   "dataset_version": "0.41.2",
-  "records": 7891,
-  "recipe_records": 6308,
+  "records": 7898,
+  "recipe_records": 6315,
   "shared_procedures": 1018,
   "independent_experiment_count": null,
-  "source_groups": 3622,
-  "families": 1600,
+  "source_groups": 3629,
+  "families": 1601,
   "eligible_by_task": {
     "precursor_selection": 97,
     "partial_protocol": 139,
@@ -31,7 +31,7 @@
     "PbS benchmark rows are published numeric experiments, not individually reviewed complete protocols. The baseline is evaluated separately within that study.",
     "Five selected PbS failure rows are retained as evidence with null continuous targets."
   ],
-  "curated_recipes": 6208,
+  "curated_recipes": 6215,
   "contextual_observation_records": 565,
   "published_benchmark_rows": 100,
   "structure_recipe_coverage": {
@@ -53,12 +53,12 @@
     },
     "ready_record_ids": [],
     "exclusion_reason_record_counts": {
-      "audited_task_profile_missing": 7891,
+      "audited_task_profile_missing": 7898,
       "explicit_sample_recipe_link_missing": 21,
       "measured_label_not_approved": 38,
-      "no_sample_coordinate_asset": 7831,
-      "source_review_required": 5006,
-      "task_not_requested": 7866
+      "no_sample_coordinate_asset": 7838,
+      "source_review_required": 5013,
+      "task_not_requested": 7873
     }
   },
   "structure_outcome_coverage": {
@@ -74,7 +74,7 @@
   },
   "reader_collection": {
     "schema_version": "mattersyn.reader-collection/1",
-    "material_families": 1432,
+    "material_families": 1433,
     "material_family_definition": "Distinct directly synthesized material systems; component-only cross-links excluded.",
     "material_systems": [
       "(4-FPEA)4AgBiI8",
@@ -163,6 +163,7 @@
       "AgInTe2",
       "AgInTe2/ZnS",
       "AgInxGa1−xS2",
+      "AgMn:In2S3/ZnS",
       "AgPd",
       "AgSbSe2",
       "AgSePh",
@@ -1510,12 +1511,12 @@
       "γ-Fe2O3/HgS",
       "γ-Fe2O3/ZnS"
     ],
-    "contributing_papers": 3622,
+    "contributing_papers": 3629,
     "source_coverage": {
-      "total_contributing_papers": 3622,
+      "total_contributing_papers": 3629,
       "reviewed_contributing_papers": 244,
       "audited_contributing_papers": 244,
-      "machine_extracted_contributing_papers": 3378,
+      "machine_extracted_contributing_papers": 3385,
       "audited_primary_dois": [
         "10.1002/1521-4095(20021002)14:19<1405::aid-adma1405>3.0.co;2-b",
         "10.1002/adfm.200500603",
@@ -2197,6 +2198,8 @@
         "10.1007/s42250-025-01301-4",
         "10.1007/s43630-022-00256-6",
         "10.1007/s44371-025-00374-x",
+        "10.1016/j.actbio.2016.12.028",
+        "10.1016/j.apcatb.2017.09.028",
         "10.1016/j.apsusc.2010.10.092",
         "10.1016/j.apsusc.2010.11.082",
         "10.1016/j.apsusc.2024.160228",
@@ -2206,6 +2209,7 @@
         "10.1016/j.cap.2019.05.016",
         "10.1016/j.cap.2021.07.001",
         "10.1016/j.carbon.2018.01.070",
+        "10.1016/j.cej.2016.11.049",
         "10.1016/j.cej.2019.01.147",
         "10.1016/j.cej.2020.124525",
         "10.1016/j.cej.2021.132771",
@@ -2240,6 +2244,7 @@
         "10.1016/j.jcrysgro.2010.10.136",
         "10.1016/j.jcrysgro.2012.12.099",
         "10.1016/j.jcrysgro.2020.125652",
+        "10.1016/j.jelechem.2005.01.043",
         "10.1016/j.jelechem.2011.05.018",
         "10.1016/j.jiec.2025.04.043",
         "10.1016/j.jphotobiol.2017.10.020",
@@ -2253,6 +2258,7 @@
         "10.1016/j.materresbull.2019.110588",
         "10.1016/j.mseb.2009.10.033",
         "10.1016/j.mseb.2024.117417",
+        "10.1016/j.optmat.2007.06.001",
         "10.1016/j.orgel.2016.03.023",
         "10.1016/j.orgel.2018.05.037",
         "10.1016/j.physe.2006.08.013",
@@ -5054,6 +5060,7 @@
         "10.1246/cl.2006.1344",
         "10.1246/cl.2007.912",
         "10.1360/02wb0203",
+        "10.1557/adv.2020.254",
         "10.1557/jmr.1992.0973",
         "10.1557/jmr.1998.0355",
         "10.1557/jmr.1999.0015",
@@ -5079,6 +5086,7 @@
         "10.1557/jmr.2014.154",
         "10.1557/mrs2005.8",
         "10.1557/s0883769400052477",
+        "10.1557/s43578-022-00654-7",
         "10.1889/1.1833941",
         "10.2116/analsci.25.1409",
         "10.21203/rs.3.rs-1424634/v1",
@@ -5144,14 +5152,14 @@
       ],
       "count_definition": "Distinct primary sources represented in regular material pages, separated by review status. Each paper counts once regardless of variants; supporting citations do not add papers. Source-extracted contributions are not independently audited or training eligible."
     },
-    "synthesis_structure_pairs": 5770,
+    "synthesis_structure_pairs": 5777,
     "audited_synthesis_structure_pairs": 864,
-    "source_extracted_record_pairs": 4906,
+    "source_extracted_record_pairs": 4913,
     "more_comprehensive_pairs": 6,
-    "partial_pairs": 5764,
+    "partial_pairs": 5771,
     "count_definition": "Audited recipe/sample rows retain their existing definition and identifiers. The display also includes one row per additional source-linked record, including supporting and assembly records. Missing product or structural details remain blank. Multiple measurements do not add rows. This display count does not grant training eligibility or establish independent physical batches.",
     "documentation_rubric": "More comprehensive means at least two source-backed quantified synthesis inputs, two source-located operations, reported temperature and duration, sample-linked phase, morphology and dimensions, and an available reference unit cell. Partial pairs lack one or more of these categories. Neither category implies a complete laboratory SOP or training readiness.",
-    "all_records": 7891,
+    "all_records": 7898,
     "experimental_series_rows": 100
   },
   "queue_count": 37,
@@ -5160,21 +5168,21 @@
     "schema": "nanoxtalsyn-record-export/1",
     "download_name": "records.jsonl",
     "encoding": "utf-8",
-    "record_count": 7891,
-    "bytes": 122419669,
-    "sha256": "921dbd002dae69ec06c4bf8e654d09d0015caa577cccfeb2c5968b291296f48d",
+    "record_count": 7898,
+    "bytes": 122517658,
+    "sha256": "71ce9bd5a139b089dc290308a2be68b98cb5ac0cf877ccb6b80a17a7a3351ae1",
     "parts": [
       {
         "path": "records.part0001.jsonl",
-        "bytes": 83869851,
-        "record_count": 5173,
-        "sha256": "278ca236839fb6781f169c538173cc24c8a477eed5900bc336d8732b369ed472"
+        "bytes": 83877991,
+        "record_count": 5174,
+        "sha256": "45f439040f5b2f519d323871a14a2d21e5b12f4426c15e163b40ce4f2aa05dd6"
       },
       {
         "path": "records.part0002.jsonl",
-        "bytes": 38549818,
-        "record_count": 2718,
-        "sha256": "2b70472d51f31d0659f63d8b3d04fb97bcdf44b9aca23ca34342b8a46190bfb7"
+        "bytes": 38639667,
+        "record_count": 2724,
+        "sha256": "e08bd0dfb83a2bed1f378b64bfafca37857fd22d1b247e691b787cbe20a19eb5"
       }
     ]
   }
