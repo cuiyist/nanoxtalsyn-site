@@ -4,18 +4,18 @@
   "summary": {
     "candidate_groups_without_local_documents": 394,
     "local_document_files_indexed": 7373,
-    "local_paper_groups_indexed": 6619,
+    "local_paper_groups_indexed": 6622,
     "paper_candidate_groups_total": 4570,
     "unique_document_content_hashes": 6857,
     "historical_augmented_library_groups": 4214,
     "frozen_intake_local_paper_groups": 4176,
-    "curated_library_additions": 2443,
-    "canonical_records": 7930,
-    "reviewed_literature_records": 7830,
-    "reviewed_literature_source_groups": 3659,
+    "curated_library_additions": 2446,
+    "canonical_records": 7939,
+    "reviewed_literature_records": 7839,
+    "reviewed_literature_source_groups": 3666,
     "published_benchmark_rows": 100,
     "published_benchmark_source_groups": 1,
-    "total_canonical_source_groups": 3660,
+    "total_canonical_source_groups": 3667,
     "formal_full_main_and_matched_si_reviews": 41,
     "formal_full_review_pages": 793,
     "formal_full_main_reviews_si_unverified": 104,
@@ -27,38 +27,38 @@
     "legacy_main_article_reviews_si_unverified": 2,
     "legacy_main_pages_inspected": 13,
     "selected_recipe_figure_review_sources": 93,
-    "local_groups_without_canonical_records": 2959,
-    "synthesis_route_variant_records": 6101,
+    "local_groups_without_canonical_records": 2955,
+    "synthesis_route_variant_records": 6110,
     "contextual_control_variant_records": 108,
     "shared_preparation_workup_characterization_assay_procedures": 1018,
-    "nonprocedure_literature_records": 6812,
+    "nonprocedure_literature_records": 6821,
     "literature_record_type_counts": {
       "experiment": 45,
-      "literature_protocol": 5900,
+      "literature_protocol": 5909,
       "observation": 565,
       "procedure": 1018,
       "protocol_variant": 302
     },
     "canonical_record_type_counts": {
       "experiment": 145,
-      "literature_protocol": 5900,
+      "literature_protocol": 5909,
       "observation": 565,
       "procedure": 1018,
       "protocol_variant": 302
     },
-    "literature_recipe_family_ids": 5341,
-    "primary_synthesis_recipe_family_ids": 5279,
-    "public_material_hubs": 1617,
-    "direct_synthesis_target_systems": 1441,
+    "literature_recipe_family_ids": 5350,
+    "primary_synthesis_recipe_family_ids": 5288,
+    "public_material_hubs": 1621,
+    "direct_synthesis_target_systems": 1445,
     "component_only_hubs": 176,
-    "all_nonprocedure_literature_product_identity_categories_including_controls": 1547,
+    "all_nonprocedure_literature_product_identity_categories_including_controls": 1551,
     "independent_experiment_count": null,
     "full_corpus_distinct_synthesized_material_count": null,
     "full_corpus_recipe_count": null,
     "verified_exact_structure_recipe_pairs": 0,
     "exact_coordinate_training_ready_records": 0,
     "contextual_observation_records": 565,
-    "recipe_or_control_literature_records": 6209,
+    "recipe_or_control_literature_records": 6218,
     "contextual_observation_family_ids": 118,
     "source_checked_synthesis_structure_rows": 864,
     "source_groups_with_synthesis_structure_rows": 193,
@@ -142,6 +142,7 @@
       "Ag2S–Au",
       "Ag2Te",
       "Ag2Te/PbTe",
+      "Ag2Te@SiO2",
       "Ag2ZnSnS4",
       "Ag2−3xBixS",
       "Ag3AuS2",
@@ -1189,6 +1190,7 @@
       "PbS/TiO2",
       "PbS/glass",
       "PbS0.54Se0.46",
+      "PbS0.75Se0.25",
       "PbSe",
       "PbSe-NCs",
       "PbSe/CdS",
@@ -1487,6 +1489,7 @@
       "ZnTe/ZnSe",
       "ZnTe/ZnSe/ZnS",
       "ZnTi-LDH/CdS",
+      "ZnWO4",
       "ZnxCd1−xS",
       "Zr0.9Si0.3B3",
       "Zr55Al10Cu30Ni5",
@@ -1502,6 +1505,7 @@
       "ZrO2–Y2O3–CeO2",
       "ZrTi2O6",
       "carbon",
+      "carbon dots–MnO2",
       "epoxy/a-ZrP",
       "g-C3N4 QDs-ZnIn2S4",
       "g-C3N4/PAM",
@@ -60884,6 +60888,92 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "gan2013-ijms140510397",
+      "paper_id": "gan2013-ijms140510397",
+      "doi": "10.3390/ijms140510397",
+      "url": "https://doi.org/10.3390/ijms140510397",
+      "title": "An Ultrasensitive Electrochemiluminescence Immunoassay for Carbohydrate Antigen 19-9 in Serum Based on Antibody Labeled Fe3O4 Nanoparticles as Capture Probes and Graphene/CdTe Quantum Dot Bionanoconjugates as Signal Amplifiers",
+      "year": 2013,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 15,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/gan2013-ijms140510397-cdte-g-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "gan2013-ijms140510397-cdte-g-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "gan2013-ijms140510397-cdte-g-1"
+      ],
+      "direct_route_material_systems": [
+        "CdTe"
+      ],
+      "record_urls": {
+        "gan2013-ijms140510397-cdte-g-1": "records/gan2013-ijms140510397-cdte-g-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "gangopadhyay2024-acsanm-4c03682",
       "paper_id": "gangopadhyay2024-acsanm-4c03682",
       "doi": "10.1021/acsanm.4c03682",
@@ -89054,6 +89144,78 @@
       ],
       "record_urls": {
         "jin2014-jp508814y-cos2-nanocrystal-film-1": "records/jin2014-jp508814y-cos2-nanocrystal-film-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "jin2016-j-colsurfb-2016-03-030",
+      "paper_id": "jin2016-j-colsurfb-2016-03-030",
+      "doi": "10.1016/j.colsurfb.2016.03.030",
+      "url": "https://doi.org/10.1016/j.colsurfb.2016.03.030",
+      "title": "Glycerol-regulated facile synthesis and targeted cell imaging of highly luminescent Ag 2 Te quantum dots with tunable near-infrared emission",
+      "year": 2016,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 6,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/jin2016-j-colsurfb-2016-03-030-ag2te-qds-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "jin2016-j-colsurfb-2016-03-030-ag2te-qds-1",
+        "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2"
+      ],
+      "canonical_record_count": 2,
+      "synthesis_route_variant_count": 2,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 5,
+      "record_type_counts": {
+        "literature_protocol": 2
+      },
+      "canonical_recipe_family_ids": [
+        "jin2016-j-colsurfb-2016-03-030-ag2te-qds-1",
+        "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2"
+      ],
+      "direct_route_material_systems": [
+        "Ag2Te",
+        "Ag2Te@SiO2"
+      ],
+      "record_urls": {
+        "jin2016-j-colsurfb-2016-03-030-ag2te-qds-1": "records/jin2016-j-colsurfb-2016-03-030-ag2te-qds-1.html",
+        "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2": "records/jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -166682,6 +166844,86 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "pudza2023-ma16020667",
+      "paper_id": "pudza2023-ma16020667",
+      "doi": "10.3390/ma16020667",
+      "url": "https://doi.org/10.3390/ma16020667",
+      "title": "Nanocrystalline CaWO4 and ZnWO4 Tungstates for Hybrid Organic–Inorganic X-ray Detectors",
+      "year": 2023,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 10,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/pudza2023-ma16020667-cawo4-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "pudza2023-ma16020667-cawo4-1",
+        "pudza2023-ma16020667-znwo4-2"
+      ],
+      "canonical_record_count": 2,
+      "synthesis_route_variant_count": 2,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 2,
+      "record_type_counts": {
+        "literature_protocol": 2
+      },
+      "canonical_recipe_family_ids": [
+        "pudza2023-ma16020667-cawo4-1",
+        "pudza2023-ma16020667-znwo4-2"
+      ],
+      "direct_route_material_systems": [
+        "CaWO4",
+        "ZnWO4"
+      ],
+      "record_urls": {
+        "pudza2023-ma16020667-cawo4-1": "records/pudza2023-ma16020667-cawo4-1.html",
+        "pudza2023-ma16020667-znwo4-2": "records/pudza2023-ma16020667-znwo4-2.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "puglisi2006-1-2359626",
       "paper_id": "puglisi2006-1-2359626",
       "doi": "10.1063/1.2359626",
@@ -179517,6 +179759,72 @@
         "sahoo2010-cds-jp912103t-as-prepared": "records/sahoo2010-cds-jp912103t-as-prepared.html"
       },
       "source_checked_synthesis_structure_rows": 1
+    },
+    {
+      "source_group": "sahu2019-j-jpcs-2019-01-023",
+      "paper_id": "sahu2019-j-jpcs-2019-01-023",
+      "doi": "10.1016/j.jpcs.2019.01.023",
+      "url": "https://doi.org/10.1016/j.jpcs.2019.01.023",
+      "title": "Significance of oxygen defects in SnO2 quantum dots as hybrid electrochemical capacitors",
+      "year": 2019,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 5,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1"
+      ],
+      "direct_route_material_systems": [
+        "SnO2"
+      ],
+      "record_urls": {
+        "sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1": "records/sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
     },
     {
       "source_group": "saikia2022-ag-cqd-njc-d1nj04039a",
@@ -235739,6 +236047,76 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "yang2015-j-snb-2015-04-055",
+      "paper_id": "yang2015-j-snb-2015-04-055",
+      "doi": "10.1016/j.snb.2015.04.055",
+      "url": "https://doi.org/10.1016/j.snb.2015.04.055",
+      "title": "Turn-on fluorescence sensor for glutathione in aqueous solutions using carbon dots–MnO2 nanocomposites",
+      "year": 2015,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 7,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 2,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1"
+      ],
+      "direct_route_material_systems": [
+        "carbon dots–MnO2"
+      ],
+      "record_urls": {
+        "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1": "records/yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "yang2015-qd-gold-wgm-jpcc5b07475",
       "paper_id": "yang2015-qd-gold-wgm-jpcc5b07475",
       "doi": "10.1021/acs.jpcc.5b07475",
@@ -243283,6 +243661,84 @@
       ],
       "record_urls": {
         "yu2025-acs-inorgchem-5c02885-aqueous-cdse-znse-zns-zns-qds-thick-zns-1": "records/yu2025-acs-inorgchem-5c02885-aqueous-cdse-znse-zns-zns-qds-thick-zns-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "yu2025-j-snb-2025-138124",
+      "paper_id": "yu2025-j-snb-2025-138124",
+      "doi": "10.1016/j.snb.2025.138124",
+      "url": "https://doi.org/10.1016/j.snb.2025.138124",
+      "title": "Engineering binding tetracycline with CDs/QDs@MOFs nanoarchitecture for ternary fluorescence-based point-of-care testing",
+      "year": 2025,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 11,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/yu2025-j-snb-2025-138124-cds-qds-zif-8-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "yu2025-j-snb-2025-138124-cds-qds-zif-8-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "yu2025-j-snb-2025-138124-cds-qds-zif-8-1"
+      ],
+      "direct_route_material_systems": [
+        "CdTe"
+      ],
+      "record_urls": {
+        "yu2025-j-snb-2025-138124-cds-qds-zif-8-1": "records/yu2025-j-snb-2025-138124-cds-qds-zif-8-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -259294,6 +259750,82 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "zhu2021-inorganics9120087",
+      "paper_id": "zhu2021-inorganics9120087",
+      "doi": "10.3390/inorganics9120087",
+      "url": "https://doi.org/10.3390/inorganics9120087",
+      "title": "PbS1−xSex-Quantum-Dot@MWCNT/P3HT Nanocomposites with Tunable Photoelectric Conversion Performance",
+      "year": 2021,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 10,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 2,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1"
+      ],
+      "direct_route_material_systems": [
+        "PbS0.75Se0.25"
+      ],
+      "record_urls": {
+        "zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1": "records/zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "zhu2023-acs-inorgchem-3c01092",
       "paper_id": "zhu2023-acs-inorgchem-3c01092",
       "doi": "10.1021/acs.inorgchem.3c01092",
@@ -263754,11 +264286,12 @@
       "notes": [
         "Source-reported phase constituent in the Ag–Te products; this component view is not a separately prepared pure Ag2Te recipe."
       ],
-      "direct_synthesis_route_variant_count": 19,
+      "direct_synthesis_route_variant_count": 20,
       "direct_route_record_ids": [
         "chen2013-am302933x-ag2te-qds-1",
         "chen2022-acsanm-1c04005-ag2te-qds-1",
         "jiang2025-adhm-202500315-rgd-ag2te-pfp-msn-1",
+        "jin2016-j-colsurfb-2016-03-030-ag2te-qds-1",
         "kwon2025-s11814-025-00590-2-ag2te-qds-synthesized-with-dma-3p-te-2",
         "kwon2025-s11814-025-00590-2-ag2te-qds-synthesized-with-top-te-1",
         "li2001-ag2te-ag7te4-jssc9103-ag2te",
@@ -263784,9 +264317,10 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 24,
-      "component_route_contribution_count": 5,
+      "public_hub_route_contributions": 26,
+      "component_route_contribution_count": 6,
       "component_route_record_ids": [
+        "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2",
         "urban2007-pbte-ag2te-cuau",
         "urban2007-pbte-ag2te-nacl",
         "yang1999-ag-te-1-1-180c-12h",
@@ -263800,6 +264334,7 @@
         "chen2013-am302933x",
         "chen2022-acsanm-1c04005",
         "jiang2025-adhm-202500315",
+        "jin2016-j-colsurfb-2016-03-030",
         "kwon2025-s11814-025-00590-2",
         "li2001-ag2te-ag7te4-jssc9103",
         "li2024-acs-chemmater-4c00026",
@@ -263832,6 +264367,12 @@
           "doi": "10.1002/adhm.202500315",
           "url": "https://doi.org/10.1002/adhm.202500315",
           "title": "Quantum Dot Nanoprobes for Microvascular Thromboembolism Therapy via Ultrasound and Near‐Infrared Dual‐Mode Approach"
+        },
+        {
+          "source_group": "jin2016-j-colsurfb-2016-03-030",
+          "doi": "10.1016/j.colsurfb.2016.03.030",
+          "url": "https://doi.org/10.1016/j.colsurfb.2016.03.030",
+          "title": "Glycerol-regulated facile synthesis and targeted cell imaging of highly luminescent Ag 2 Te quantum dots with tunable near-infrared emission"
         },
         {
           "source_group": "kwon2025-s11814-025-00590-2",
@@ -263916,6 +264457,7 @@
         "chen2013-am302933x-ag2te-qds-1",
         "chen2022-acsanm-1c04005-ag2te-qds-1",
         "jiang2025-adhm-202500315-rgd-ag2te-pfp-msn-1",
+        "jin2016-j-colsurfb-2016-03-030-ag2te-qds-1",
         "kwon2025-s11814-025-00590-2-ag2te-qds-synthesized-with-dma-3p-te-2",
         "kwon2025-s11814-025-00590-2-ag2te-qds-synthesized-with-top-te-1",
         "li2001-ag2te-ag7te4-jssc9103",
@@ -264034,6 +264576,42 @@
         }
       ],
       "direct_route_recipe_family_ids": []
+    },
+    {
+      "material_system": "Ag2Te@SiO2",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "ag2te-sio2-0e522f",
+      "material_hub_url": "material.html?id=ag2te-sio2-0e522f",
+      "source_groups": [
+        "jin2016-j-colsurfb-2016-03-030"
+      ],
+      "source_links": [
+        {
+          "source_group": "jin2016-j-colsurfb-2016-03-030",
+          "doi": "10.1016/j.colsurfb.2016.03.030",
+          "url": "https://doi.org/10.1016/j.colsurfb.2016.03.030",
+          "title": "Glycerol-regulated facile synthesis and targeted cell imaging of highly luminescent Ag 2 Te quantum dots with tunable near-infrared emission"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2"
+      ]
     },
     {
       "material_system": "Ag2ZnSnS4",
@@ -276122,11 +276700,12 @@
     {
       "material_system": "CaWO4",
       "notes": [],
-      "direct_synthesis_route_variant_count": 3,
+      "direct_synthesis_route_variant_count": 4,
       "direct_route_record_ids": [
         "anandakumar2008-crat-200710987-nanocrystalline-cawo4-sample-code-ct1-1",
         "anandakumar2008-crat-200710987-nanocrystalline-cawo4-sample-code-ct2-2",
-        "anandakumar2008-crat-200710987-nanocrystalline-cawo4-sample-code-ct3-3"
+        "anandakumar2008-crat-200710987-nanocrystalline-cawo4-sample-code-ct3-3",
+        "pudza2023-ma16020667-cawo4-1"
       ],
       "contextual_control_count": 0,
       "contextual_control_record_ids": [],
@@ -276136,14 +276715,15 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 3,
+      "public_hub_route_contributions": 4,
       "component_route_contribution_count": 0,
       "component_route_record_ids": [],
       "primary_reviewed_source_count": 0,
       "material_hub_id": "cawo4-5e104d",
       "material_hub_url": "material.html?id=cawo4-5e104d",
       "source_groups": [
-        "anandakumar2008-crat-200710987"
+        "anandakumar2008-crat-200710987",
+        "pudza2023-ma16020667"
       ],
       "source_links": [
         {
@@ -276151,12 +276731,19 @@
           "doi": "10.1002/crat.200710987",
           "url": "https://doi.org/10.1002/crat.200710987",
           "title": "Microhardness studies of nanocrystalline calcium tungstate"
+        },
+        {
+          "source_group": "pudza2023-ma16020667",
+          "doi": "10.3390/ma16020667",
+          "url": "https://doi.org/10.3390/ma16020667",
+          "title": "Nanocrystalline CaWO4 and ZnWO4 Tungstates for Hybrid Organic–Inorganic X-ray Detectors"
         }
       ],
       "direct_route_recipe_family_ids": [
         "anandakumar2008-crat-200710987-nanocrystalline-cawo4-sample-code-ct1-1",
         "anandakumar2008-crat-200710987-nanocrystalline-cawo4-sample-code-ct2-2",
-        "anandakumar2008-crat-200710987-nanocrystalline-cawo4-sample-code-ct3-3"
+        "anandakumar2008-crat-200710987-nanocrystalline-cawo4-sample-code-ct3-3",
+        "pudza2023-ma16020667-cawo4-1"
       ]
     },
     {
@@ -292816,7 +293403,7 @@
     {
       "material_system": "CdTe",
       "notes": [],
-      "direct_synthesis_route_variant_count": 158,
+      "direct_synthesis_route_variant_count": 160,
       "direct_route_record_ids": [
         "acar2009-jp811104s-cdte-2mpa-qds-3",
         "al-s12645-010-0003-3-cdte-folic-acid-nanoconjugates-1",
@@ -292846,6 +293433,7 @@
         "fang2018-s11051-018-4415-z-m-sio2-qd-znpc-hollow-nanorods-1",
         "franco2014-jp5111218-mpa-cdte-qds-1",
         "fritzinger2009-ja809436y-q-cdte-dda-2",
+        "gan2013-ijms140510397-cdte-g-1",
         "gao1998-jp9823603-cdte-nanocrystals-fraction-i-1",
         "gao2002-la015599a-pdda-cdte-green-film-2",
         "gao2002-la015599a-pdda-cdte-red-film-1",
@@ -292960,6 +293548,7 @@
         "yu2003-cm034729t-cdte-nanocrystals-with-zinc-blende-struc-2",
         "yu2003-cm034729t-cdte-rods-4",
         "yu2003-cm034729t-cdte-tetrapods-3",
+        "yu2025-j-snb-2025-138124-cds-qds-zif-8-1",
         "zanella2013-cm303022w-cdte-nanocrystal-film-2",
         "zhang2003-cdte-polymer-adma200304521-aqueous-cdte-reflux-series",
         "zhang2005-cm050260l-cdte-afcp-composites-pfc-method-2",
@@ -292991,7 +293580,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 213,
+      "public_hub_route_contributions": 215,
       "component_route_contribution_count": 55,
       "component_route_record_ids": [
         "akin2015-acs-bioconjchem-5b00491-mpegqdots-1-10-1",
@@ -293092,6 +293681,7 @@
         "fang2018-s11051-018-4415-z",
         "franco2014-jp5111218",
         "fritzinger2009-ja809436y",
+        "gan2013-ijms140510397",
         "gao1998-jp9823603",
         "gao2002-la015599a",
         "gaponik2002-jp025541k",
@@ -293191,6 +293781,7 @@
         "yu2003-cm034081k",
         "yu2003-cm034729t",
         "yu2014-am404811j",
+        "yu2025-j-snb-2025-138124",
         "zanella2013-cm303022w",
         "zeng2008-jp711395f",
         "zhang2003-cdte-polymer-adma200304521",
@@ -293434,6 +294025,12 @@
           "doi": "10.1021/ja809436y",
           "url": "https://doi.org/10.1021/ja809436y",
           "title": "In Situ Observation of Rapid Ligand Exchange in Colloidal Nanocrystal Suspensions Using Transfer NOE Nuclear Magnetic Resonance Spectroscopy"
+        },
+        {
+          "source_group": "gan2013-ijms140510397",
+          "doi": "10.3390/ijms140510397",
+          "url": "https://doi.org/10.3390/ijms140510397",
+          "title": "An Ultrasensitive Electrochemiluminescence Immunoassay for Carbohydrate Antigen 19-9 in Serum Based on Antibody Labeled Fe3O4 Nanoparticles as Capture Probes and Graphene/CdTe Quantum Dot Bionanoconjugates as Signal Amplifiers"
         },
         {
           "source_group": "gao1998-jp9823603",
@@ -294030,6 +294627,12 @@
           "title": "DNA-Conjugated Quantum Dot Nanoprobe for High-Sensitivity Fluorescent Detection of DNA and micro-RNA"
         },
         {
+          "source_group": "yu2025-j-snb-2025-138124",
+          "doi": "10.1016/j.snb.2025.138124",
+          "url": "https://doi.org/10.1016/j.snb.2025.138124",
+          "title": "Engineering binding tetracycline with CDs/QDs@MOFs nanoarchitecture for ternary fluorescence-based point-of-care testing"
+        },
+        {
           "source_group": "zanella2013-cm303022w",
           "doi": "10.1021/cm303022w",
           "url": "https://doi.org/10.1021/cm303022w",
@@ -294144,6 +294747,7 @@
         "fang2018-s11051-018-4415-z-m-sio2-qd-znpc-hollow-nanorods-1",
         "franco2014-jp5111218-mpa-cdte-qds-1",
         "fritzinger2009-ja809436y-q-cdte-dda-2",
+        "gan2013-ijms140510397-cdte-g-1",
         "gao1998-jp9823603-cdte-nanocrystals-fraction-i-1",
         "gao2002-la015599a-pdda-cdte-green-film-2",
         "gao2002-la015599a-pdda-cdte-red-film-1",
@@ -294249,6 +294853,7 @@
         "yu2003-cm034729t-cdte-nanocrystals-with-zinc-blende-struc-2",
         "yu2003-cm034729t-cdte-rods-4",
         "yu2003-cm034729t-cdte-tetrapods-3",
+        "yu2025-j-snb-2025-138124-cds-qds-zif-8-1",
         "zanella2013-cm303022w-cdte-nanocrystal-film-2",
         "zhang2003-cdte-polymer-adma200304521",
         "zhang2005-cm050260l-cdte-afcp-composites-pfc-method-2",
@@ -331602,9 +332207,11 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 11,
-      "component_route_contribution_count": 0,
-      "component_route_record_ids": [],
+      "public_hub_route_contributions": 12,
+      "component_route_contribution_count": 1,
+      "component_route_record_ids": [
+        "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1"
+      ],
       "primary_reviewed_source_count": 1,
       "material_hub_id": "mno2-7858b1",
       "material_hub_url": "material.html?id=mno2-7858b1",
@@ -331614,6 +332221,7 @@
         "ma2013-pssa-201329136",
         "ma2020-acsami-0c00917",
         "ma2021-acs-analchem-0c05102",
+        "yang2015-j-snb-2015-04-055",
         "zou2022-mno2-casein-acssuschemeng2c02981"
       ],
       "source_links": [
@@ -331646,6 +332254,12 @@
           "doi": "10.1021/acs.analchem.0c05102",
           "url": "https://doi.org/10.1021/acs.analchem.0c05102",
           "title": "Self-Catalyzed Surface Reaction-Induced Fluorescence Resonance Energy Transfer on Cysteine-Stabilized MnO2 Quantum Dots for Selective Detection of Dopamine"
+        },
+        {
+          "source_group": "yang2015-j-snb-2015-04-055",
+          "doi": "10.1016/j.snb.2015.04.055",
+          "url": "https://doi.org/10.1016/j.snb.2015.04.055",
+          "title": "Turn-on fluorescence sensor for glutathione in aqueous solutions using carbon dots–MnO2 nanocomposites"
         },
         {
           "source_group": "zou2022-mno2-casein-acssuschemeng2c02981",
@@ -340544,6 +341158,42 @@
       ]
     },
     {
+      "material_system": "PbS0.75Se0.25",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "pbs0-75se0-25-886952",
+      "material_hub_url": "material.html?id=pbs0-75se0-25-886952",
+      "source_groups": [
+        "zhu2021-inorganics9120087"
+      ],
+      "source_links": [
+        {
+          "source_group": "zhu2021-inorganics9120087",
+          "doi": "10.3390/inorganics9120087",
+          "url": "https://doi.org/10.3390/inorganics9120087",
+          "title": "PbS1−xSex-Quantum-Dot@MWCNT/P3HT Nanocomposites with Tunable Photoelectric Conversion Performance"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1"
+      ]
+    },
+    {
       "material_system": "PbSe",
       "notes": [],
       "direct_synthesis_route_variant_count": 143,
@@ -347510,8 +348160,8 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 62,
-      "component_route_contribution_count": 54,
+      "public_hub_route_contributions": 63,
+      "component_route_contribution_count": 55,
       "component_route_record_ids": [
         "al2007-ja073804o-80tio2-20sio2-1",
         "al2024-j-cej-2024-150840-sio2-ag-20-2",
@@ -347531,6 +348181,7 @@
         "fan2006-b600923a-ordered-gold-nanocrystal-silica-particle-1",
         "farmer2001-cm010291q-cds-sio2-pmma-composite-nanoparticles-1",
         "hu2010-adfm-201000711-qdmm-sio2-1",
+        "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2",
         "kan2004-1-1645639-nc-ge-nanocrystalline-germanium-embedded-1",
         "kanjilal2009-1-3183904-ge-rich-sio2-with-er-doping-1",
         "kanoun2004-1-1751227-ge-nanocrystals-embedded-in-sio2-1",
@@ -347586,6 +348237,7 @@
         "fan2006-b600923a",
         "farmer2001-cm010291q",
         "hu2010-adfm-201000711",
+        "jin2016-j-colsurfb-2016-03-030",
         "kan2004-1-1645639",
         "kanjilal2009-1-3183904",
         "kanoun2004-1-1751227",
@@ -347705,6 +348357,12 @@
           "doi": "10.1002/adfm.201000711",
           "url": "https://doi.org/10.1002/adfm.201000711",
           "title": "Stable Encapsulation of Quantum Dot Barcodes with Silica Shells"
+        },
+        {
+          "source_group": "jin2016-j-colsurfb-2016-03-030",
+          "doi": "10.1016/j.colsurfb.2016.03.030",
+          "url": "https://doi.org/10.1016/j.colsurfb.2016.03.030",
+          "title": "Glycerol-regulated facile synthesis and targeted cell imaging of highly luminescent Ag 2 Te quantum dots with tunable near-infrared emission"
         },
         {
           "source_group": "kan2004-1-1645639",
@@ -349122,7 +349780,7 @@
     {
       "material_system": "SnO2",
       "notes": [],
-      "direct_synthesis_route_variant_count": 52,
+      "direct_synthesis_route_variant_count": 53,
       "direct_route_record_ids": [
         "arsenault2011-nn2000492-i-ncato-o-1",
         "cao2024-d4tc01805b-sno2-qds-pbs-i-qds-pbs-edt-qds-1",
@@ -349163,6 +349821,7 @@
         "pinna2004-ange-200460610-sno2-nanoparticles-1",
         "reddy2007-jp069006m-sno2-mwnt-3",
         "ribeiro-2004-hydrolysis",
+        "sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1",
         "santilli1999-jp984129v-sno2-xerogel-doped-with-0-7-mol-cu-1",
         "santilli1999-jp984129v-sno2-xerogel-doped-with-5-0-mol-cu-2",
         "selvi2017-s10854-017-6465-x-0-1ctab-capped-sno2-nanoparticles-1",
@@ -349194,7 +349853,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 62,
+      "public_hub_route_contributions": 63,
       "component_route_contribution_count": 10,
       "component_route_record_ids": [
         "al2025-j-jiec-2025-04-043-gcn-snqd-1",
@@ -349240,6 +349899,7 @@
         "pinna2004-ange-200460610",
         "reddy2007-jp069006m",
         "ribeiro2004",
+        "sahu2019-j-jpcs-2019-01-023",
         "santilli1999-jp984129v",
         "selvi2017-s10854-017-6465-x",
         "torkhov2003-a-1027349509269",
@@ -349422,6 +350082,12 @@
           "title": "Study of Synthesis Variables in the Nanocrystal Growth Behavior of Tin Oxide Processed by Controlled Hydrolysis"
         },
         {
+          "source_group": "sahu2019-j-jpcs-2019-01-023",
+          "doi": "10.1016/j.jpcs.2019.01.023",
+          "url": "https://doi.org/10.1016/j.jpcs.2019.01.023",
+          "title": "Significance of oxygen defects in SnO2 quantum dots as hybrid electrochemical capacitors"
+        },
+        {
           "source_group": "santilli1999-jp984129v",
           "doi": "10.1021/jp984129v",
           "url": "https://doi.org/10.1021/jp984129v",
@@ -349524,6 +350190,7 @@
         "pinna2004-ange-200460610-sno2-nanoparticles-1",
         "reddy2007-jp069006m-sno2-mwnt-3",
         "ribeiro2004-controlled-hydrolysis",
+        "sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1",
         "santilli1999-jp984129v-sno2-xerogel-doped-with-0-7-mol-cu-1",
         "santilli1999-jp984129v-sno2-xerogel-doped-with-5-0-mol-cu-2",
         "selvi2017-s10854-017-6465-x-0-1ctab-capped-sno2-nanoparticles-1",
@@ -364923,6 +365590,42 @@
       ]
     },
     {
+      "material_system": "ZnWO4",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "pudza2023-ma16020667-znwo4-2"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "znwo4-5f7edb",
+      "material_hub_url": "material.html?id=znwo4-5f7edb",
+      "source_groups": [
+        "pudza2023-ma16020667"
+      ],
+      "source_links": [
+        {
+          "source_group": "pudza2023-ma16020667",
+          "doi": "10.3390/ma16020667",
+          "url": "https://doi.org/10.3390/ma16020667",
+          "title": "Nanocrystalline CaWO4 and ZnWO4 Tungstates for Hybrid Organic–Inorganic X-ray Detectors"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "pudza2023-ma16020667-znwo4-2"
+      ]
+    },
+    {
       "material_system": "ZnxCd1-xS",
       "notes": [],
       "direct_synthesis_route_variant_count": 0,
@@ -365799,6 +366502,42 @@
       ],
       "direct_route_recipe_family_ids": [
         "yan2016-j-msec-2016-05-123-cnds-1"
+      ]
+    },
+    {
+      "material_system": "carbon dots–MnO2",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "carbon-dots-mno2-6c8fdd",
+      "material_hub_url": "material.html?id=carbon-dots-mno2-6c8fdd",
+      "source_groups": [
+        "yang2015-j-snb-2015-04-055"
+      ],
+      "source_links": [
+        {
+          "source_group": "yang2015-j-snb-2015-04-055",
+          "doi": "10.1016/j.snb.2015.04.055",
+          "url": "https://doi.org/10.1016/j.snb.2015.04.055",
+          "title": "Turn-on fluorescence sensor for glutathione in aqueous solutions using carbon dots–MnO2 nanocomposites"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1"
       ]
     },
     {
@@ -367192,8 +367931,8 @@
   "provenance": {
     "mode": "deterministic_build_output",
     "baseline_inventory_sha256": "50722472316cf532ff12b4fc765bb80a658661d69172adec6e4439936b2221e8",
-    "reviewed_evidence_sha256": "e25d788cf774303956f6cf9cf5a96d04f0c20b63e7583982987830cb416bbbdf",
-    "record_ids_sha256": "64917819f64256c2b5cdb581820873708d281e8548bf9febf0d572f3635b9ff2",
+    "reviewed_evidence_sha256": "ff60e17f5f36fa857582fa905454c77937bd32186dfd6a38132171e80ab9c8ce",
+    "record_ids_sha256": "f4b6a979bbc90db968615cc79ba2c1581a60c8c4b67948502db8be1bc61bfe1c",
     "generated_dataset_version_observed": "0.41.2",
     "publication_verification": "Separate live deployment receipt; generation alone grants no publication credit."
   }

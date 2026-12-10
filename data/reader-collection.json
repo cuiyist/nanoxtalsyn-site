@@ -1,6 +1,6 @@
 {
   "schema_version": "mattersyn.reader-collection/1",
-  "material_families": 1441,
+  "material_families": 1445,
   "material_family_definition": "Distinct directly synthesized material systems; component-only cross-links excluded.",
   "material_systems": [
     "(4-FPEA)4AgBiI8",
@@ -56,6 +56,7 @@
     "Ag2S–Au",
     "Ag2Te",
     "Ag2Te/PbTe",
+    "Ag2Te@SiO2",
     "Ag2ZnSnS4",
     "Ag2−3xBixS",
     "Ag3AuS2",
@@ -1103,6 +1104,7 @@
     "PbS/TiO2",
     "PbS/glass",
     "PbS0.54Se0.46",
+    "PbS0.75Se0.25",
     "PbSe",
     "PbSe-NCs",
     "PbSe/CdS",
@@ -1401,6 +1403,7 @@
     "ZnTe/ZnSe",
     "ZnTe/ZnSe/ZnS",
     "ZnTi-LDH/CdS",
+    "ZnWO4",
     "ZnxCd1−xS",
     "Zr0.9Si0.3B3",
     "Zr55Al10Cu30Ni5",
@@ -1416,6 +1419,7 @@
     "ZrO2–Y2O3–CeO2",
     "ZrTi2O6",
     "carbon",
+    "carbon dots–MnO2",
     "epoxy/a-ZrP",
     "g-C3N4 QDs-ZnIn2S4",
     "g-C3N4/PAM",
@@ -1445,12 +1449,12 @@
     "γ-Fe2O3/HgS",
     "γ-Fe2O3/ZnS"
   ],
-  "contributing_papers": 3660,
+  "contributing_papers": 3667,
   "source_coverage": {
-    "total_contributing_papers": 3660,
+    "total_contributing_papers": 3667,
     "reviewed_contributing_papers": 244,
     "audited_contributing_papers": 244,
-    "machine_extracted_contributing_papers": 3416,
+    "machine_extracted_contributing_papers": 3423,
     "audited_primary_dois": [
       "10.1002/1521-4095(20021002)14:19<1405::aid-adma1405>3.0.co;2-b",
       "10.1002/adfm.200500603",
@@ -2158,6 +2162,7 @@
       "10.1016/j.colsurfa.2009.11.018",
       "10.1016/j.colsurfa.2020.124734",
       "10.1016/j.colsurfb.2013.10.033",
+      "10.1016/j.colsurfb.2016.03.030",
       "10.1016/j.colsurfb.2020.110984",
       "10.1016/j.cplett.2008.10.014",
       "10.1016/j.cplett.2020.137454",
@@ -2193,6 +2198,7 @@
       "10.1016/j.jelechem.2005.01.043",
       "10.1016/j.jelechem.2011.05.018",
       "10.1016/j.jiec.2025.04.043",
+      "10.1016/j.jpcs.2019.01.023",
       "10.1016/j.jphotobiol.2017.10.020",
       "10.1016/j.jpowsour.2014.06.104",
       "10.1016/j.jpowsour.2014.12.022",
@@ -2215,10 +2221,12 @@
       "10.1016/j.saa.2022.121028",
       "10.1016/j.saa.2022.121963",
       "10.1016/j.snb.2014.05.101",
+      "10.1016/j.snb.2015.04.055",
       "10.1016/j.snb.2017.06.118",
       "10.1016/j.snb.2019.02.042",
       "10.1016/j.snb.2020.129035",
       "10.1016/j.snb.2023.133652",
+      "10.1016/j.snb.2025.138124",
       "10.1016/j.solener.2019.02.001",
       "10.1016/j.solener.2019.02.019",
       "10.1016/j.solener.2020.02.010",
@@ -5086,12 +5094,15 @@
       "10.3390/cryst7010030",
       "10.3390/designs7010013",
       "10.3390/en13195037",
+      "10.3390/ijms140510397",
       "10.3390/ijms241612680",
       "10.3390/ijms241914501",
+      "10.3390/inorganics9120087",
       "10.3390/inorganics9120089",
       "10.3390/ma12050838",
       "10.3390/ma14040853",
       "10.3390/ma15051850",
+      "10.3390/ma16020667",
       "10.3390/ma18163844",
       "10.3390/ma9100806",
       "10.3390/mi15111297",
@@ -5117,14 +5128,14 @@
     ],
     "count_definition": "Distinct primary sources represented in regular material pages, separated by review status. Each paper counts once regardless of variants; supporting citations do not add papers. Source-extracted contributions are not independently audited or training eligible."
   },
-  "synthesis_structure_pairs": 5809,
+  "synthesis_structure_pairs": 5818,
   "audited_synthesis_structure_pairs": 864,
-  "source_extracted_record_pairs": 4945,
+  "source_extracted_record_pairs": 4954,
   "more_comprehensive_pairs": 6,
-  "partial_pairs": 5803,
+  "partial_pairs": 5812,
   "count_definition": "Audited recipe/sample rows retain their existing definition and identifiers. The display also includes one row per additional source-linked record, including supporting and assembly records. Missing product or structural details remain blank. Multiple measurements do not add rows. This display count does not grant training eligibility or establish independent physical batches.",
   "documentation_rubric": "More comprehensive means at least two source-backed quantified synthesis inputs, two source-located operations, reported temperature and duration, sample-linked phase, morphology and dimensions, and an available reference unit cell. Partial pairs lack one or more of these categories. Neither category implies a complete laboratory SOP or training readiness.",
-  "all_records": 7930,
+  "all_records": 7939,
   "experimental_series_rows": 100,
   "pairs": [
     {
@@ -434996,6 +435007,66 @@
       }
     },
     {
+      "pair_row_id": "gan2013-ijms140510397-cdte-g-1::display",
+      "record_id": "gan2013-ijms140510397-cdte-g-1",
+      "record_page_path": "records/gan2013-ijms140510397-cdte-g-1.html",
+      "source_group": "gan2013-ijms140510397",
+      "title": "Ning Gan; Jing Zhou; Ping Xiong; Tianhua Li; Shan Jiang; Yuting Cao; Qianli Jiang (2013): CdTe-G",
+      "doi": "10.3390/ijms140510397",
+      "year": 2013,
+      "method": "Synthesis as described in the source",
+      "recipe_label": "Ning Gan; Jing Zhou; Ping Xiong; Tianhua Li; Shan Jiang; Yuting Cao; Qianli Jiang (2013): CdTe-G",
+      "sample_id": "gan2013-ijms140510397-cdte-g-1--product",
+      "source_sample_label": "CdTe-G",
+      "composition": {
+        "value": "CdTe",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "gan2013-ijms140510397",
+            "locator": "Main PDF p.11"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "gan2013-ijms140510397",
+          "locator": "Main PDF p.11"
+        }
+      ],
+      "product_structure_fields": [],
+      "structural_measurements": [],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": false,
+          "reported_phase": false,
+          "reported_morphology": false,
+          "reported_dimensions": false,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "quantified_recipe_and_ordered_conditions",
+          "reported_phase",
+          "reported_morphology",
+          "reported_dimensions",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [],
+          "fields": [],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
       "pair_row_id": "gangopadhyay2024-acsanm-4c03682-teos-capped-zno-quantum-dots-1::display",
       "record_id": "gangopadhyay2024-acsanm-4c03682-teos-capped-zno-quantum-dots-1",
       "record_page_path": "records/gangopadhyay2024-acsanm-4c03682-teos-capped-zno-quantum-dots-1.html",
@@ -508002,6 +508073,336 @@
                 "evidence": [
                   {
                     "source_id": "jin2014-jp508814y",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
+      "pair_row_id": "jin2016-j-colsurfb-2016-03-030-ag2te-qds-1::display",
+      "record_id": "jin2016-j-colsurfb-2016-03-030-ag2te-qds-1",
+      "record_page_path": "records/jin2016-j-colsurfb-2016-03-030-ag2te-qds-1.html",
+      "source_group": "jin2016-j-colsurfb-2016-03-030",
+      "title": "Hui Jin; Rijun Gui; Jie Sun; Yanfeng Wang (2016): Ag2Te QDs",
+      "doi": "10.1016/j.colsurfb.2016.03.030",
+      "year": 2016,
+      "method": "Heat-up",
+      "recipe_label": "Hui Jin; Rijun Gui; Jie Sun; Yanfeng Wang (2016): Ag2Te QDs",
+      "sample_id": "jin2016-j-colsurfb-2016-03-030-ag2te-qds-1--product",
+      "source_sample_label": "Ag2Te QDs",
+      "composition": {
+        "value": "Ag2Te",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "jin2016-j-colsurfb-2016-03-030",
+            "locator": "Main PDF p.1"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "jin2016-j-colsurfb-2016-03-030",
+          "locator": "Main PDF p.2"
+        }
+      ],
+      "product_structure_fields": [],
+      "structural_measurements": [
+        {
+          "measurement_id": "jin2016-j-colsurfb-2016-03-030-ag2te-qds-1--size",
+          "property": "particle_size",
+          "descriptor_field": "morphology.dimensions",
+          "value": {
+            "value": 8.1,
+            "minimum": null,
+            "maximum": null,
+            "unit": "nm",
+            "status": "reported",
+            "approximate": false,
+            "qualifier": "",
+            "basis": "",
+            "raw_text": "8.1 nm",
+            "evidence": [
+              {
+                "source_id": "jin2016-j-colsurfb-2016-03-030",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "derivation": null
+          },
+          "technique": "not reported",
+          "conditions": "",
+          "evidence": [
+            {
+              "source_id": "jin2016-j-colsurfb-2016-03-030",
+              "locator": "Main PDF p.4"
+            }
+          ]
+        }
+      ],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": false,
+          "reported_phase": false,
+          "reported_morphology": false,
+          "reported_dimensions": true,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "quantified_recipe_and_ordered_conditions",
+          "reported_phase",
+          "reported_morphology",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "jin2016-j-colsurfb-2016-03-030-ag2te-qds-1--glycerol",
+            "jin2016-j-colsurfb-2016-03-030-ag2te-qds-1--silver-acetate",
+            "jin2016-j-colsurfb-2016-03-030-ag2te-qds-1--sodium-tellurite"
+          ],
+          "fields": [
+            {
+              "material_id": "jin2016-j-colsurfb-2016-03-030-ag2te-qds-1--silver-acetate",
+              "pointer": "/materials/0/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.3,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.3 mmol",
+                "evidence": [
+                  {
+                    "source_id": "jin2016-j-colsurfb-2016-03-030",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "jin2016-j-colsurfb-2016-03-030-ag2te-qds-1--sodium-tellurite",
+              "pointer": "/materials/1/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.15,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.15 mmol",
+                "evidence": [
+                  {
+                    "source_id": "jin2016-j-colsurfb-2016-03-030",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "jin2016-j-colsurfb-2016-03-030-ag2te-qds-1--glycerol",
+              "pointer": "/materials/3/quantities/volume",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 10,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mL",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "10 mL",
+                "evidence": [
+                  {
+                    "source_id": "jin2016-j-colsurfb-2016-03-030",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
+      "pair_row_id": "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2::display",
+      "record_id": "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2",
+      "record_page_path": "records/jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2.html",
+      "source_group": "jin2016-j-colsurfb-2016-03-030",
+      "title": "Hui Jin; Rijun Gui; Jie Sun; Yanfeng Wang (2016): Ag2Te@SiO2-NH2",
+      "doi": "10.1016/j.colsurfb.2016.03.030",
+      "year": 2016,
+      "method": "Heat-up",
+      "recipe_label": "Hui Jin; Rijun Gui; Jie Sun; Yanfeng Wang (2016): Ag2Te@SiO2-NH2",
+      "sample_id": "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2--product",
+      "source_sample_label": "Ag2Te@SiO2-NH2",
+      "composition": {
+        "value": "Ag2Te@SiO2",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "jin2016-j-colsurfb-2016-03-030",
+            "locator": "Main PDF p.1"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "jin2016-j-colsurfb-2016-03-030",
+          "locator": "Main PDF p.2"
+        }
+      ],
+      "product_structure_fields": [],
+      "structural_measurements": [
+        {
+          "measurement_id": "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2--size",
+          "property": "particle_size",
+          "descriptor_field": "morphology.dimensions",
+          "value": {
+            "value": 9.5,
+            "minimum": null,
+            "maximum": null,
+            "unit": "nm",
+            "status": "reported",
+            "approximate": false,
+            "qualifier": "",
+            "basis": "",
+            "raw_text": "9.5 nm",
+            "evidence": [
+              {
+                "source_id": "jin2016-j-colsurfb-2016-03-030",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "derivation": null
+          },
+          "technique": "not reported",
+          "conditions": "",
+          "evidence": [
+            {
+              "source_id": "jin2016-j-colsurfb-2016-03-030",
+              "locator": "Main PDF p.4"
+            }
+          ]
+        }
+      ],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": false,
+          "reported_phase": false,
+          "reported_morphology": false,
+          "reported_dimensions": true,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "quantified_recipe_and_ordered_conditions",
+          "reported_phase",
+          "reported_morphology",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2--glycerol",
+            "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2--sodium-tellurite",
+            "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2--tetraethyl-orthosilicate"
+          ],
+          "fields": [
+            {
+              "material_id": "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2--sodium-tellurite",
+              "pointer": "/materials/0/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.15,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.15 mmol",
+                "evidence": [
+                  {
+                    "source_id": "jin2016-j-colsurfb-2016-03-030",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2--glycerol",
+              "pointer": "/materials/2/quantities/volume",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 10,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mL",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "10 mL",
+                "evidence": [
+                  {
+                    "source_id": "jin2016-j-colsurfb-2016-03-030",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "jin2016-j-colsurfb-2016-03-030-ag2te-sio2-nh2-2--tetraethyl-orthosilicate",
+              "pointer": "/materials/3/quantities/volume",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 1,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mL",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "1 mL",
+                "evidence": [
+                  {
+                    "source_id": "jin2016-j-colsurfb-2016-03-030",
                     "locator": "Main PDF p.2"
                   }
                 ],
@@ -710649,6 +711050,366 @@
       }
     },
     {
+      "pair_row_id": "pudza2023-ma16020667-cawo4-1::display",
+      "record_id": "pudza2023-ma16020667-cawo4-1",
+      "record_page_path": "records/pudza2023-ma16020667-cawo4-1.html",
+      "source_group": "pudza2023-ma16020667",
+      "title": "Inga Pudza; Kaspars Pudzs; Andrejs Tokmakovs; Normunds Ralfs Strautnieks; Aleksandr Kalinko; Alexei Kuzmin (2023): CaWO4",
+      "doi": "10.3390/ma16020667",
+      "year": 2023,
+      "method": "Hydrothermal",
+      "recipe_label": "Inga Pudza; Kaspars Pudzs; Andrejs Tokmakovs; Normunds Ralfs Strautnieks; Aleksandr Kalinko; Alexei Kuzmin (2023): CaWO4",
+      "sample_id": "pudza2023-ma16020667-cawo4-1--product",
+      "source_sample_label": "CaWO4",
+      "composition": {
+        "value": "CaWO4",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "pudza2023-ma16020667",
+            "locator": "Main PDF p.2"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "pudza2023-ma16020667",
+          "locator": "Main PDF p.2"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "value": "tetragonal",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "pudza2023-ma16020667",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "sphere",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "pudza2023-ma16020667",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [
+        {
+          "measurement_id": "pudza2023-ma16020667-cawo4-1--size",
+          "property": "crystallite_size",
+          "descriptor_field": "crystal_structure.coherence_length",
+          "value": {
+            "value": 43,
+            "minimum": null,
+            "maximum": null,
+            "unit": "nm",
+            "status": "reported",
+            "approximate": false,
+            "qualifier": "",
+            "basis": "",
+            "raw_text": "43 nm",
+            "evidence": [
+              {
+                "source_id": "pudza2023-ma16020667",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "derivation": null
+          },
+          "technique": "XRD",
+          "conditions": "",
+          "evidence": [
+            {
+              "source_id": "pudza2023-ma16020667",
+              "locator": "Main PDF p.4"
+            }
+          ]
+        }
+      ],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": true,
+          "reported_phase": true,
+          "reported_morphology": true,
+          "reported_dimensions": false,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "reported_dimensions",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "pudza2023-ma16020667-cawo4-1--cacl2",
+            "pudza2023-ma16020667-cawo4-1--citric-acid"
+          ],
+          "fields": [
+            {
+              "material_id": "pudza2023-ma16020667-cawo4-1--cacl2",
+              "pointer": "/materials/0/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 3,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "3 mmol",
+                "evidence": [
+                  {
+                    "source_id": "pudza2023-ma16020667",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "pudza2023-ma16020667-cawo4-1--citric-acid",
+              "pointer": "/materials/2/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 1.5,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "1.5 mmol",
+                "evidence": [
+                  {
+                    "source_id": "pudza2023-ma16020667",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
+      "pair_row_id": "pudza2023-ma16020667-znwo4-2::display",
+      "record_id": "pudza2023-ma16020667-znwo4-2",
+      "record_page_path": "records/pudza2023-ma16020667-znwo4-2.html",
+      "source_group": "pudza2023-ma16020667",
+      "title": "Inga Pudza; Kaspars Pudzs; Andrejs Tokmakovs; Normunds Ralfs Strautnieks; Aleksandr Kalinko; Alexei Kuzmin (2023): ZnWO4",
+      "doi": "10.3390/ma16020667",
+      "year": 2023,
+      "method": "Hydrothermal",
+      "recipe_label": "Inga Pudza; Kaspars Pudzs; Andrejs Tokmakovs; Normunds Ralfs Strautnieks; Aleksandr Kalinko; Alexei Kuzmin (2023): ZnWO4",
+      "sample_id": "pudza2023-ma16020667-znwo4-2--product",
+      "source_sample_label": "ZnWO4",
+      "composition": {
+        "value": "ZnWO4",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "pudza2023-ma16020667",
+            "locator": "Main PDF p.2"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "pudza2023-ma16020667",
+          "locator": "Main PDF p.2"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "value": "monoclinic",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "pudza2023-ma16020667",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "rod",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "pudza2023-ma16020667",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [
+        {
+          "measurement_id": "pudza2023-ma16020667-znwo4-2--size",
+          "property": "crystallite_size",
+          "descriptor_field": "crystal_structure.coherence_length",
+          "value": {
+            "value": 30,
+            "minimum": null,
+            "maximum": null,
+            "unit": "nm",
+            "status": "reported",
+            "approximate": false,
+            "qualifier": "",
+            "basis": "",
+            "raw_text": "30 nm",
+            "evidence": [
+              {
+                "source_id": "pudza2023-ma16020667",
+                "locator": "Main PDF p.4"
+              }
+            ],
+            "derivation": null
+          },
+          "technique": "XRD",
+          "conditions": "",
+          "evidence": [
+            {
+              "source_id": "pudza2023-ma16020667",
+              "locator": "Main PDF p.4"
+            }
+          ]
+        }
+      ],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": true,
+          "reported_phase": true,
+          "reported_morphology": true,
+          "reported_dimensions": false,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "reported_dimensions",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "pudza2023-ma16020667-znwo4-2--citric-acid",
+            "pudza2023-ma16020667-znwo4-2--na2wo42h2o",
+            "pudza2023-ma16020667-znwo4-2--zn-no3-26h2o"
+          ],
+          "fields": [
+            {
+              "material_id": "pudza2023-ma16020667-znwo4-2--zn-no3-26h2o",
+              "pointer": "/materials/0/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 3,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "3 mmol",
+                "evidence": [
+                  {
+                    "source_id": "pudza2023-ma16020667",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "pudza2023-ma16020667-znwo4-2--na2wo42h2o",
+              "pointer": "/materials/1/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 3,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "3 mmol",
+                "evidence": [
+                  {
+                    "source_id": "pudza2023-ma16020667",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "pudza2023-ma16020667-znwo4-2--citric-acid",
+              "pointer": "/materials/2/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 1.5,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mmol",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "1.5 mmol",
+                "evidence": [
+                  {
+                    "source_id": "pudza2023-ma16020667",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
       "pair_row_id": "puglisi2006-1-2359626-si-nanocrystals-si-ncs-by-cvd-1::display",
       "record_id": "puglisi2006-1-2359626-si-nanocrystals-si-ncs-by-cvd-1",
       "record_page_path": "records/puglisi2006-1-2359626-si-nanocrystals-si-ncs-by-cvd-1.html",
@@ -743684,6 +744445,173 @@
                   {
                     "source_id": "sahoo2005-jp050202n",
                     "locator": "Main PDF p.1"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
+      "pair_row_id": "sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1::display",
+      "record_id": "sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1",
+      "record_page_path": "records/sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1.html",
+      "source_group": "sahu2019-j-jpcs-2019-01-023",
+      "title": "Binaya Kumar Sahu; A. Das (2019): SnO2 quantum dots in carbon paper (C-10)",
+      "doi": "10.1016/j.jpcs.2019.01.023",
+      "year": 2019,
+      "method": "Synthesis as described in the source",
+      "recipe_label": "Binaya Kumar Sahu; A. Das (2019): SnO2 quantum dots in carbon paper (C-10)",
+      "sample_id": "sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1--product",
+      "source_sample_label": "SnO2 quantum dots in carbon paper (C-10)",
+      "composition": {
+        "value": "SnO2",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "sahu2019-j-jpcs-2019-01-023",
+            "locator": "Main PDF p.2"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "sahu2019-j-jpcs-2019-01-023",
+          "locator": "Main PDF p.2"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "value": "rutile",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "sahu2019-j-jpcs-2019-01-023",
+                "locator": "Main PDF p.2"
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "quantum dots",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "sahu2019-j-jpcs-2019-01-023",
+                "locator": "Main PDF p.2"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [
+        {
+          "measurement_id": "sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1--size",
+          "property": "particle_size",
+          "descriptor_field": "morphology.dimensions",
+          "value": {
+            "value": 2.4,
+            "minimum": null,
+            "maximum": null,
+            "unit": "nm",
+            "status": "reported",
+            "approximate": false,
+            "qualifier": "",
+            "basis": "",
+            "raw_text": "2.4 nm",
+            "evidence": [
+              {
+                "source_id": "sahu2019-j-jpcs-2019-01-023",
+                "locator": "Main PDF p.2"
+              }
+            ],
+            "derivation": null
+          },
+          "technique": "TEM",
+          "conditions": "",
+          "evidence": [
+            {
+              "source_id": "sahu2019-j-jpcs-2019-01-023",
+              "locator": "Main PDF p.2"
+            }
+          ]
+        }
+      ],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": true,
+          "reported_phase": true,
+          "reported_morphology": true,
+          "reported_dimensions": true,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1--nh4oh",
+            "sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1--sncl4"
+          ],
+          "fields": [
+            {
+              "material_id": "sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1--sncl4",
+              "pointer": "/materials/0/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.05,
+                "minimum": null,
+                "maximum": null,
+                "unit": "M",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.05 M",
+                "evidence": [
+                  {
+                    "source_id": "sahu2019-j-jpcs-2019-01-023",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "sahu2019-j-jpcs-2019-01-023-sno2-quantum-dots-in-carbon-paper-c-10-1--nh4oh",
+              "pointer": "/materials/1/quantities/concentration",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.05,
+                "minimum": null,
+                "maximum": null,
+                "unit": "M",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.05 M",
+                "evidence": [
+                  {
+                    "source_id": "sahu2019-j-jpcs-2019-01-023",
+                    "locator": "Main PDF p.2"
                   }
                 ],
                 "derivation": null
@@ -887321,6 +888249,232 @@
       }
     },
     {
+      "pair_row_id": "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1::display",
+      "record_id": "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1",
+      "record_page_path": "records/yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1.html",
+      "source_group": "yang2015-j-snb-2015-04-055",
+      "title": "Chunlei Yang; Wenping Deng; Haiyun Liu; Shenguang Ge; Mei Yan (2015): CDs–MnO2 nanocomposites",
+      "doi": "10.1016/j.snb.2015.04.055",
+      "year": 2015,
+      "method": "One-step",
+      "recipe_label": "Chunlei Yang; Wenping Deng; Haiyun Liu; Shenguang Ge; Mei Yan (2015): CDs–MnO2 nanocomposites",
+      "sample_id": "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1--product",
+      "source_sample_label": "CDs–MnO2 nanocomposites",
+      "composition": {
+        "value": "carbon dots–MnO2",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "yang2015-j-snb-2015-04-055",
+            "locator": "Main PDF p.1"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "yang2015-j-snb-2015-04-055",
+          "locator": "Main PDF p.2"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "nanoflower-like",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "yang2015-j-snb-2015-04-055",
+                "locator": "Main PDF p.1"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [
+        {
+          "measurement_id": "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1--size",
+          "property": "diameter",
+          "descriptor_field": "morphology.dimensions",
+          "value": {
+            "value": 200,
+            "minimum": null,
+            "maximum": null,
+            "unit": "nm",
+            "status": "reported",
+            "approximate": false,
+            "qualifier": "",
+            "basis": "",
+            "raw_text": "200 nm",
+            "evidence": [
+              {
+                "source_id": "yang2015-j-snb-2015-04-055",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "derivation": null
+          },
+          "technique": "TEM",
+          "conditions": "",
+          "evidence": [
+            {
+              "source_id": "yang2015-j-snb-2015-04-055",
+              "locator": "Main PDF p.3"
+            }
+          ]
+        }
+      ],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": true,
+          "reported_phase": false,
+          "reported_morphology": true,
+          "reported_dimensions": true,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "reported_phase",
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1--aeapms",
+            "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1--citric-acid-anhydrous",
+            "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1--edchcl",
+            "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1--kmno4",
+            "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1--oleic-acid"
+          ],
+          "fields": [
+            {
+              "material_id": "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1--aeapms",
+              "pointer": "/materials/0/quantities/volume",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 10,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mL",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "10 mL",
+                "evidence": [
+                  {
+                    "source_id": "yang2015-j-snb-2015-04-055",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1--citric-acid-anhydrous",
+              "pointer": "/materials/1/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.5,
+                "minimum": null,
+                "maximum": null,
+                "unit": "g",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.5 g",
+                "evidence": [
+                  {
+                    "source_id": "yang2015-j-snb-2015-04-055",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1--kmno4",
+              "pointer": "/materials/2/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.25,
+                "minimum": null,
+                "maximum": null,
+                "unit": "g",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.25 g",
+                "evidence": [
+                  {
+                    "source_id": "yang2015-j-snb-2015-04-055",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1--oleic-acid",
+              "pointer": "/materials/3/quantities/volume",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 2.5,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mL",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "2.5 mL",
+                "evidence": [
+                  {
+                    "source_id": "yang2015-j-snb-2015-04-055",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "yang2015-j-snb-2015-04-055-cdsmno2-nanocomposites-1--edchcl",
+              "pointer": "/materials/5/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 3,
+                "minimum": null,
+                "maximum": null,
+                "unit": "mg",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "3 mg",
+                "evidence": [
+                  {
+                    "source_id": "yang2015-j-snb-2015-04-055",
+                    "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
       "pair_row_id": "yang2016-c6nr07155d-fe3o4-cncs-138-nm-1::display",
       "record_id": "yang2016-c6nr07155d-fe3o4-cncs-138-nm-1",
       "record_page_path": "records/yang2016-c6nr07155d-fe3o4-cncs-138-nm-1.html",
@@ -907551,6 +908705,293 @@
                   }
                 ],
                 "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
+      "pair_row_id": "yu2025-j-snb-2025-138124-cds-qds-zif-8-1::display",
+      "record_id": "yu2025-j-snb-2025-138124-cds-qds-zif-8-1",
+      "record_page_path": "records/yu2025-j-snb-2025-138124-cds-qds-zif-8-1.html",
+      "source_group": "yu2025-j-snb-2025-138124",
+      "title": "Kun Yu; Xia Zhao; Shun Wang; Yuzhi Gao; Tuo Ji; Yuze Chen; Xuzhu Gao; Hao Wang; Mengke Wang (2025): CDs/QDs@ZIF-8",
+      "doi": "10.1016/j.snb.2025.138124",
+      "year": 2025,
+      "method": "One-pot synthesis",
+      "recipe_label": "Kun Yu; Xia Zhao; Shun Wang; Yuzhi Gao; Tuo Ji; Yuze Chen; Xuzhu Gao; Hao Wang; Mengke Wang (2025): CDs/QDs@ZIF-8",
+      "sample_id": "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--product",
+      "source_sample_label": "CDs/QDs@ZIF-8",
+      "composition": {
+        "evidence": [
+          {
+            "locator": "Main PDF p.3",
+            "source_id": "yu2025-j-snb-2025-138124"
+          }
+        ],
+        "note": "",
+        "status": "reported",
+        "value": "carbon dots, CdTe quantum dots, ZIF-8"
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "locator": "Main PDF p.3",
+          "source_id": "yu2025-j-snb-2025-138124"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "evidence": [
+              {
+                "locator": "Main PDF p.5",
+                "source_id": "yu2025-j-snb-2025-138124"
+              }
+            ],
+            "note": "",
+            "status": "reported",
+            "value": "crystalline"
+          }
+        },
+        {
+          "kind": "morphology",
+          "value": {
+            "evidence": [
+              {
+                "locator": "Main PDF p.4",
+                "source_id": "yu2025-j-snb-2025-138124"
+              }
+            ],
+            "note": "",
+            "status": "reported",
+            "value": "rhombic dodecahedral"
+          }
+        }
+      ],
+      "structural_measurements": [
+        {
+          "measurement_id": "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--size",
+          "property": "diameter",
+          "descriptor_field": "morphology.dimensions",
+          "value": {
+            "approximate": false,
+            "basis": "",
+            "derivation": null,
+            "evidence": [
+              {
+                "locator": "Main PDF p.4",
+                "source_id": "yu2025-j-snb-2025-138124"
+              }
+            ],
+            "maximum": null,
+            "minimum": null,
+            "qualifier": "",
+            "raw_text": "120 nm",
+            "status": "reported",
+            "unit": "nm",
+            "value": 120
+          },
+          "technique": "TEM",
+          "conditions": "",
+          "evidence": [
+            {
+              "locator": "Main PDF p.4",
+              "source_id": "yu2025-j-snb-2025-138124"
+            }
+          ]
+        }
+      ],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": true,
+          "reported_phase": true,
+          "reported_morphology": true,
+          "reported_dimensions": true,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--2-mi",
+            "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--cdcl2",
+            "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--citric-acid",
+            "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--l-cysteine",
+            "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--nabh4",
+            "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--tellurium-powder",
+            "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--thioglycolic-acid"
+          ],
+          "fields": [
+            {
+              "material_id": "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--l-cysteine",
+              "pointer": "/materials/0/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "approximate": false,
+                "basis": "",
+                "derivation": null,
+                "evidence": [
+                  {
+                    "locator": "Main PDF p.3",
+                    "source_id": "yu2025-j-snb-2025-138124"
+                  }
+                ],
+                "maximum": null,
+                "minimum": null,
+                "qualifier": "",
+                "raw_text": "0.5 g",
+                "status": "reported",
+                "unit": "g",
+                "value": 0.5
+              }
+            },
+            {
+              "material_id": "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--citric-acid",
+              "pointer": "/materials/1/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "approximate": false,
+                "basis": "",
+                "derivation": null,
+                "evidence": [
+                  {
+                    "locator": "Main PDF p.3",
+                    "source_id": "yu2025-j-snb-2025-138124"
+                  }
+                ],
+                "maximum": null,
+                "minimum": null,
+                "qualifier": "",
+                "raw_text": "1 g",
+                "status": "reported",
+                "unit": "g",
+                "value": 1
+              }
+            },
+            {
+              "material_id": "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--tellurium-powder",
+              "pointer": "/materials/2/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "approximate": false,
+                "basis": "",
+                "derivation": null,
+                "evidence": [
+                  {
+                    "locator": "Main PDF p.3",
+                    "source_id": "yu2025-j-snb-2025-138124"
+                  }
+                ],
+                "maximum": null,
+                "minimum": null,
+                "qualifier": "",
+                "raw_text": "80 mg",
+                "status": "reported",
+                "unit": "mg",
+                "value": 80
+              }
+            },
+            {
+              "material_id": "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--nabh4",
+              "pointer": "/materials/3/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "approximate": false,
+                "basis": "",
+                "derivation": null,
+                "evidence": [
+                  {
+                    "locator": "Main PDF p.3",
+                    "source_id": "yu2025-j-snb-2025-138124"
+                  }
+                ],
+                "maximum": null,
+                "minimum": null,
+                "qualifier": "",
+                "raw_text": "160 mg",
+                "status": "reported",
+                "unit": "mg",
+                "value": 160
+              }
+            },
+            {
+              "material_id": "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--cdcl2",
+              "pointer": "/materials/4/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "approximate": false,
+                "basis": "",
+                "derivation": null,
+                "evidence": [
+                  {
+                    "locator": "Main PDF p.3",
+                    "source_id": "yu2025-j-snb-2025-138124"
+                  }
+                ],
+                "maximum": null,
+                "minimum": null,
+                "qualifier": "",
+                "raw_text": "3 mmol",
+                "status": "reported",
+                "unit": "mmol",
+                "value": 3
+              }
+            },
+            {
+              "material_id": "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--thioglycolic-acid",
+              "pointer": "/materials/5/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "approximate": false,
+                "basis": "",
+                "derivation": null,
+                "evidence": [
+                  {
+                    "locator": "Main PDF p.3",
+                    "source_id": "yu2025-j-snb-2025-138124"
+                  }
+                ],
+                "maximum": null,
+                "minimum": null,
+                "qualifier": "",
+                "raw_text": "6 mmol",
+                "status": "reported",
+                "unit": "mmol",
+                "value": 6
+              }
+            },
+            {
+              "material_id": "yu2025-j-snb-2025-138124-cds-qds-zif-8-1--2-mi",
+              "pointer": "/materials/6/quantities/amount",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "approximate": false,
+                "basis": "",
+                "derivation": null,
+                "evidence": [
+                  {
+                    "locator": "Main PDF p.3",
+                    "source_id": "yu2025-j-snb-2025-138124"
+                  }
+                ],
+                "maximum": null,
+                "minimum": null,
+                "qualifier": "",
+                "raw_text": "8 mmol",
+                "status": "reported",
+                "unit": "mmol",
+                "value": 8
               }
             }
           ],
@@ -949645,6 +951086,197 @@
                   {
                     "source_id": "zhu2018-s11671-017-2421-1",
                     "locator": "Main PDF p.2"
+                  }
+                ],
+                "derivation": null
+              }
+            }
+          ],
+          "scope": "Source-backed quantitative input fields present in the record. This does not establish that all reagent charges are known or that the recipe is complete."
+        },
+        "qualification": "Documentation categories only. A reference cell is not a measured sample structure; missing details, source conflicts and task-specific eligibility remain in the source record."
+      }
+    },
+    {
+      "pair_row_id": "zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1::display",
+      "record_id": "zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1",
+      "record_page_path": "records/zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1.html",
+      "source_group": "zhu2021-inorganics9120087",
+      "title": "He Zhu; Huilin Hu; Minheng Ye; Jinhua Ye; Defa Wang (2021): PbS0.75Se0.25-QD@MWCNT/P3HT",
+      "doi": "10.3390/inorganics9120087",
+      "year": 2021,
+      "method": "Hot injection",
+      "recipe_label": "He Zhu; Huilin Hu; Minheng Ye; Jinhua Ye; Defa Wang (2021): PbS0.75Se0.25-QD@MWCNT/P3HT",
+      "sample_id": "zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1--product",
+      "source_sample_label": "PbS0.75Se0.25-QD@MWCNT/P3HT",
+      "composition": {
+        "value": "PbS0.75Se0.25",
+        "status": "reported",
+        "evidence": [
+          {
+            "source_id": "zhu2021-inorganics9120087",
+            "locator": "Main PDF p.1"
+          }
+        ],
+        "note": ""
+      },
+      "recipe_link": "explicit",
+      "recipe_link_evidence": [
+        {
+          "source_id": "zhu2021-inorganics9120087",
+          "locator": "Main PDF p.6"
+        }
+      ],
+      "product_structure_fields": [
+        {
+          "kind": "phase",
+          "value": {
+            "value": "halite",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "zhu2021-inorganics9120087",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "kind": "morphology",
+          "value": {
+            "value": "sphere",
+            "status": "reported",
+            "evidence": [
+              {
+                "source_id": "zhu2021-inorganics9120087",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ],
+      "structural_measurements": [
+        {
+          "measurement_id": "zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1--size",
+          "property": "diameter",
+          "descriptor_field": "morphology.dimensions",
+          "value": {
+            "value": 5.5,
+            "minimum": null,
+            "maximum": null,
+            "unit": "nm",
+            "status": "reported",
+            "approximate": false,
+            "qualifier": "",
+            "basis": "",
+            "raw_text": "5.5 nm",
+            "evidence": [
+              {
+                "source_id": "zhu2021-inorganics9120087",
+                "locator": "Main PDF p.3"
+              }
+            ],
+            "derivation": null
+          },
+          "technique": "TEM",
+          "conditions": "",
+          "evidence": [
+            {
+              "source_id": "zhu2021-inorganics9120087",
+              "locator": "Main PDF p.3"
+            }
+          ]
+        }
+      ],
+      "review_status": "source_extracted",
+      "display_pair_basis": "one_record",
+      "cross_record_sample_deduplication": "not_assessed",
+      "documentation": {
+        "category": "partial",
+        "checks": {
+          "quantified_recipe_and_ordered_conditions": true,
+          "reported_phase": true,
+          "reported_morphology": true,
+          "reported_dimensions": true,
+          "reference_unit_cell_available": false
+        },
+        "missing_categories": [
+          "reference_unit_cell_available"
+        ],
+        "reference_ids": [],
+        "quantified_input_evidence": {
+          "material_ids": [
+            "zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1--pbcl2",
+            "zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1--selenium",
+            "zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1--sulfur"
+          ],
+          "fields": [
+            {
+              "material_id": "zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1--pbcl2",
+              "pointer": "/materials/0/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.278,
+                "minimum": null,
+                "maximum": null,
+                "unit": "g",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.278 g",
+                "evidence": [
+                  {
+                    "source_id": "zhu2021-inorganics9120087",
+                    "locator": "Main PDF p.6"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1--sulfur",
+              "pointer": "/materials/1/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.128,
+                "minimum": null,
+                "maximum": null,
+                "unit": "g",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.128 g",
+                "evidence": [
+                  {
+                    "source_id": "zhu2021-inorganics9120087",
+                    "locator": "Main PDF p.6"
+                  }
+                ],
+                "derivation": null
+              }
+            },
+            {
+              "material_id": "zhu2021-inorganics9120087-pbs0-75se0-25-qd-mwcnt-p3ht-1--selenium",
+              "pointer": "/materials/2/quantities/mass",
+              "binding_basis": "quantity of this named material",
+              "quantity": {
+                "value": 0.316,
+                "minimum": null,
+                "maximum": null,
+                "unit": "g",
+                "status": "reported",
+                "approximate": false,
+                "qualifier": "",
+                "basis": "",
+                "raw_text": "0.316 g",
+                "evidence": [
+                  {
+                    "source_id": "zhu2021-inorganics9120087",
+                    "locator": "Main PDF p.6"
                   }
                 ],
                 "derivation": null
