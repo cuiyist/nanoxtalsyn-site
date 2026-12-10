@@ -4,18 +4,18 @@
   "summary": {
     "candidate_groups_without_local_documents": 394,
     "local_document_files_indexed": 7373,
-    "local_paper_groups_indexed": 6609,
+    "local_paper_groups_indexed": 6619,
     "paper_candidate_groups_total": 4570,
     "unique_document_content_hashes": 6857,
     "historical_augmented_library_groups": 4214,
     "frozen_intake_local_paper_groups": 4176,
-    "curated_library_additions": 2433,
-    "canonical_records": 7898,
-    "reviewed_literature_records": 7798,
-    "reviewed_literature_source_groups": 3628,
+    "curated_library_additions": 2443,
+    "canonical_records": 7930,
+    "reviewed_literature_records": 7830,
+    "reviewed_literature_source_groups": 3659,
     "published_benchmark_rows": 100,
     "published_benchmark_source_groups": 1,
-    "total_canonical_source_groups": 3629,
+    "total_canonical_source_groups": 3660,
     "formal_full_main_and_matched_si_reviews": 41,
     "formal_full_review_pages": 793,
     "formal_full_main_reviews_si_unverified": 104,
@@ -27,38 +27,38 @@
     "legacy_main_article_reviews_si_unverified": 2,
     "legacy_main_pages_inspected": 13,
     "selected_recipe_figure_review_sources": 93,
-    "local_groups_without_canonical_records": 2980,
-    "synthesis_route_variant_records": 6069,
+    "local_groups_without_canonical_records": 2959,
+    "synthesis_route_variant_records": 6101,
     "contextual_control_variant_records": 108,
     "shared_preparation_workup_characterization_assay_procedures": 1018,
-    "nonprocedure_literature_records": 6780,
+    "nonprocedure_literature_records": 6812,
     "literature_record_type_counts": {
       "experiment": 45,
-      "literature_protocol": 5868,
+      "literature_protocol": 5900,
       "observation": 565,
       "procedure": 1018,
       "protocol_variant": 302
     },
     "canonical_record_type_counts": {
       "experiment": 145,
-      "literature_protocol": 5868,
+      "literature_protocol": 5900,
       "observation": 565,
       "procedure": 1018,
       "protocol_variant": 302
     },
-    "literature_recipe_family_ids": 5309,
-    "primary_synthesis_recipe_family_ids": 5247,
-    "public_material_hubs": 1608,
-    "direct_synthesis_target_systems": 1433,
-    "component_only_hubs": 175,
-    "all_nonprocedure_literature_product_identity_categories_including_controls": 1539,
+    "literature_recipe_family_ids": 5341,
+    "primary_synthesis_recipe_family_ids": 5279,
+    "public_material_hubs": 1617,
+    "direct_synthesis_target_systems": 1441,
+    "component_only_hubs": 176,
+    "all_nonprocedure_literature_product_identity_categories_including_controls": 1547,
     "independent_experiment_count": null,
     "full_corpus_distinct_synthesized_material_count": null,
     "full_corpus_recipe_count": null,
     "verified_exact_structure_recipe_pairs": 0,
     "exact_coordinate_training_ready_records": 0,
     "contextual_observation_records": 565,
-    "recipe_or_control_literature_records": 6177,
+    "recipe_or_control_literature_records": 6209,
     "contextual_observation_family_ids": 118,
     "source_checked_synthesis_structure_rows": 864,
     "source_groups_with_synthesis_structure_rows": 193,
@@ -454,6 +454,7 @@
       "CdSe@SiO2",
       "CdSe@ZnS",
       "CdSe@ZnS/ZnS",
+      "CdSe@ZnSe",
       "CdSeS",
       "CdSeS-ZnS",
       "CdSeS/ZnS",
@@ -494,6 +495,7 @@
       "CdTeSe",
       "CdTeSe/CdZnS",
       "CdTexSe1-x",
+      "CdWO4",
       "CdZnS/ZnS",
       "CdZnSe",
       "CdZnSe/Cd0.2Zn0.8S/ZnS",
@@ -559,6 +561,7 @@
       "CoPt3",
       "CoPtP",
       "CoS",
+      "CoS/g-C3N4",
       "CoS2",
       "CoSi2",
       "CoWO4",
@@ -774,6 +777,7 @@
       "Fe3O4",
       "Fe3O4-GQD",
       "Fe3O4/Au",
+      "Fe3O4/C",
       "Fe3O4/CdS",
       "Fe3O4/CdSe",
       "Fe3O4/CdSe/ZnS/SiO2",
@@ -1295,6 +1299,7 @@
       "Sn4P3",
       "Sn:In2O3",
       "SnO2",
+      "SnO2/C3N4",
       "SnO2/Pd",
       "SnO2/R-Fe2O3",
       "SnO2/graphene",
@@ -1411,6 +1416,7 @@
       "ZnFe2O4",
       "ZnGa2O4",
       "ZnGa2O4:Cr3+",
+      "ZnIn2S4-S/CNTs/RP",
       "ZnMgO",
       "ZnMgSe",
       "ZnMgSe/ZnS",
@@ -1446,6 +1452,7 @@
       "ZnS:Mn2+",
       "ZnS:Mn2+/ZnS/ZnS:Cu2+/ZnS",
       "ZnS:Pb2+",
+      "ZnS:PbS",
       "ZnS:Tb",
       "ZnS:TbF3",
       "ZnSSeTe",
@@ -1494,6 +1501,7 @@
       "ZrO2–12",
       "ZrO2–Y2O3–CeO2",
       "ZrTi2O6",
+      "carbon",
       "epoxy/a-ZrP",
       "g-C3N4 QDs-ZnIn2S4",
       "g-C3N4/PAM",
@@ -1565,6 +1573,7 @@
       "C(S,N)",
       "C1",
       "CIS",
+      "CNTs",
       "Ca",
       "CaFe2O4",
       "Cd",
@@ -17713,6 +17722,101 @@
         "baiju2009-s10562-008-9798-5-mixed-phase-nanocrystalline-tio2-with-40-2": "records/baiju2009-s10562-008-9798-5-mixed-phase-nanocrystalline-tio2-with-40-2.html",
         "baiju2009-s10562-008-9798-5-mixed-phase-nanocrystalline-tio2-with-5-1": "records/baiju2009-s10562-008-9798-5-mixed-phase-nanocrystalline-tio2-with-5-1.html",
         "baiju2009-s10562-008-9798-5-mixed-phase-nanocrystalline-tio2-with-60-3": "records/baiju2009-s10562-008-9798-5-mixed-phase-nanocrystalline-tio2-with-60-3.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "bailon-ruiz2025-micro5030031",
+      "paper_id": "bailon-ruiz2025-micro5030031",
+      "doi": "10.3390/micro5030031",
+      "url": "https://doi.org/10.3390/micro5030031",
+      "title": "Fe-Doped ZnS Quantum Dot Photocatalysts for the Degradation of Cefalexin in Water",
+      "year": 2025,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 18,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/bailon-ruiz2025-micro5030031-pure-zns-quantum-dots-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "bailon-ruiz2025-micro5030031-1-fe-doped-zns-quantum-dots-2",
+        "bailon-ruiz2025-micro5030031-pure-zns-quantum-dots-1"
+      ],
+      "canonical_record_count": 2,
+      "synthesis_route_variant_count": 2,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 3,
+      "record_type_counts": {
+        "literature_protocol": 2
+      },
+      "canonical_recipe_family_ids": [
+        "bailon-ruiz2025-micro5030031-1-fe-doped-zns-quantum-dots-2",
+        "bailon-ruiz2025-micro5030031-pure-zns-quantum-dots-1"
+      ],
+      "direct_route_material_systems": [
+        "ZnS"
+      ],
+      "record_urls": {
+        "bailon-ruiz2025-micro5030031-1-fe-doped-zns-quantum-dots-2": "records/bailon-ruiz2025-micro5030031-1-fe-doped-zns-quantum-dots-2.html",
+        "bailon-ruiz2025-micro5030031-pure-zns-quantum-dots-1": "records/bailon-ruiz2025-micro5030031-pure-zns-quantum-dots-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -38447,6 +38551,150 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "chiu2009-j-orgel-2009-03-011",
+      "paper_id": "chiu2009-j-orgel-2009-03-011",
+      "doi": "10.1016/j.orgel.2009.03.011",
+      "url": "https://doi.org/10.1016/j.orgel.2009.03.011",
+      "title": "An optical programming/electrical erasing memory device: Organic thin film transistors incorporating core/shell CdSe@ZnSe quantum dots and poly(3-hexylthiophene)",
+      "year": 2009,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 6,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/chiu2009-j-orgel-2009-03-011-cdse-znse-quantum-dots-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "chiu2009-j-orgel-2009-03-011-cdse-znse-quantum-dots-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "chiu2009-j-orgel-2009-03-011-cdse-znse-quantum-dots-1"
+      ],
+      "direct_route_material_systems": [
+        "CdSe@ZnSe"
+      ],
+      "record_urls": {
+        "chiu2009-j-orgel-2009-03-011-cdse-znse-quantum-dots-1": "records/chiu2009-j-orgel-2009-03-011-cdse-znse-quantum-dots-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "chizhov2016-j-tsf-2016-09-029",
+      "paper_id": "chizhov2016-j-tsf-2016-09-029",
+      "doi": "10.1016/j.tsf.2016.09.029",
+      "url": "https://doi.org/10.1016/j.tsf.2016.09.029",
+      "title": "Visible light activation of room temperature NO 2 gas sensors based on ZnO, SnO 2 and In 2 O 3 sensitized with CdSe quantum dots",
+      "year": 2016,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 10,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/chizhov2016-j-tsf-2016-09-029-cdse-qds-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "chizhov2016-j-tsf-2016-09-029-cdse-qds-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "chizhov2016-j-tsf-2016-09-029-cdse-qds-1"
+      ],
+      "direct_route_material_systems": [
+        "CdSe"
+      ],
+      "record_urls": {
+        "chizhov2016-j-tsf-2016-09-029-cdse-qds-1": "records/chizhov2016-j-tsf-2016-09-029-cdse-qds-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "chizhov2021-j-snb-2020-129035",
       "paper_id": "chizhov2021-j-snb-2020-129035",
       "doi": "10.1016/j.snb.2020.129035",
@@ -49184,6 +49432,100 @@
         "ding2023-jacs-2c13527-cspbbr3-nanocrystals-high-qy-2": "records/ding2023-jacs-2c13527-cspbbr3-nanocrystals-high-qy-2.html",
         "ding2023-jacs-2c13527-cspbbr3-nanocrystals-low-qy-3": "records/ding2023-jacs-2c13527-cspbbr3-nanocrystals-low-qy-3.html",
         "ding2023-jacs-2c13527-cspbbr3-nanocrystals-medium-qy-1": "records/ding2023-jacs-2c13527-cspbbr3-nanocrystals-medium-qy-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "diroll2020-d0nr00695e",
+      "paper_id": "diroll2020-d0nr00695e",
+      "doi": "10.1039/d0nr00695e",
+      "url": "https://doi.org/10.1039/d0nr00695e",
+      "title": "Heat-driven acoustic phonons in lamellar nanoplatelet assemblies",
+      "year": 2020,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text and listed supporting information, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 8,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/diroll2020-d0nr00695e-4-5-ml-cdse-npls-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "extracted_not_expert_reviewed",
+      "supporting_information_extraction": [
+        {
+          "role": "si",
+          "virtual_page_offset": 8,
+          "page_count": 11,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "all_text_read": true,
+          "all_visually_reviewed": false
+        }
+      ],
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "diroll2020-d0nr00695e-4-5-ml-cdse-npls-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 0,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "diroll2020-d0nr00695e-4-5-ml-cdse-npls-1"
+      ],
+      "direct_route_material_systems": [
+        "CdSe"
+      ],
+      "record_urls": {
+        "diroll2020-d0nr00695e-4-5-ml-cdse-npls-1": "records/diroll2020-d0nr00695e-4-5-ml-cdse-npls-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -60873,6 +61215,78 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "gao2020-j-apsusc-2020-146560",
+      "paper_id": "gao2020-j-apsusc-2020-146560",
+      "doi": "10.1016/j.apsusc.2020.146560",
+      "url": "https://doi.org/10.1016/j.apsusc.2020.146560",
+      "title": "Efficiency enhancement of perovskite solar cells based on graphene-CuInS2 quantum dots composite: The roles for fast electron injection and light harvests",
+      "year": 2020,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 8,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/gao2020-j-apsusc-2020-146560-graphene-cuins2-qds-composite-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "gao2020-j-apsusc-2020-146560-graphene-cuins2-qds-composite-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 2,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "gao2020-j-apsusc-2020-146560-graphene-cuins2-qds-composite-1"
+      ],
+      "direct_route_material_systems": [
+        "CuInS2"
+      ],
+      "record_urls": {
+        "gao2020-j-apsusc-2020-146560-graphene-cuins2-qds-composite-1": "records/gao2020-j-apsusc-2020-146560-graphene-cuins2-qds-composite-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "gao2021-acs-nanolett-1c02284",
       "paper_id": "gao2021-acs-nanolett-1c02284",
       "doi": "10.1021/acs.nanolett.1c02284",
@@ -62420,6 +62834,76 @@
       ],
       "record_urls": {
         "generalova2011-j-jcis-2011-02-002-polyacrolein-particles-labeled-with-cdse-1": "records/generalova2011-j-jcis-2011-02-002-polyacrolein-particles-labeled-with-cdse-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "geng2017-j-snb-2017-06-118",
+      "paper_id": "geng2017-j-snb-2017-06-118",
+      "doi": "10.1016/j.snb.2017.06.118",
+      "url": "https://doi.org/10.1016/j.snb.2017.06.118",
+      "title": "Polyethylene glycol capped ZnO quantum dots as a fluorescent probe for determining copper(II) ion",
+      "year": 2017,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 7,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/geng2017-j-snb-2017-06-118-peg-zno-qds-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "geng2017-j-snb-2017-06-118-peg-zno-qds-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "geng2017-j-snb-2017-06-118-peg-zno-qds-1"
+      ],
+      "direct_route_material_systems": [
+        "ZnO"
+      ],
+      "record_urls": {
+        "geng2017-j-snb-2017-06-118-peg-zno-qds-1": "records/geng2017-j-snb-2017-06-118-peg-zno-qds-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -67208,6 +67692,70 @@
       ],
       "record_urls": {
         "guleria2017-acs-jpcc-7b07283-si-qds-embedded-within-siox-shell-1": "records/guleria2017-acs-jpcc-7b07283-si-qds-embedded-within-siox-shell-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "gumaste2020-j-matpr-2019-10-022",
+      "paper_id": "gumaste2020-j-matpr-2019-10-022",
+      "doi": "10.1016/j.matpr.2019.10.022",
+      "url": "https://doi.org/10.1016/j.matpr.2019.10.022",
+      "title": "Room temperature green luminescence and homogeneous distribution of TGA capped CdTe Nano-Rods",
+      "year": 2020,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 4,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/gumaste2020-j-matpr-2019-10-022-tga-capped-cdte-nano-rods-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "gumaste2020-j-matpr-2019-10-022-tga-capped-cdte-nano-rods-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "gumaste2020-j-matpr-2019-10-022-tga-capped-cdte-nano-rods-1"
+      ],
+      "direct_route_material_systems": [
+        "CdTe"
+      ],
+      "record_urls": {
+        "gumaste2020-j-matpr-2019-10-022-tga-capped-cdte-nano-rods-1": "records/gumaste2020-j-matpr-2019-10-022-tga-capped-cdte-nano-rods-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -93670,6 +94218,84 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "kasinathan2022-j-apsusc-2022-154266",
+      "paper_id": "kasinathan2022-j-apsusc-2022-154266",
+      "doi": "10.1016/j.apsusc.2022.154266",
+      "url": "https://doi.org/10.1016/j.apsusc.2022.154266",
+      "title": "Green synthesis of multicolour fluorescence carbon quantum dots from sugarcane waste: Investigation of mercury (II) ion sensing, and bio-imaging applications",
+      "year": 2022,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 11,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/kasinathan2022-j-apsusc-2022-154266-sugarcane-bagasse-derived-carbon-quantum-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "kasinathan2022-j-apsusc-2022-154266-sugarcane-bagasse-derived-carbon-quantum-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 2,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "kasinathan2022-j-apsusc-2022-154266-sugarcane-bagasse-derived-carbon-quantum-1"
+      ],
+      "direct_route_material_systems": [
+        "C, N, O"
+      ],
+      "record_urls": {
+        "kasinathan2022-j-apsusc-2022-154266-sugarcane-bagasse-derived-carbon-quantum-1": "records/kasinathan2022-j-apsusc-2022-154266-sugarcane-bagasse-derived-carbon-quantum-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "kastilani2019-acs-langmuir-9b02891",
       "paper_id": "kastilani2019-acs-langmuir-9b02891",
       "doi": "10.1021/acs.langmuir.9b02891",
@@ -95405,6 +96031,78 @@
       ],
       "record_urls": {
         "khan2025-catal15090820-zno-nanoparticles-1": "records/khan2025-catal15090820-zno-nanoparticles-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "khataee2016-j-talanta-2016-01-055",
+      "paper_id": "khataee2016-j-talanta-2016-01-055",
+      "doi": "10.1016/j.talanta.2016.01.055",
+      "url": "https://doi.org/10.1016/j.talanta.2016.01.055",
+      "title": "Enhanced chemiluminescence of carminic acid-permanganate by CdS quantum dots and its application for sensitive quenchometric flow injection assays of cloxacillin",
+      "year": 2016,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 8,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/khataee2016-j-talanta-2016-01-055-l-cysteine-capped-cds-qds-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "khataee2016-j-talanta-2016-01-055-l-cysteine-capped-cds-qds-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "khataee2016-j-talanta-2016-01-055-l-cysteine-capped-cds-qds-1"
+      ],
+      "direct_route_material_systems": [
+        "CdS"
+      ],
+      "record_urls": {
+        "khataee2016-j-talanta-2016-01-055-l-cysteine-capped-cds-qds-1": "records/khataee2016-j-talanta-2016-01-055-l-cysteine-capped-cds-qds-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -99860,6 +100558,100 @@
       ],
       "record_urls": {
         "kim2025-acsanm-5c00275-znste-znse-zns-core-shell-shell-qds-1": "records/kim2025-acsanm-5c00275-znste-znse-zns-core-shell-shell-qds-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "kim2025-acsphotonics-5c00865",
+      "paper_id": "kim2025-acsphotonics-5c00865",
+      "doi": "10.1021/acsphotonics.5c00865",
+      "url": "https://doi.org/10.1021/acsphotonics.5c00865",
+      "title": "Improved Efficiency and Operational Lifetime in InP-Based Quantum-Dot Light-Emitting Diodes Using a ZnO:ZnS Nanocomposite Electron Transport Layer",
+      "year": 2025,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text and listed supporting information, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 9,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/kim2025-acsphotonics-5c00865-zns-nps-2.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "extracted_not_expert_reviewed",
+      "supporting_information_extraction": [
+        {
+          "role": "si",
+          "virtual_page_offset": 9,
+          "page_count": 9,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "all_text_read": true,
+          "all_visually_reviewed": false
+        }
+      ],
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "kim2025-acsphotonics-5c00865-zns-nps-2"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "kim2025-acsphotonics-5c00865-zns-nps-2"
+      ],
+      "direct_route_material_systems": [
+        "ZnS"
+      ],
+      "record_urls": {
+        "kim2025-acsphotonics-5c00865-zns-nps-2": "records/kim2025-acsphotonics-5c00865-zns-nps-2.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -116246,6 +117038,82 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "li2020-j-electacta-2020-135818",
+      "paper_id": "li2020-j-electacta-2020-135818",
+      "doi": "10.1016/j.electacta.2020.135818",
+      "url": "https://doi.org/10.1016/j.electacta.2020.135818",
+      "title": "Porous Fe3O4/C nanoaggregates by the carbon polyhedrons as templates derived from metal organic framework as battery-type materials for supercapacitors",
+      "year": 2020,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 10,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/li2020-j-electacta-2020-135818-porous-fe3o4-c-nanoaggregates-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "li2020-j-electacta-2020-135818-porous-fe3o4-c-nanoaggregates-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "li2020-j-electacta-2020-135818-porous-fe3o4-c-nanoaggregates-1"
+      ],
+      "direct_route_material_systems": [
+        "Fe3O4/C"
+      ],
+      "record_urls": {
+        "li2020-j-electacta-2020-135818-porous-fe3o4-c-nanoaggregates-1": "records/li2020-j-electacta-2020-135818-porous-fe3o4-c-nanoaggregates-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "li2020cs3cu2x5",
       "paper_id": "li2020cs3cu2x5",
       "doi": "10.1021/acs.chemmater.0c00280",
@@ -116651,6 +117519,86 @@
       ],
       "record_urls": {
         "li2023-acsaom-3c00132-cspbbr3-qds-mm-1": "records/li2023-acsaom-3c00132-cspbbr3-qds-mm-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "li2023-ijms241612680",
+      "paper_id": "li2023-ijms241612680",
+      "doi": "10.3390/ijms241612680",
+      "url": "https://doi.org/10.3390/ijms241612680",
+      "title": "Al-Doped Octahedral Cu2O Nanocrystal for Electrocatalytic CO2 Reduction to Produce Ethylene",
+      "year": 2023,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 12,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/li2023-ijms241612680-alcu2o-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "li2023-ijms241612680-alcu2o-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 0,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "li2023-ijms241612680-alcu2o-1"
+      ],
+      "direct_route_material_systems": [
+        "Cu2O"
+      ],
+      "record_urls": {
+        "li2023-ijms241612680-alcu2o-1": "records/li2023-ijms241612680-alcu2o-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -117639,6 +118587,80 @@
       ],
       "record_urls": {
         "liang2015-c4ce02405b-agbis2-nanocrystals-1": "records/liang2015-c4ce02405b-agbis2-nanocrystals-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "liang2019-c9qm00223e",
+      "paper_id": "liang2019-c9qm00223e",
+      "doi": "10.1039/c9qm00223e",
+      "url": "https://doi.org/10.1039/c9qm00223e",
+      "title": "1T-phase MoS2 quantum dots as a superior co-catalyst to Pt decorated on carbon nitride nanorods for photocatalytic hydrogen evolution from water",
+      "year": 2019,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 9,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/liang2019-c9qm00223e-1t-mos2-c3n4-nrs-5-0-wt-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "liang2019-c9qm00223e-1t-mos2-c3n4-nrs-5-0-wt-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 0,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "liang2019-c9qm00223e-1t-mos2-c3n4-nrs-5-0-wt-1"
+      ],
+      "direct_route_material_systems": [
+        "MoS2"
+      ],
+      "record_urls": {
+        "liang2019-c9qm00223e-1t-mos2-c3n4-nrs-5-0-wt-1": "records/liang2019-c9qm00223e-1t-mos2-c3n4-nrs-5-0-wt-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -125694,6 +126716,84 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "liu2022-j-jcis-2021-09-145",
+      "paper_id": "liu2022-j-jcis-2021-09-145",
+      "doi": "10.1016/j.jcis.2021.09.145",
+      "url": "https://doi.org/10.1016/j.jcis.2021.09.145",
+      "title": "Constructing a Z-scheme ZnIn2S4-S/CNTs/RP nanocomposite with modulated energy band alignment for enhanced photocatalytic hydrogen evolution",
+      "year": 2022,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 11,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/liu2022-j-jcis-2021-09-145-znin2s4-s-cnts-rp-zis-s-cnts-rp-nanocomp-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "liu2022-j-jcis-2021-09-145-znin2s4-s-cnts-rp-zis-s-cnts-rp-nanocomp-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "liu2022-j-jcis-2021-09-145-znin2s4-s-cnts-rp-zis-s-cnts-rp-nanocomp-1"
+      ],
+      "direct_route_material_systems": [
+        "ZnIn2S4-S/CNTs/RP"
+      ],
+      "record_urls": {
+        "liu2022-j-jcis-2021-09-145-znin2s4-s-cnts-rp-zis-s-cnts-rp-nanocomp-1": "records/liu2022-j-jcis-2021-09-145-znin2s4-s-cnts-rp-zis-s-cnts-rp-nanocomp-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "liu2023-acs-nanolett-2c04823",
       "paper_id": "liu2023-acs-nanolett-2c04823",
       "doi": "10.1021/acs.nanolett.2c04823",
@@ -125907,6 +127007,80 @@
       ],
       "record_urls": {
         "liu2023-acssuschemeng-3c05163-cuins2-qds-1": "records/liu2023-acssuschemeng-3c05163-cuins2-qds-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "liu2023-j-cej-2023-146359",
+      "paper_id": "liu2023-j-cej-2023-146359",
+      "doi": "10.1016/j.cej.2023.146359",
+      "url": "https://doi.org/10.1016/j.cej.2023.146359",
+      "title": "N-doped carbon quantum dots enhance anaerobic digestion under light condition: The performances and potential mechanisms",
+      "year": 2023,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 9,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/liu2023-j-cej-2023-146359-n-doped-carbon-quantum-dots-ncqd-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "liu2023-j-cej-2023-146359-n-doped-carbon-quantum-dots-ncqd-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "liu2023-j-cej-2023-146359-n-doped-carbon-quantum-dots-ncqd-1"
+      ],
+      "direct_route_material_systems": [
+        "C, N, O"
+      ],
+      "record_urls": {
+        "liu2023-j-cej-2023-146359-n-doped-carbon-quantum-dots-ncqd-1": "records/liu2023-j-cej-2023-146359-n-doped-carbon-quantum-dots-ncqd-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -126228,6 +127402,78 @@
       ],
       "record_urls": {
         "liu2024-acs-nanolett-4c01249-cis-zns-core-shell-qds-1": "records/liu2024-acs-nanolett-4c01249-cis-zns-core-shell-qds-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "liu2024-j-jallcom-2024-175068",
+      "paper_id": "liu2024-j-jallcom-2024-175068",
+      "doi": "10.1016/j.jallcom.2024.175068",
+      "url": "https://doi.org/10.1016/j.jallcom.2024.175068",
+      "title": "CoS nanoparticles anchored on g-C3N4 via a facile and green strategy for boosting visible-light-driven photocatalytic hydrogen production",
+      "year": 2024,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 8,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/liu2024-j-jallcom-2024-175068-cnco-3-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "liu2024-j-jallcom-2024-175068-cnco-3-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 0,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "liu2024-j-jallcom-2024-175068-cnco-3-1"
+      ],
+      "direct_route_material_systems": [
+        "CoS/g-C3N4"
+      ],
+      "record_urls": {
+        "liu2024-j-jallcom-2024-175068-cnco-3-1": "records/liu2024-j-jallcom-2024-175068-cnco-3-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -158890,6 +160136,80 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "pei2017-j-jallcom-2017-05-237",
+      "paper_id": "pei2017-j-jallcom-2017-05-237",
+      "doi": "10.1016/j.jallcom.2017.05.237",
+      "url": "https://doi.org/10.1016/j.jallcom.2017.05.237",
+      "title": "Synthesis of N doped graphene quantum dots-interspersed CdWO4 heterostructure nanorods as an effective photocatalyst with enhanced photoelectrochemical performance",
+      "year": 2017,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 9,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/pei2017-j-jallcom-2017-05-237-n-gqds-cdwo4-2-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "pei2017-j-jallcom-2017-05-237-n-gqds-cdwo4-2-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "pei2017-j-jallcom-2017-05-237-n-gqds-cdwo4-2-1"
+      ],
+      "direct_route_material_systems": [
+        "CdWO4"
+      ],
+      "record_urls": {
+        "pei2017-j-jallcom-2017-05-237-n-gqds-cdwo4-2-1": "records/pei2017-j-jallcom-2017-05-237-n-gqds-cdwo4-2-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "pei2024-acsami-4c12408",
       "paper_id": "pei2024-acsami-4c12408",
       "doi": "10.1021/acsami.4c12408",
@@ -167900,6 +169220,101 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "que2019-acsenergylett-9b01262",
+      "paper_id": "que2019-acsenergylett-9b01262",
+      "doi": "10.1021/acsenergylett.9b01262",
+      "url": "https://doi.org/10.1021/acsenergylett.9b01262",
+      "title": "Quantum-Dot-Induced Cesium-Rich Surface Imparts Enhanced Stability to Formamidinium Lead Iodide Perovskite Solar Cells",
+      "year": 2019,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text and listed supporting information, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 6,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/que2019-acsenergylett-9b01262-cspbi3-qds-2.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "extracted_not_expert_reviewed",
+      "supporting_information_extraction": [
+        {
+          "role": "si",
+          "virtual_page_offset": 6,
+          "page_count": 16,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "all_text_read": true,
+          "all_visually_reviewed": false
+        }
+      ],
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "que2019-acsenergylett-9b01262-cspbi3-qds-2"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 0,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "que2019-acsenergylett-9b01262-cspbi3-qds-2"
+      ],
+      "direct_route_material_systems": [
+        "CsPbI3"
+      ],
+      "record_urls": {
+        "que2019-acsenergylett-9b01262-cspbi3-qds-2": "records/que2019-acsenergylett-9b01262-cspbi3-qds-2.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "quinelato1999-sici-1099-0739-199907-13-7-501",
       "paper_id": "quinelato1999-sici-1099-0739-199907-13-7-501",
       "doi": "10.1002/(sici)1099-0739(199907)13:7<501::aid-aoc866>3.0.co;2-m",
@@ -175866,6 +177281,82 @@
       ],
       "record_urls": {
         "roy2021-acsabm-1c00090-cysteine-functionalized-mos2-qds-1": "records/roy2021-acsabm-1c00090-cysteine-functionalized-mos2-qds-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "roy2023-designs7010013",
+      "paper_id": "roy2023-designs7010013",
+      "doi": "10.3390/designs7010013",
+      "url": "https://doi.org/10.3390/designs7010013",
+      "title": "MoS2 Quantum Dot Modified Electrode: An Efficient Probe for Electrochemical Detection of Hydrazine",
+      "year": 2023,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 10,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/roy2023-designs7010013-mos2-quantum-dots-qds-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "roy2023-designs7010013-mos2-quantum-dots-qds-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "roy2023-designs7010013-mos2-quantum-dots-qds-1"
+      ],
+      "direct_route_material_systems": [
+        "MoS2"
+      ],
+      "record_urls": {
+        "roy2023-designs7010013-mos2-quantum-dots-qds-1": "records/roy2023-designs7010013-mos2-quantum-dots-qds-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -184590,6 +186081,78 @@
       ],
       "record_urls": {
         "sharma2020-c9nj04526k-baf2-ce3-0-1-nanoparticles-1": "records/sharma2020-c9nj04526k-baf2-ce3-0-1-nanoparticles-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "sharma2020-j-materresbull-2020-110978",
+      "paper_id": "sharma2020-j-materresbull-2020-110978",
+      "doi": "10.1016/j.materresbull.2020.110978",
+      "url": "https://doi.org/10.1016/j.materresbull.2020.110978",
+      "title": "Rapid sensing of lead metal ions in an aqueous medium by MoS2 quantum dots fluorescence turn-off",
+      "year": 2020,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 8,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/sharma2020-j-materresbull-2020-110978-mos2-qds-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "sharma2020-j-materresbull-2020-110978-mos2-qds-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 2,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "sharma2020-j-materresbull-2020-110978-mos2-qds-1"
+      ],
+      "direct_route_material_systems": [
+        "MoS2"
+      ],
+      "record_urls": {
+        "sharma2020-j-materresbull-2020-110978-mos2-qds-1": "records/sharma2020-j-materresbull-2020-110978-mos2-qds-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -198164,6 +199727,76 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "swaminathan2019-j-jcis-2019-01-004",
+      "paper_id": "swaminathan2019-j-jcis-2019-01-004",
+      "doi": "10.1016/j.jcis.2019.01.004",
+      "url": "https://doi.org/10.1016/j.jcis.2019.01.004",
+      "title": "Design of “turn-ON and turn-OFF” fluorescence switching based photonic logic gates through multiple input-output models by MoS2 quantum dots",
+      "year": 2019,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 7,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/swaminathan2019-j-jcis-2019-01-004-mos2-qds-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "swaminathan2019-j-jcis-2019-01-004-mos2-qds-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 2,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "swaminathan2019-j-jcis-2019-01-004-mos2-qds-1"
+      ],
+      "direct_route_material_systems": [
+        "MoS2"
+      ],
+      "record_urls": {
+        "swaminathan2019-j-jcis-2019-01-004-mos2-qds-1": "records/swaminathan2019-j-jcis-2019-01-004-mos2-qds-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "swisher2015-acsami-5b00893",
       "paper_id": "swisher2015-acsami-5b00893",
       "doi": "10.1021/acsami.5b00893",
@@ -198684,6 +200317,98 @@
       "record_urls": {
         "tahsini2022-jacs-1c10248-pt69cu31-al2o3-2": "records/tahsini2022-jacs-1c10248-pt69cu31-al2o3-2.html",
         "tahsini2022-jacs-1c10248-pt86cu14-al2o3-1": "records/tahsini2022-jacs-1c10248-pt86cu14-al2o3-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "takahashi2020-en13195037",
+      "paper_id": "takahashi2020-en13195037",
+      "doi": "10.3390/en13195037",
+      "url": "https://doi.org/10.3390/en13195037",
+      "title": "Annealing-Temperature Dependent Carrier-Transportation in ZnO/PbS Quantum Dot Solar Cells Fabricated Using Liquid-Phase Ligand Exchange Methods",
+      "year": 2020,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text and listed supporting information, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 11,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/takahashi2020-en13195037-pbs-quantum-dot-qd-active-layer-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "extracted_not_expert_reviewed",
+      "supporting_information_extraction": [
+        {
+          "role": "si",
+          "virtual_page_offset": 11,
+          "page_count": 3,
+          "pages_read": [
+            1,
+            2,
+            3
+          ],
+          "all_text_read": true,
+          "all_visually_reviewed": false
+        }
+      ],
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "takahashi2020-en13195037-pbs-quantum-dot-qd-active-layer-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "takahashi2020-en13195037-pbs-quantum-dot-qd-active-layer-1"
+      ],
+      "direct_route_material_systems": [
+        "PbS"
+      ],
+      "record_urls": {
+        "takahashi2020-en13195037-pbs-quantum-dot-qd-active-layer-1": "records/takahashi2020-en13195037-pbs-quantum-dot-qd-active-layer-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -209495,6 +211220,94 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "vattikuti2024-catal14110824",
+      "paper_id": "vattikuti2024-catal14110824",
+      "doi": "10.3390/catal14110824",
+      "url": "https://doi.org/10.3390/catal14110824",
+      "title": "SnO2 Quantum Dot-Decorated g-C3N4 Ultrathin Nanosheets: A Dual-Function Photocatalyst for Pollutant Degradation and Hydrogen Evolution",
+      "year": 2024,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 16,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/vattikuti2024-catal14110824-3-sn-c3n4-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "vattikuti2024-catal14110824-3-sn-c3n4-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 0,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "vattikuti2024-catal14110824-3-sn-c3n4-1"
+      ],
+      "direct_route_material_systems": [
+        "SnO2/C3N4"
+      ],
+      "record_urls": {
+        "vattikuti2024-catal14110824-3-sn-c3n4-1": "records/vattikuti2024-catal14110824-3-sn-c3n4-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "veinot1997",
       "doi": "10.1021/cm970189m",
       "url": "https://doi.org/10.1021/cm970189m",
@@ -210737,6 +212550,74 @@
       ],
       "record_urls": {
         "vinoth2022-s13538-022-01215-3-se-doped-cus-quantum-dots-1": "records/vinoth2022-s13538-022-01215-3-se-doped-cus-quantum-dots-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "virpal2016-j-apsusc-2016-03-046",
+      "paper_id": "virpal2016-j-apsusc-2016-03-046",
+      "doi": "10.1016/j.apsusc.2016.03.046",
+      "url": "https://doi.org/10.1016/j.apsusc.2016.03.046",
+      "title": "Structural, optical and dielectric properties of lead doped ZnS nanoparticles",
+      "year": 2016,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 6,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/virpal2016-j-apsusc-2016-03-046-zns-pbs-x-0-01-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "virpal2016-j-apsusc-2016-03-046-zns-pbs-x-0-01-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 2,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "virpal2016-j-apsusc-2016-03-046-zns-pbs-x-0-01-1"
+      ],
+      "direct_route_material_systems": [
+        "ZnS:PbS"
+      ],
+      "record_urls": {
+        "virpal2016-j-apsusc-2016-03-046-zns-pbs-x-0-01-1": "records/virpal2016-j-apsusc-2016-03-046-zns-pbs-x-0-01-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -214526,6 +216407,72 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "wang2009-j-colsurfa-2009-04-020",
+      "paper_id": "wang2009-j-colsurfa-2009-04-020",
+      "doi": "10.1016/j.colsurfa.2009.04.020",
+      "url": "https://doi.org/10.1016/j.colsurfa.2009.04.020",
+      "title": "CdTe nanocrystals as luminescent probes for detecting ATP, folic acid and l-cysteine in aqueous solution",
+      "year": 2009,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 5,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/wang2009-j-colsurfa-2009-04-020-cdte-nanocrystals-capped-by-thioglycolic-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "wang2009-j-colsurfa-2009-04-020-cdte-nanocrystals-capped-by-thioglycolic-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 2,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "wang2009-j-colsurfa-2009-04-020-cdte-nanocrystals-capped-by-thioglycolic-1"
+      ],
+      "direct_route_material_systems": [
+        "CdTe"
+      ],
+      "record_urls": {
+        "wang2009-j-colsurfa-2009-04-020-cdte-nanocrystals-capped-by-thioglycolic-1": "records/wang2009-j-colsurfa-2009-04-020-cdte-nanocrystals-capped-by-thioglycolic-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "wang2009-la900614e",
       "paper_id": "wang2009-la900614e",
       "doi": "10.1021/la900614e",
@@ -217160,6 +219107,80 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "wang2019-nano9020305",
+      "paper_id": "wang2019-nano9020305",
+      "doi": "10.3390/nano9020305",
+      "url": "https://doi.org/10.3390/nano9020305",
+      "title": "A Novel Fluorescence and SPE Adsorption Nanomaterials of Molecularly Imprinted Polymers Based on Quantum Dot-Grafted Covalent Organic Frameworks for the High Selectivity and Sensitivity Detection of Ferulic Acid",
+      "year": 2019,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 9,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/wang2019-nano9020305-mips-based-on-qd-grafted-cofs-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "wang2019-nano9020305-mips-based-on-qd-grafted-cofs-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "wang2019-nano9020305-mips-based-on-qd-grafted-cofs-1"
+      ],
+      "direct_route_material_systems": [
+        "CdSe/ZnS"
+      ],
+      "record_urls": {
+        "wang2019-nano9020305-mips-based-on-qd-grafted-cofs-1": "records/wang2019-nano9020305-mips-based-on-qd-grafted-cofs-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "wang2020-acsami-0c11651",
       "paper_id": "wang2020-acsami-0c11651",
       "doi": "10.1021/acsami.0c11651",
@@ -217302,6 +219323,98 @@
       "record_urls": {
         "wang2020-acsanm-0c00299-cs4pbbr6-sn-sio2-x-60-at-2": "records/wang2020-acsanm-0c00299-cs4pbbr6-sn-sio2-x-60-at-2.html",
         "wang2020-acsanm-0c00299-cspbbr3-sn-sio2-x-30-at-1": "records/wang2020-acsanm-0c00299-cspbbr3-sn-sio2-x-30-at-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "wang2020-d0tb02078h",
+      "paper_id": "wang2020-d0tb02078h",
+      "doi": "10.1039/d0tb02078h",
+      "url": "https://doi.org/10.1039/d0tb02078h",
+      "title": "A facile and rapid approach to synthesize uric acid-capped Ti3C2 MXene quantum dots for the sensitive determination of 2,4,6-trinitrophenol both on surfaces and in solution",
+      "year": 2020,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text and listed supporting information, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 8,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/wang2020-d0tb02078h-uric-acid-ti3c2-quantum-dots-ua-ti3c2-qd-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "extracted_not_expert_reviewed",
+      "supporting_information_extraction": [
+        {
+          "role": "si",
+          "virtual_page_offset": 8,
+          "page_count": 9,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "all_text_read": true,
+          "all_visually_reviewed": false
+        }
+      ],
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "wang2020-d0tb02078h-uric-acid-ti3c2-quantum-dots-ua-ti3c2-qd-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 2,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "wang2020-d0tb02078h-uric-acid-ti3c2-quantum-dots-ua-ti3c2-qd-1"
+      ],
+      "direct_route_material_systems": [
+        "Ti3C2"
+      ],
+      "record_urls": {
+        "wang2020-d0tb02078h-uric-acid-ti3c2-quantum-dots-ua-ti3c2-qd-1": "records/wang2020-d0tb02078h-uric-acid-ti3c2-quantum-dots-ua-ti3c2-qd-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -230897,6 +233010,76 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "yan2016-j-msec-2016-05-123",
+      "paper_id": "yan2016-j-msec-2016-05-123",
+      "doi": "10.1016/j.msec.2016.05.123",
+      "url": "https://doi.org/10.1016/j.msec.2016.05.123",
+      "title": "Carbon nanodots prepared for dopamine and Al3+ sensing, cellular imaging and logic gate operation",
+      "year": 2016,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 7,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/yan2016-j-msec-2016-05-123-cnds-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "yan2016-j-msec-2016-05-123-cnds-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 3,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "yan2016-j-msec-2016-05-123-cnds-1"
+      ],
+      "direct_route_material_systems": [
+        "carbon"
+      ],
+      "record_urls": {
+        "yan2016-j-msec-2016-05-123-cnds-1": "records/yan2016-j-msec-2016-05-123-cnds-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "yan2018-s10570-018-1727-1",
       "paper_id": "yan2018-s10570-018-1727-1",
       "doi": "10.1007/s10570-018-1727-1",
@@ -240886,6 +243069,84 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "yu2020-j-colsurfa-2020-124734",
+      "paper_id": "yu2020-j-colsurfa-2020-124734",
+      "doi": "10.1016/j.colsurfa.2020.124734",
+      "url": "https://doi.org/10.1016/j.colsurfa.2020.124734",
+      "title": "Hyperbranched polyglycerol-grafted WOx nanowires: Synthesis, characterization, functionalization and as effective drug targeted delivery vehicle",
+      "year": 2020,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 11,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/yu2020-j-colsurfa-2020-124734-wox-pg-fa-dox-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "yu2020-j-colsurfa-2020-124734-wox-pg-fa-dox-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "yu2020-j-colsurfa-2020-124734-wox-pg-fa-dox-1"
+      ],
+      "direct_route_material_systems": [
+        "WOx"
+      ],
+      "record_urls": {
+        "yu2020-j-colsurfa-2020-124734-wox-pg-fa-dox-1": "records/yu2020-j-colsurfa-2020-124734-wox-pg-fa-dox-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "yu2021-acsenergylett-1c01067",
       "paper_id": "yu2021-acsenergylett-1c01067",
       "doi": "10.1021/acsenergylett.1c01067",
@@ -242574,6 +244835,92 @@
       "source_checked_synthesis_structure_rows": 0
     },
     {
+      "source_group": "zaine2021-coatings11121442",
+      "paper_id": "zaine2021-coatings11121442",
+      "doi": "10.3390/coatings11121442",
+      "url": "https://doi.org/10.3390/coatings11121442",
+      "title": "Enhancement of Charge Transport of a Dye-Sensitized Solar Cell Utilizing TiO2 Quantum Dot Photoelectrode Film",
+      "year": 2021,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 15,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/zaine2021-coatings11121442-qd-tio2-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "zaine2021-coatings11121442-qd-tio2-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "zaine2021-coatings11121442-qd-tio2-1"
+      ],
+      "direct_route_material_systems": [
+        "TiO2"
+      ],
+      "record_urls": {
+        "zaine2021-coatings11121442-qd-tio2-1": "records/zaine2021-coatings11121442-qd-tio2-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
       "source_group": "zakeri2008-s10853-007-2347-6",
       "paper_id": "zakeri2008-s10853-007-2347-6",
       "doi": "10.1007/s10853-007-2347-6",
@@ -244125,6 +246472,78 @@
       ],
       "record_urls": {
         "zhan2019-acsomega-9b03318-nitrogen-doped-carbon-quantum-dots-ncqds-1": "records/zhan2019-acsomega-9b03318-nitrogen-doped-carbon-quantum-dots-ncqds-1.html"
+      },
+      "source_checked_synthesis_structure_rows": 0
+    },
+    {
+      "source_group": "zhan2020-j-jcis-2020-01-109",
+      "paper_id": "zhan2020-j-jcis-2020-01-109",
+      "doi": "10.1016/j.jcis.2020.01.109",
+      "url": "https://doi.org/10.1016/j.jcis.2020.01.109",
+      "title": "MoS2 quantum dots decorated ultrathin NiO nanosheets for overall water splitting",
+      "year": 2020,
+      "has_local_corpus_group": false,
+      "review_status": "source_extracted",
+      "review_scope": "Synthesis and product pages of the main text, read by the extraction pipeline. Not a whole-paper reading and not an expert review.",
+      "documents": [
+        {
+          "role": "main",
+          "page_count": 8,
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_text_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "actual_pages_visually_read": [],
+          "all_text_read": true,
+          "all_visually_reviewed": false,
+          "scope": "Pages selected automatically as describing the synthesis and the product."
+        }
+      ],
+      "evidence_locator": "data/records/zhan2020-j-jcis-2020-01-109-mos2-qds-nio-nss-1.json",
+      "paper_review_url": null,
+      "main_status": "extracted_not_expert_reviewed",
+      "si_status": "not_read",
+      "notes": [
+        "Processed by two separate local-model extraction passes and the owner-calibrated CHECK V6. Chemical names and steps may be retained through source-quote support under that CHECK; Only approved numeric fields can be kept from one pass with contiguous source-quote support and no conflicting value in the other pass; all other numeric fields require agreement. It has not been independently audited."
+      ],
+      "record_ids": [
+        "zhan2020-j-jcis-2020-01-109-mos2-qds-nio-nss-1"
+      ],
+      "canonical_record_count": 1,
+      "synthesis_route_variant_count": 1,
+      "contextual_control_count": 0,
+      "contextual_observation_count": 0,
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "experimental_row_count": 0,
+      "measurement_entry_count": 1,
+      "record_type_counts": {
+        "literature_protocol": 1
+      },
+      "canonical_recipe_family_ids": [
+        "zhan2020-j-jcis-2020-01-109-mos2-qds-nio-nss-1"
+      ],
+      "direct_route_material_systems": [
+        "MoS2"
+      ],
+      "record_urls": {
+        "zhan2020-j-jcis-2020-01-109-mos2-qds-nio-nss-1": "records/zhan2020-j-jcis-2020-01-109-mos2-qds-nio-nss-1.html"
       },
       "source_checked_synthesis_structure_rows": 0
     },
@@ -269493,13 +271912,14 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 95,
-      "component_route_contribution_count": 11,
+      "public_hub_route_contributions": 96,
+      "component_route_contribution_count": 12,
       "component_route_record_ids": [
         "hu2024-acs-nanolett-4c00651-c-cspbi3-qds-1",
         "li2010-sno2-graphene-jp1050047-composite-0p3",
         "li2010-sno2-graphene-jp1050047-composite-0p6",
         "li2010-sno2-graphene-jp1050047-composite-1p2",
+        "li2020-j-electacta-2020-135818-porous-fe3o4-c-nanoaggregates-1",
         "markovic2020-acssuschemeng-0c06260-cl-doped-carbon-quantum-dots-clcqds-2",
         "markovic2020-acssuschemeng-0c06260-f-doped-carbon-quantum-dots-fcqds-1",
         "perera2026-acsomega-5c12972-cunc-single-atom-catalyst-l2-aw-1",
@@ -269553,6 +271973,7 @@
         "lan2014-ncomms5596",
         "lee2019-acs-nanolett-9b01940",
         "li2010-sno2-graphene-jp1050047",
+        "li2020-j-electacta-2020-135818",
         "liu2015-acs-chemmater-5b00774",
         "liu2026-acs-bioconjchem-5c00622",
         "liu2026-d5nj03237g",
@@ -269839,6 +272260,12 @@
           "doi": "10.1021/jp1050047",
           "url": "https://doi.org/10.1021/jp1050047",
           "title": "Preparation of SnO2-Nanocrystal/Graphene-Nanosheets Composites and Their Lithium Storage Ability"
+        },
+        {
+          "source_group": "li2020-j-electacta-2020-135818",
+          "doi": "10.1016/j.electacta.2020.135818",
+          "url": "https://doi.org/10.1016/j.electacta.2020.135818",
+          "title": "Porous Fe3O4/C nanoaggregates by the carbon polyhedrons as templates derived from metal organic framework as battery-type materials for supercapacitors"
         },
         {
           "source_group": "liu2015-acs-chemmater-5b00774",
@@ -270592,12 +273019,14 @@
     {
       "material_system": "C, N, O",
       "notes": [],
-      "direct_synthesis_route_variant_count": 10,
+      "direct_synthesis_route_variant_count": 12,
       "direct_route_record_ids": [
         "gomez2021-acs-jpcc-1c06029-n-gqds-1",
+        "kasinathan2022-j-apsusc-2022-154266-sugarcane-bagasse-derived-carbon-quantum-1",
         "kumar2024-acsnano-3c10792-arginine-cqds-1",
         "kumar2024-acsnano-3c10792-histidine-cqds-2",
         "kumar2024-acsnano-3c10792-lysine-cqds-3",
+        "liu2023-j-cej-2023-146359-n-doped-carbon-quantum-dots-ncqd-1",
         "meiling2018-acs-jpcc-8b00748-hac-n-cnds-1",
         "reagen2022-acsomega-2c04623-pgqds-1",
         "ren2019-acsomega-9b01612-n-gqds-1",
@@ -270613,7 +273042,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 10,
+      "public_hub_route_contributions": 12,
       "component_route_contribution_count": 0,
       "component_route_record_ids": [],
       "primary_reviewed_source_count": 0,
@@ -270621,7 +273050,9 @@
       "material_hub_url": "material.html?id=c-n-o-b35ad7",
       "source_groups": [
         "gomez2021-acs-jpcc-1c06029",
+        "kasinathan2022-j-apsusc-2022-154266",
         "kumar2024-acsnano-3c10792",
+        "liu2023-j-cej-2023-146359",
         "meiling2018-acs-jpcc-8b00748",
         "reagen2022-acsomega-2c04623",
         "ren2019-acsomega-9b01612",
@@ -270637,10 +273068,22 @@
           "title": "Exploring the Emission Pathways in Nitrogen-Doped Graphene Quantum Dots for Bioimaging"
         },
         {
+          "source_group": "kasinathan2022-j-apsusc-2022-154266",
+          "doi": "10.1016/j.apsusc.2022.154266",
+          "url": "https://doi.org/10.1016/j.apsusc.2022.154266",
+          "title": "Green synthesis of multicolour fluorescence carbon quantum dots from sugarcane waste: Investigation of mercury (II) ion sensing, and bio-imaging applications"
+        },
+        {
           "source_group": "kumar2024-acsnano-3c10792",
           "doi": "10.1021/acsnano.3c10792",
           "url": "https://doi.org/10.1021/acsnano.3c10792",
           "title": "High Quantum Yield Amino Acid Carbon Quantum Dots with Unparalleled Refractive Index"
+        },
+        {
+          "source_group": "liu2023-j-cej-2023-146359",
+          "doi": "10.1016/j.cej.2023.146359",
+          "url": "https://doi.org/10.1016/j.cej.2023.146359",
+          "title": "N-doped carbon quantum dots enhance anaerobic digestion under light condition: The performances and potential mechanisms"
         },
         {
           "source_group": "meiling2018-acs-jpcc-8b00748",
@@ -270681,9 +273124,11 @@
       ],
       "direct_route_recipe_family_ids": [
         "gomez2021-acs-jpcc-1c06029-n-gqds-1",
+        "kasinathan2022-j-apsusc-2022-154266-sugarcane-bagasse-derived-carbon-quantum-1",
         "kumar2024-acsnano-3c10792-arginine-cqds-1",
         "kumar2024-acsnano-3c10792-histidine-cqds-2",
         "kumar2024-acsnano-3c10792-lysine-cqds-3",
+        "liu2023-j-cej-2023-146359-n-doped-carbon-quantum-dots-ncqd-1",
         "meiling2018-acs-jpcc-8b00748-hac-n-cnds-1",
         "reagen2022-acsomega-2c04623-pgqds-1",
         "ren2019-acsomega-9b01612-n-gqds-1",
@@ -271977,11 +274422,13 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 7,
-      "component_route_contribution_count": 2,
+      "public_hub_route_contributions": 9,
+      "component_route_contribution_count": 4,
       "component_route_record_ids": [
         "cui2026-s10924-026-03807-5-g-c3n4-quantum-dot-polyacrylamide-cnqd-p-1",
-        "d0dt03445b-u-ru-3dpcn-1"
+        "d0dt03445b-u-ru-3dpcn-1",
+        "liu2024-j-jallcom-2024-175068-cnco-3-1",
+        "vattikuti2024-catal14110824-3-sn-c3n4-1"
       ],
       "primary_reviewed_source_count": 0,
       "material_hub_id": "c3n4-e19cc4",
@@ -271989,7 +274436,9 @@
       "source_groups": [
         "cui2026-s10924-026-03807-5",
         "d0dt03445b",
+        "liu2024-j-jallcom-2024-175068",
         "sivkov2013-s1995078013040174",
+        "vattikuti2024-catal14110824",
         "wang2026-d5qi01479d",
         "zhao2021-acs-langmuir-0c02966"
       ],
@@ -272007,10 +274456,22 @@
           "title": "0D ultrafine ruthenium quantum dot decorated 3D porous graphitic carbon nitride with efficient charge separation and appropriate hydrogen adsorption capacity for superior photocatalytic hydrogen evolution"
         },
         {
+          "source_group": "liu2024-j-jallcom-2024-175068",
+          "doi": "10.1016/j.jallcom.2024.175068",
+          "url": "https://doi.org/10.1016/j.jallcom.2024.175068",
+          "title": "CoS nanoparticles anchored on g-C3N4 via a facile and green strategy for boosting visible-light-driven photocatalytic hydrogen production"
+        },
+        {
           "source_group": "sivkov2013-s1995078013040174",
           "doi": "10.1134/s1995078013040174",
           "url": "https://doi.org/10.1134/s1995078013040174",
           "title": "Plasmodynamic synthesis of nanocrystalline structures in the C-N system"
+        },
+        {
+          "source_group": "vattikuti2024-catal14110824",
+          "doi": "10.3390/catal14110824",
+          "url": "https://doi.org/10.3390/catal14110824",
+          "title": "SnO2 Quantum Dot-Decorated g-C3N4 Ultrathin Nanosheets: A Dual-Function Photocatalyst for Pollutant Degradation and Hydrogen Evolution"
         },
         {
           "source_group": "wang2026-d5qi01479d",
@@ -272865,6 +275326,40 @@
         "liu2024-acs-nanolett-4c01249-cis-zns-core-shell-qds-1",
         "xia2018-jacs-8b01412-cis-zns-hncs-1"
       ]
+    },
+    {
+      "material_system": "CNTs",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 0,
+      "direct_route_record_ids": [],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": true,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 1,
+      "component_route_record_ids": [
+        "liu2022-j-jcis-2021-09-145-znin2s4-s-cnts-rp-zis-s-cnts-rp-nanocomp-1"
+      ],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "cnts-951725",
+      "material_hub_url": "material.html?id=cnts-951725",
+      "source_groups": [
+        "liu2022-j-jcis-2021-09-145"
+      ],
+      "source_links": [
+        {
+          "source_group": "liu2022-j-jcis-2021-09-145",
+          "doi": "10.1016/j.jcis.2021.09.145",
+          "url": "https://doi.org/10.1016/j.jcis.2021.09.145",
+          "title": "Constructing a Z-scheme ZnIn2S4-S/CNTs/RP nanocomposite with modulated energy band alignment for enhanced photocatalytic hydrogen evolution"
+        }
+      ],
+      "direct_route_recipe_family_ids": []
     },
     {
       "material_system": "CQD/NiFe-LDH",
@@ -275082,7 +277577,7 @@
       "notes": [
         "Two no-seed control protocols carry this product identity in the canonical data, but are not published as independently complete synthesis routes. Public hub contributions are shell-growth components."
       ],
-      "direct_synthesis_route_variant_count": 234,
+      "direct_synthesis_route_variant_count": 235,
       "direct_route_record_ids": [
         "11994-1-46441-cds-nanocrystalline-materials-1",
         "abe2011-nn204008q-cds-qds-2",
@@ -275160,6 +277655,7 @@
         "joo2003-ja0357902-cds-nanocrystals-5-1-nm-3",
         "kale2007-b708269j-q-cdsglass-powder-1",
         "keeble2009-jp9044429-cds-meh-ppv-1",
+        "khataee2016-j-talanta-2016-01-055-l-cysteine-capped-cds-qds-1",
         "kim2009-jp906096a-cds-quantum-dots-1",
         "kouklin2002-1-1458683-cds-quantum-dots-1",
         "kumar2018-acsaem-8b00783-edta-capped-cds-quantum-dots-1",
@@ -275351,7 +277847,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 468,
+      "public_hub_route_contributions": 469,
       "component_route_contribution_count": 234,
       "component_route_record_ids": [
         "1-1863445-cds-zns-nc-silica-composite-film-1",
@@ -275713,6 +278209,7 @@
         "keating2024-5-0203710",
         "keeble2009-jp9044429",
         "keum2017-mi8010018",
+        "khataee2016-j-talanta-2016-01-055",
         "khodam2019-j-solener-2019-02-019",
         "kholmicheva2014-nn505375n",
         "kim2009-jp906096a",
@@ -276610,6 +279107,12 @@
           "doi": "10.3390/mi8010018",
           "url": "https://doi.org/10.3390/mi8010018",
           "title": "Solvent-Free Patterning of Colloidal Quantum Dot Films Utilizing Shape Memory Polymers"
+        },
+        {
+          "source_group": "khataee2016-j-talanta-2016-01-055",
+          "doi": "10.1016/j.talanta.2016.01.055",
+          "url": "https://doi.org/10.1016/j.talanta.2016.01.055",
+          "title": "Enhanced chemiluminescence of carminic acid-permanganate by CdS quantum dots and its application for sensitive quenchometric flow injection assays of cloxacillin"
         },
         {
           "source_group": "khodam2019-j-solener-2019-02-019",
@@ -277724,6 +280227,7 @@
         "joo2003-ja0357902-cds-nanocrystals-5-1-nm-3",
         "kale2007-b708269j-q-cdsglass-powder-1",
         "keeble2009-jp9044429-cds-meh-ppv-1",
+        "khataee2016-j-talanta-2016-01-055-l-cysteine-capped-cds-qds-1",
         "kim2009-jp906096a-cds-quantum-dots-1",
         "kouklin2002-1-1458683-cds-quantum-dots-1",
         "kumar2018-acsaem-8b00783-edta-capped-cds-quantum-dots-1",
@@ -279267,7 +281771,7 @@
         "Before the Danek1996 addition: Seven direct routes: Murray3, Peng2, Nakonechnyi2. Public hub count13 also includes six CdSe-core-containing shell-growth records; those are not extra bare-CdSe recipes.",
         "Danek1996 adds three existing route IDs to this hub; the current route contribution count is 16. The shell-overgrowth route is distinct from the two matrix-film routes; component links do not create standalone CdSe or ZnSe synthesis recipes."
       ],
-      "direct_synthesis_route_variant_count": 440,
+      "direct_synthesis_route_variant_count": 442,
       "direct_route_record_ids": [
         "abe2011-nn204008q-cdse-qds-1",
         "abecassis2015-acs-nanolett-5b00199-cdse-quantum-dots-1",
@@ -279335,6 +281839,7 @@
         "chen2011-ja208337r-4-0-nm-oleate-capped-zb-cdse-nanocrystal-1",
         "chen2015-jacs-5b04765-qd1-mc-1",
         "chernomordik2017-acs-chemmater-6b02939-cdse-qds-4",
+        "chizhov2016-j-tsf-2016-09-029-cdse-qds-1",
         "choi2012-nl301104z-thiocyanate-exchanged-cdse-qd-thin-film-1",
         "choi2014-jp411221q-cdse-cds-zno-nw-se0-5-1",
         "cingarapu2009-cm802831m-cdse-top-hda-t-butyltoluene-tbt-2",
@@ -279352,6 +281857,7 @@
         "das2022-wej-12785-cdse-qds-capped-with-3-mercaptopropionic-1",
         "degbevi2024-acs-inorgchem-4c03534-cdse-cd-co-co-4-2-ncs-1",
         "deka2010-nl102539a-all-cdse-octapods-2",
+        "diroll2020-d0nr00695e-4-5-ml-cdse-npls-1",
         "dobrovolsky2010-pssc-200982715-cdse-quantum-dots-1",
         "donega2003-jp027160c-cdse-nanocrystals-1-5-cd-se-ratio-240-c-1",
         "donega2005-smll-200500239-cdse-nanocrystals-1",
@@ -279760,8 +282266,8 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 861,
-      "component_route_contribution_count": 421,
+      "public_hub_route_contributions": 865,
+      "component_route_contribution_count": 423,
       "component_route_record_ids": [
         "a2021-j-cap-2021-07-001-cdse-zns-qds-1",
         "achermann2003-jp036497r-topo-top-capped-cdse-zns-core-shell-nqds-2",
@@ -279845,6 +282351,7 @@
         "chen2014-la501692h-core-shell-microparticles-with-qd-tagged-1",
         "chen2025-lpor-202501534-cdse-cds-qds-pua-composite-1",
         "chilla2008-physrevlett-100-057403-cdse-cds-zns-core-shell-shell-nanocrysta-1",
+        "chiu2009-j-orgel-2009-03-011-cdse-znse-quantum-dots-1",
         "cho2013-cm3040505-cdse-cds-zns-core-shell-shell-quantum-do-1",
         "cho2017-acs-langmuir-6b04333-cdse-cdsexs1x-znseys1y-zns-core-shell-gr-1",
         "choi2010-c0cc02702b-qd-dpa-1",
@@ -280132,6 +282639,7 @@
         "wang2012-jp210062x-cdse-zns-qds-1",
         "wang2013-ja4079804-cdte-cdse-core-shell-qds-1",
         "wang2013-nn3045215-520-nm-cdse-cds-zns-qd-barcodes-1",
+        "wang2019-nano9020305-mips-based-on-qd-grafted-cofs-1",
         "wang2023-acs-analchem-3c00845-cdse-cds-zns-qds-1",
         "weaver2009-b820204d-cdse-zns-qds-1",
         "welch2020-qd-ionic-liquid-macromol0c00011-polyil-10wt",
@@ -280275,6 +282783,8 @@
         "chen2025-lpor-202501534",
         "chernomordik2017-acs-chemmater-6b02939",
         "chilla2008-physrevlett-100-057403",
+        "chiu2009-j-orgel-2009-03-011",
+        "chizhov2016-j-tsf-2016-09-029",
         "cho2013-cm3040505",
         "cho2017-acs-langmuir-6b04333",
         "choi2010-c0cc02702b",
@@ -280301,6 +282811,7 @@
         "deng2012-ja3081023",
         "dhaene2022-main",
         "diana2006-nl060535b",
+        "diroll2020-d0nr00695e",
         "dixit2006-nl061165u",
         "dobrovolsky2010-pssc-200982715",
         "donega2003-jp027160c",
@@ -280671,6 +283182,7 @@
         "wang2013-jp3112843",
         "wang2013-nn3045215",
         "wang2014-cm404068e",
+        "wang2019-nano9020305",
         "wang2023-acs-analchem-3c00845",
         "washington2009-cm900305j",
         "washington2012-ja302964e",
@@ -281256,6 +283768,18 @@
           "title": "Direct Observation of Confined Acoustic Phonons in the Photoluminescence Spectra of a Single CdSe-CdS-ZnS Core-Shell-Shell Nanocrystal"
         },
         {
+          "source_group": "chiu2009-j-orgel-2009-03-011",
+          "doi": "10.1016/j.orgel.2009.03.011",
+          "url": "https://doi.org/10.1016/j.orgel.2009.03.011",
+          "title": "An optical programming/electrical erasing memory device: Organic thin film transistors incorporating core/shell CdSe@ZnSe quantum dots and poly(3-hexylthiophene)"
+        },
+        {
+          "source_group": "chizhov2016-j-tsf-2016-09-029",
+          "doi": "10.1016/j.tsf.2016.09.029",
+          "url": "https://doi.org/10.1016/j.tsf.2016.09.029",
+          "title": "Visible light activation of room temperature NO 2 gas sensors based on ZnO, SnO 2 and In 2 O 3 sensitized with CdSe quantum dots"
+        },
+        {
           "source_group": "cho2013-cm3040505",
           "doi": "10.1021/cm3040505",
           "url": "https://doi.org/10.1021/cm3040505",
@@ -281410,6 +283934,12 @@
           "doi": "10.1021/nl060535b",
           "url": "https://doi.org/10.1021/nl060535b",
           "title": "Photonic Crystal-Assisted Light Extraction from a Colloidal Quantum Dot/GaN Hybrid Structure"
+        },
+        {
+          "source_group": "diroll2020-d0nr00695e",
+          "doi": "10.1039/d0nr00695e",
+          "url": "https://doi.org/10.1039/d0nr00695e",
+          "title": "Heat-driven acoustic phonons in lamellar nanoplatelet assemblies"
         },
         {
           "source_group": "dixit2006-nl061165u",
@@ -283632,6 +286162,12 @@
           "title": "The Magic-Size Nanocluster (CdSe)34 as a Low-Temperature Nucleant for Cadmium Selenide Nanocrystals; Room-Temperature Growth of Crystalline Quantum Platelets"
         },
         {
+          "source_group": "wang2019-nano9020305",
+          "doi": "10.3390/nano9020305",
+          "url": "https://doi.org/10.3390/nano9020305",
+          "title": "A Novel Fluorescence and SPE Adsorption Nanomaterials of Molecularly Imprinted Polymers Based on Quantum Dot-Grafted Covalent Organic Frameworks for the High Selectivity and Sensitivity Detection of Ferulic Acid"
+        },
+        {
           "source_group": "wang2023-acs-analchem-3c00845",
           "doi": "10.1021/acs.analchem.3c00845",
           "url": "https://doi.org/10.1021/acs.analchem.3c00845",
@@ -284085,6 +286621,7 @@
         "chen2011-ja208337r-4-0-nm-oleate-capped-zb-cdse-nanocrystal-1",
         "chen2015-jacs-5b04765-qd1-mc-1",
         "chernomordik2017-acs-chemmater-6b02939-cdse-qds-4",
+        "chizhov2016-j-tsf-2016-09-029-cdse-qds-1",
         "choi2012-nl301104z-thiocyanate-exchanged-cdse-qd-thin-film-1",
         "choi2014-jp411221q-cdse-cds-zno-nw-se0-5-1",
         "cingarapu2009-cm802831m-cdse-top-hda-t-butyltoluene-tbt-2",
@@ -284103,6 +286640,7 @@
         "dhaene2022-cdse-lower-temperature-rod-growth",
         "dhaene2022-cdse-same-rod-reaction-with-cd-salt-substitution",
         "dien180",
+        "diroll2020-d0nr00695e-4-5-ml-cdse-npls-1",
         "dobrovolsky2010-pssc-200982715-cdse-quantum-dots-1",
         "donega2003-jp027160c-cdse-nanocrystals-1-5-cd-se-ratio-240-c-1",
         "donega2005-smll-200500239-cdse-nanocrystals-1",
@@ -287408,7 +289946,7 @@
     {
       "material_system": "CdSe/ZnS",
       "notes": [],
-      "direct_synthesis_route_variant_count": 140,
+      "direct_synthesis_route_variant_count": 141,
       "direct_route_record_ids": [
         "a2021-j-cap-2021-07-001-cdse-zns-qds-1",
         "achermann2003-jp036497r-topo-top-capped-cdse-zns-core-shell-nqds-2",
@@ -287540,6 +290078,7 @@
         "wang2007-ja071434y-mpa-capped-cdse-zns-core-shell-qds-one-s-1",
         "wang2009-la900614e-cdse-zns-core-shell-qds-2",
         "wang2012-jp210062x-cdse-zns-qds-1",
+        "wang2019-nano9020305-mips-based-on-qd-grafted-cofs-1",
         "weaver2009-b820204d-cdse-zns-qds-1",
         "willis2009-nl9024209-cdse-zns-core-shell-nanocrystals-1",
         "wood2009-nn901074r-cdse-zns-qds-4",
@@ -287587,7 +290126,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 141,
+      "public_hub_route_contributions": 142,
       "component_route_contribution_count": 1,
       "component_route_record_ids": [
         "gerion-2001-silica-silanization"
@@ -287695,6 +290234,7 @@
         "wang2007-ja071434y",
         "wang2009-la900614e",
         "wang2012-jp210062x",
+        "wang2019-nano9020305",
         "weaver2009-b820204d",
         "willis2009-nl9024209",
         "wood2009-nn901074r",
@@ -288299,6 +290839,12 @@
           "title": "Quantum Dot Light-Emitting Diode Using Solution-Processable Graphene Oxide as the Anode Interfacial Layer"
         },
         {
+          "source_group": "wang2019-nano9020305",
+          "doi": "10.3390/nano9020305",
+          "url": "https://doi.org/10.3390/nano9020305",
+          "title": "A Novel Fluorescence and SPE Adsorption Nanomaterials of Molecularly Imprinted Polymers Based on Quantum Dot-Grafted Covalent Organic Frameworks for the High Selectivity and Sensitivity Detection of Ferulic Acid"
+        },
+        {
           "source_group": "weaver2009-b820204d",
           "doi": "10.1039/b820204d",
           "url": "https://doi.org/10.1039/b820204d",
@@ -288470,6 +291016,7 @@
         "wang2007-ja071434y-mpa-capped-cdse-zns-core-shell-qds-one-s-1",
         "wang2009-la900614e-cdse-zns-core-shell-qds-2",
         "wang2012-jp210062x-cdse-zns-qds-1",
+        "wang2019-nano9020305-mips-based-on-qd-grafted-cofs-1",
         "weaver2009-b820204d-cdse-zns-qds-1",
         "willis2009-nl9024209-cdse-zns-core-shell-nanocrystals-1",
         "wood2009-nn901074r-cdse-zns-qds-4",
@@ -289581,6 +292128,42 @@
       ]
     },
     {
+      "material_system": "CdSe@ZnSe",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "chiu2009-j-orgel-2009-03-011-cdse-znse-quantum-dots-1"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "cdse-znse-de70ee",
+      "material_hub_url": "material.html?id=cdse-znse-de70ee",
+      "source_groups": [
+        "chiu2009-j-orgel-2009-03-011"
+      ],
+      "source_links": [
+        {
+          "source_group": "chiu2009-j-orgel-2009-03-011",
+          "doi": "10.1016/j.orgel.2009.03.011",
+          "url": "https://doi.org/10.1016/j.orgel.2009.03.011",
+          "title": "An optical programming/electrical erasing memory device: Organic thin film transistors incorporating core/shell CdSe@ZnSe quantum dots and poly(3-hexylthiophene)"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "chiu2009-j-orgel-2009-03-011-cdse-znse-quantum-dots-1"
+      ]
+    },
+    {
       "material_system": "CdSeS",
       "notes": [],
       "direct_synthesis_route_variant_count": 7,
@@ -290233,7 +292816,7 @@
     {
       "material_system": "CdTe",
       "notes": [],
-      "direct_synthesis_route_variant_count": 156,
+      "direct_synthesis_route_variant_count": 158,
       "direct_route_record_ids": [
         "acar2009-jp811104s-cdte-2mpa-qds-3",
         "al-s12645-010-0003-3-cdte-folic-acid-nanoconjugates-1",
@@ -290269,6 +292852,7 @@
         "gaponik2002-jp025541k-thiol-capped-cdte-nanocrystals-1",
         "ge2010-b915622d-tga-capped-cdte-qds-1",
         "ghosh2009-s10895-009-0468-9-cysteine-capped-cdte-quantum-dots-1",
+        "gumaste2020-j-matpr-2019-10-022-tga-capped-cdte-nano-rods-1",
         "guzman2015-cdte-co2-acsami5b05722-r01-cdte-2h",
         "guzman2015-cdte-co2-acsami5b05722-r02-cdte-7h",
         "hao2016-sdtp-10697-cdte-nanocrystals-green-emission-530-nm-1",
@@ -290348,6 +292932,7 @@
         "townsend2014-am501235v-cdte-nanocrystals-1",
         "vaishanav2016-s10895-016-2011-0-l-cys-capped-cdte-qds-1",
         "wang2002-nl025624c-pe3-cdte-qd-3-pe4-fitc-anti-igg-1",
+        "wang2009-j-colsurfa-2009-04-020-cdte-nanocrystals-capped-by-thioglycolic-1",
         "wang2017-acsnano-7b06639-cdte-quantum-wires-qws-grown-via-solutio-1",
         "wang2018-acs-chemmater-7b04975-cdte-quantum-wires-qws-grown-from-cd-dop-1",
         "wei2015-bio-3068-cdte-qds-550-nm-1",
@@ -290406,7 +292991,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 211,
+      "public_hub_route_contributions": 213,
       "component_route_contribution_count": 55,
       "component_route_record_ids": [
         "akin2015-acs-bioconjchem-5b00491-mpegqdots-1-10-1",
@@ -290513,6 +293098,7 @@
         "ge2010-b915622d",
         "ghosh2009-s10895-009-0468-9",
         "groiss2007-1-2817951",
+        "gumaste2020-j-matpr-2019-10-022",
         "guzman2015-cdte-co2-acsami5b05722",
         "han2008-ja804948s",
         "hao2016-sdtp-10697",
@@ -290581,6 +293167,7 @@
         "vaishanav2016-s10895-016-2011-0",
         "vasiliev2011-jmr-2011-207",
         "wang2002-nl025624c",
+        "wang2009-j-colsurfa-2009-04-020",
         "wang2013-ja4079804",
         "wang2016-c5ra24805a",
         "wang2017-acsnano-7b06639",
@@ -290883,6 +293470,12 @@
           "doi": "10.1063/1.2817951",
           "url": "https://doi.org/10.1063/1.2817951",
           "title": "Size control and midinfrared emission of epitaxial PbTe/CdTe quantum dot precipitates grown by molecular beam epitaxy"
+        },
+        {
+          "source_group": "gumaste2020-j-matpr-2019-10-022",
+          "doi": "10.1016/j.matpr.2019.10.022",
+          "url": "https://doi.org/10.1016/j.matpr.2019.10.022",
+          "title": "Room temperature green luminescence and homogeneous distribution of TGA capped CdTe Nano-Rods"
         },
         {
           "source_group": "guzman2015-cdte-co2-acsami5b05722",
@@ -291293,6 +293886,12 @@
           "title": "Semiconductor Quantum Dot-Labeled Microsphere Bioconjugates Prepared by Stepwise Self-Assembly"
         },
         {
+          "source_group": "wang2009-j-colsurfa-2009-04-020",
+          "doi": "10.1016/j.colsurfa.2009.04.020",
+          "url": "https://doi.org/10.1016/j.colsurfa.2009.04.020",
+          "title": "CdTe nanocrystals as luminescent probes for detecting ATP, folic acid and l-cysteine in aqueous solution"
+        },
+        {
           "source_group": "wang2013-ja4079804",
           "doi": "10.1021/ja4079804",
           "url": "https://doi.org/10.1021/ja4079804",
@@ -291551,6 +294150,7 @@
         "gaponik2002-jp025541k-thiol-capped-cdte-nanocrystals-1",
         "ge2010-b915622d-tga-capped-cdte-qds-1",
         "ghosh2009-s10895-009-0468-9-cysteine-capped-cdte-quantum-dots-1",
+        "gumaste2020-j-matpr-2019-10-022-tga-capped-cdte-nano-rods-1",
         "guzman2015-cdte-co2-acsami5b05722",
         "hao2016-sdtp-10697-cdte-nanocrystals-green-emission-530-nm-1",
         "hassinen2013-jp4008575-4-4-nm-cdte-qds-1",
@@ -291622,6 +294222,7 @@
         "townsend2014-am501235v-cdte-nanocrystals-1",
         "vaishanav2016-s10895-016-2011-0-l-cys-capped-cdte-qds-1",
         "wang2002-nl025624c-pe3-cdte-qd-3-pe4-fitc-anti-igg-1",
+        "wang2009-j-colsurfa-2009-04-020-cdte-nanocrystals-capped-by-thioglycolic-1",
         "wang2017-acsnano-7b06639-cdte-quantum-wires-qws-grown-via-solutio-1",
         "wang2018-acs-chemmater-7b04975-cdte-quantum-wires-qws-grown-from-cd-dop-1",
         "wei2015-bio-3068-cdte-qds-550-nm-1",
@@ -292904,6 +295505,42 @@
       ],
       "direct_route_recipe_family_ids": [
         "jiang2006-cm061311x-cdtexse1-x-cds-qdots-1"
+      ]
+    },
+    {
+      "material_system": "CdWO4",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "pei2017-j-jallcom-2017-05-237-n-gqds-cdwo4-2-1"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "cdwo4-c86d1b",
+      "material_hub_url": "material.html?id=cdwo4-c86d1b",
+      "source_groups": [
+        "pei2017-j-jallcom-2017-05-237"
+      ],
+      "source_links": [
+        {
+          "source_group": "pei2017-j-jallcom-2017-05-237",
+          "doi": "10.1016/j.jallcom.2017.05.237",
+          "url": "https://doi.org/10.1016/j.jallcom.2017.05.237",
+          "title": "Synthesis of N doped graphene quantum dots-interspersed CdWO4 heterostructure nanorods as an effective photocatalyst with enhanced photoelectrochemical performance"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "pei2017-j-jallcom-2017-05-237-n-gqds-cdwo4-2-1"
       ]
     },
     {
@@ -296587,17 +299224,26 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 2,
-      "component_route_contribution_count": 0,
-      "component_route_record_ids": [],
+      "public_hub_route_contributions": 3,
+      "component_route_contribution_count": 1,
+      "component_route_record_ids": [
+        "liu2024-j-jallcom-2024-175068-cnco-3-1"
+      ],
       "primary_reviewed_source_count": 1,
       "material_hub_id": "cos-f65b86",
       "material_hub_url": "material.html?id=cos-f65b86",
       "source_groups": [
+        "liu2024-j-jallcom-2024-175068",
         "yang2019-2710712",
         "zhan1999jaipurite"
       ],
       "source_links": [
+        {
+          "source_group": "liu2024-j-jallcom-2024-175068",
+          "doi": "10.1016/j.jallcom.2024.175068",
+          "url": "https://doi.org/10.1016/j.jallcom.2024.175068",
+          "title": "CoS nanoparticles anchored on g-C3N4 via a facile and green strategy for boosting visible-light-driven photocatalytic hydrogen production"
+        },
         {
           "source_group": "yang2019-2710712",
           "doi": "10.1155/2019/2710712",
@@ -296649,6 +299295,42 @@
         }
       ],
       "direct_route_recipe_family_ids": []
+    },
+    {
+      "material_system": "CoS/g-C3N4",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "liu2024-j-jallcom-2024-175068-cnco-3-1"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "cos-g-c3n4-87e606",
+      "material_hub_url": "material.html?id=cos-g-c3n4-87e606",
+      "source_groups": [
+        "liu2024-j-jallcom-2024-175068"
+      ],
+      "source_links": [
+        {
+          "source_group": "liu2024-j-jallcom-2024-175068",
+          "doi": "10.1016/j.jallcom.2024.175068",
+          "url": "https://doi.org/10.1016/j.jallcom.2024.175068",
+          "title": "CoS nanoparticles anchored on g-C3N4 via a facile and green strategy for boosting visible-light-driven photocatalytic hydrogen production"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "liu2024-j-jallcom-2024-175068-cnco-3-1"
+      ]
     },
     {
       "material_system": "CoS2",
@@ -300205,7 +302887,7 @@
     {
       "material_system": "CsPbI3",
       "notes": [],
-      "direct_synthesis_route_variant_count": 23,
+      "direct_synthesis_route_variant_count": 24,
       "direct_route_record_ids": [
         "cai2019-acs-chemmater-8b04049-tmsi-cpi-pqds-1",
         "gaznaghi2025-d4nr04942j-cspbi3-pqds-ligand-ratio-0-9-1",
@@ -300220,6 +302902,7 @@
         "li2025-acsanm-5c03641-cspbi3-strongly-confined-quantum-dots-sq-1",
         "liu2017-acsnano-7b05442-topcspbi3-qds-1",
         "liu2019-acs-chemmater-8b03871-cspbi3-qds-pbi2-gei2-produced-1",
+        "que2019-acsenergylett-9b01262-cspbi3-qds-2",
         "ren2024-acsmaterialslett-4c00912-sqds-t-1",
         "shekhirev2017-acs-jchemed-7b00144-cspbi3-qds-3",
         "shi2023-s40820-023-01134-1-cspbi3-qds-with-hi-manipulation-100-l-1",
@@ -300239,7 +302922,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 25,
+      "public_hub_route_contributions": 26,
       "component_route_contribution_count": 2,
       "component_route_record_ids": [
         "hu2024-acs-nanolett-4c00651-c-cspbi3-qds-1",
@@ -300262,6 +302945,7 @@
         "liu2017-acsnano-7b05442",
         "liu2019-acs-chemmater-8b03871",
         "pramata2021-acsanm-1c00407",
+        "que2019-acsenergylett-9b01262",
         "ren2024-acsmaterialslett-4c00912",
         "shekhirev2017-acs-jchemed-7b00144",
         "shi2023-s40820-023-01134-1",
@@ -300352,6 +303036,12 @@
           "title": "TiO 2 -Coated CsPbI 3 Quantum Dots Coupled with Polyoxometalates for On/Off Fluorescent Photoswitches"
         },
         {
+          "source_group": "que2019-acsenergylett-9b01262",
+          "doi": "10.1021/acsenergylett.9b01262",
+          "url": "https://doi.org/10.1021/acsenergylett.9b01262",
+          "title": "Quantum-Dot-Induced Cesium-Rich Surface Imparts Enhanced Stability to Formamidinium Lead Iodide Perovskite Solar Cells"
+        },
+        {
           "source_group": "ren2024-acsmaterialslett-4c00912",
           "doi": "10.1021/acsmaterialslett.4c00912",
           "url": "https://doi.org/10.1021/acsmaterialslett.4c00912",
@@ -300420,6 +303110,7 @@
         "li2025-acsanm-5c03641-cspbi3-strongly-confined-quantum-dots-sq-1",
         "liu2017-acsnano-7b05442-topcspbi3-qds-1",
         "liu2019-acs-chemmater-8b03871-cspbi3-qds-pbi2-gei2-produced-1",
+        "que2019-acsenergylett-9b01262-cspbi3-qds-2",
         "ren2024-acsmaterialslett-4c00912-sqds-t-1",
         "shekhirev2017-acs-jchemed-7b00144-cspbi3-qds-3",
         "shi2023-s40820-023-01134-1-cspbi3-qds-with-hi-manipulation-100-l-1",
@@ -302380,10 +305071,11 @@
     {
       "material_system": "Cu2O",
       "notes": [],
-      "direct_synthesis_route_variant_count": 3,
+      "direct_synthesis_route_variant_count": 4,
       "direct_route_record_ids": [
         "al2005-pssb-200461734-copper-oxidetio2-heterostructure-2",
         "kong2021-acs-langmuir-1c01286-ps-capped-cu2o-cncs-2",
+        "li2023-ijms241612680-alcu2o-1",
         "yin2005-ja050006u-cu2o-nanocrystals-1"
       ],
       "contextual_control_count": 0,
@@ -302394,7 +305086,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 9,
+      "public_hub_route_contributions": 10,
       "component_route_contribution_count": 6,
       "component_route_record_ids": [
         "ghose2020-acsami-9b19626-3agcu2o-1",
@@ -302413,6 +305105,7 @@
         "hong2020-bkcs-12125",
         "kong2021-acs-langmuir-1c01286",
         "kuo2009-ja9065333",
+        "li2023-ijms241612680",
         "wang2011-cm200708q",
         "yin2005-ja050006u"
       ],
@@ -302448,6 +305141,12 @@
           "title": "Au Nanocrystal-Directed Growth of Au−Cu 2 O Core−Shell Heterostructures with Precise Morphological Control"
         },
         {
+          "source_group": "li2023-ijms241612680",
+          "doi": "10.3390/ijms241612680",
+          "url": "https://doi.org/10.3390/ijms241612680",
+          "title": "Al-Doped Octahedral Cu2O Nanocrystal for Electrocatalytic CO2 Reduction to Produce Ethylene"
+        },
+        {
           "source_group": "wang2011-cm200708q",
           "doi": "10.1021/cm200708q",
           "url": "https://doi.org/10.1021/cm200708q",
@@ -302463,6 +305162,7 @@
       "direct_route_recipe_family_ids": [
         "al2005-pssb-200461734-copper-oxidetio2-heterostructure-2",
         "kong2021-acs-langmuir-1c01286-ps-capped-cu2o-cncs-2",
+        "li2023-ijms241612680-alcu2o-1",
         "yin2005-ja050006u-cu2o-nanocrystals-1"
       ]
     },
@@ -305239,7 +307939,7 @@
     {
       "material_system": "CuInS2",
       "notes": [],
-      "direct_synthesis_route_variant_count": 50,
+      "direct_synthesis_route_variant_count": 51,
       "direct_route_record_ids": [
         "arriaza-echanes2024-nano14060552-cis-nanoparticles-biosynthesized-by-f-st-1",
         "chang2013-am403531q-cuins2-qds-ex-situ-synthesized-1",
@@ -305251,6 +307951,7 @@
         "dhaene2019-ode-polymerization-nanolett9b03088-cuis-saturated",
         "dierick2014-cuins2-cm502687p-odam",
         "dierick2014-cuins2-cm502687p-olam",
+        "gao2020-j-apsusc-2020-146560-graphene-cuins2-qds-composite-1",
         "jara2014-cm5040886-cuins2-qds-2-9-nm-1",
         "jara2014-cm5040886-cuins2-qds-3-5-nm-2",
         "jara2014-cm5040886-cuins2-qds-5-3-nm-3",
@@ -305300,7 +308001,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 81,
+      "public_hub_route_contributions": 82,
       "component_route_contribution_count": 31,
       "component_route_record_ids": [
         "c6ra14241a-zcis-eht-qds-2",
@@ -305351,6 +308052,7 @@
         "dhaene2019-ode-polymerization-nanolett9b03088",
         "dierick2014-cuins2-cm502687p",
         "foda2014-am4050772",
+        "gao2020-j-apsusc-2020-146560",
         "ghosh2023-acs-jpclett-2c03373",
         "jara2014-cm5040886",
         "karkhaneh2024-s42247-024-00705-1",
@@ -305463,6 +308165,12 @@
           "doi": "10.1021/am4050772",
           "url": "https://doi.org/10.1021/am4050772",
           "title": "Biocompatible and Highly Luminescent Near-Infrared CuInS2/ZnS Quantum Dots Embedded Silica Beads for Cancer Cell Imaging"
+        },
+        {
+          "source_group": "gao2020-j-apsusc-2020-146560",
+          "doi": "10.1016/j.apsusc.2020.146560",
+          "url": "https://doi.org/10.1016/j.apsusc.2020.146560",
+          "title": "Efficiency enhancement of perovskite solar cells based on graphene-CuInS2 quantum dots composite: The roles for fast electron injection and light harvests"
         },
         {
           "source_group": "ghosh2023-acs-jpclett-2c03373",
@@ -305708,6 +308416,7 @@
         "dehm2024-acs-cgd-4c00150-cuins2-qds-90-min-colloidal-annealing-2",
         "dhaene2019-ode-polymerization-nanolett9b03088",
         "dierick2014-cuins2-cm502687p",
+        "gao2020-j-apsusc-2020-146560-graphene-cuins2-qds-composite-1",
         "jara2014-cm5040886-cuins2-qds-2-9-nm-1",
         "jara2014-cm5040886-cuins2-qds-3-5-nm-2",
         "jara2014-cm5040886-cuins2-qds-5-3-nm-3",
@@ -308439,8 +311148,8 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 73,
-      "component_route_contribution_count": 17,
+      "public_hub_route_contributions": 74,
+      "component_route_contribution_count": 18,
       "component_route_record_ids": [
         "alvand2017-s00604-017-2134-2-fe3o4-sio2-gqds-1",
         "chen2013-nn3052617-mgzn2-type-cofe2o4-fe3o4-bnsls-5",
@@ -308454,6 +311163,7 @@
         "kong2021-acs-langmuir-1c01286-ps-capped-ag-fe3o4-hybrid-cncs-5",
         "kwon2006-cm0621390-fe3o4-cds-nc-heterostructures-1",
         "kwon2006-cm0621390-fe3o4-cds-nc-heterostructures-s-powder-b-2",
+        "li2020-j-electacta-2020-135818-porous-fe3o4-c-nanoaggregates-1",
         "mcdaniel2009-nn800737a-fe3o4-cds-nanocrystal-heterostructures-1",
         "sytnyk2013-nl304115r-gold-fe3o4-core-shell-nanocrystals-after-2",
         "xu2008-hierarchical-nc-assemblies-adma200800215-ag-fe3o4-mixed",
@@ -308488,6 +311198,7 @@
         "kong2021-acs-langmuir-1c01286",
         "kovalenko2007-ja0692478",
         "kwon2006-cm0621390",
+        "li2020-j-electacta-2020-135818",
         "luo2011-nn103213y",
         "mcdaniel2009-nn800737a",
         "medinger2021-nano11020360",
@@ -308653,6 +311364,12 @@
           "doi": "10.1021/cm0621390",
           "url": "https://doi.org/10.1021/cm0621390",
           "title": "Structural Evolution in Metal Oxide/Semiconductor Colloidal Nanocrystal Heterostructures"
+        },
+        {
+          "source_group": "li2020-j-electacta-2020-135818",
+          "doi": "10.1016/j.electacta.2020.135818",
+          "url": "https://doi.org/10.1016/j.electacta.2020.135818",
+          "title": "Porous Fe3O4/C nanoaggregates by the carbon polyhedrons as templates derived from metal organic framework as battery-type materials for supercapacitors"
         },
         {
           "source_group": "luo2011-nn103213y",
@@ -308898,6 +311615,42 @@
       ],
       "direct_route_recipe_family_ids": [
         "yeo2010-b915240g-fe3o4-au-sio2-1"
+      ]
+    },
+    {
+      "material_system": "Fe3O4/C",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "li2020-j-electacta-2020-135818-porous-fe3o4-c-nanoaggregates-1"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "fe3o4-c-27911d",
+      "material_hub_url": "material.html?id=fe3o4-c-27911d",
+      "source_groups": [
+        "li2020-j-electacta-2020-135818"
+      ],
+      "source_links": [
+        {
+          "source_group": "li2020-j-electacta-2020-135818",
+          "doi": "10.1016/j.electacta.2020.135818",
+          "url": "https://doi.org/10.1016/j.electacta.2020.135818",
+          "title": "Porous Fe3O4/C nanoaggregates by the carbon polyhedrons as templates derived from metal organic framework as battery-type materials for supercapacitors"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "li2020-j-electacta-2020-135818-porous-fe3o4-c-nanoaggregates-1"
       ]
     },
     {
@@ -329318,7 +332071,7 @@
     {
       "material_system": "MoS2",
       "notes": [],
-      "direct_synthesis_route_variant_count": 36,
+      "direct_synthesis_route_variant_count": 41,
       "direct_route_record_ids": [
         "ali2023-acsanm-2c05452-mq-1-1",
         "ali2023-acsanm-2c05452-mq-2-2",
@@ -329331,6 +332084,7 @@
         "han2017-acs-nanolett-7b03968-mos2-qss-1",
         "hyun2023-acsabm-3c00176-mos2-qds-1",
         "ke2019-acsbiomaterials-8b01253-mos2-qds-1",
+        "liang2019-c9qm00223e-1t-mos2-c3n4-nrs-5-0-wt-1",
         "liu2017-s10854-017-7204-z-mos2-quantum-dots-1",
         "maddala2025-acsaem-5c00030-mos2-qds-1",
         "marqus2018-acsanm-8b00559-mos2-quantum-dots-qds-synthesized-after-1",
@@ -329343,16 +332097,20 @@
         "paria2024-acsanm-4c02542-mos2-qds-1",
         "priya2026-adsu-202501705-mos2-qd-ti3c2tx-mxene-1",
         "roy2021-acsabm-1c00090-cysteine-functionalized-mos2-qds-1",
+        "roy2023-designs7010013-mos2-quantum-dots-qds-1",
         "schneider2023-acsanm-3c04983-mos2-qds-1-1",
         "schneider2023-acsanm-3c04983-mos2-qds-2-2",
         "schneider2023-acsanm-3c04983-mos2-qds-3-3",
         "schneider2023-acsanm-3c04983-mos2-qds-4-4",
+        "sharma2020-j-materresbull-2020-110978-mos2-qds-1",
+        "swaminathan2019-j-jcis-2019-01-004-mos2-qds-1",
         "tulsani2019-c8na00272j-mos2-nanosheets-1",
         "wang2014-ac5012014-mos2-qds-1",
         "wang2017-acsami-7b07100-mos2-nps-rgo-2",
         "zarei2021-s10854-021-06790-w-mos2-fe3o4-g-c3n4qds-1",
         "zhan1998-mos2-jssc19987991-sample-c",
         "zhan1998-mos2-jssc19987991-sample-d",
+        "zhan2020-j-jcis-2020-01-109-mos2-qds-nio-nss-1",
         "zhao2017-acs-analchem-7b01558-mos2-qds-1",
         "zhong2023-acsanm-3c04589-cys-functionalized-mos2-quantum-dots-mos-1",
         "zhu2018-acs-analchem-7b04893-pristine-mos2-qds-1"
@@ -329365,7 +332123,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 39,
+      "public_hub_route_contributions": 44,
       "component_route_contribution_count": 3,
       "component_route_record_ids": [
         "hong2020-bkcs-12125-e-mos2sheetcu2onc-hybrids-1",
@@ -329387,6 +332145,7 @@
         "hyun2023-acsabm-3c00176",
         "ke2019-acsbiomaterials-8b01253",
         "lee2002-b108062h",
+        "liang2019-c9qm00223e",
         "liu2017-s10854-017-7204-z",
         "maddala2025-acsaem-5c00030",
         "marqus2018-acsanm-8b00559",
@@ -329397,12 +332156,16 @@
         "paria2024-acsanm-4c02542",
         "priya2026-adsu-202501705",
         "roy2021-acsabm-1c00090",
+        "roy2023-designs7010013",
         "schneider2023-acsanm-3c04983",
+        "sharma2020-j-materresbull-2020-110978",
+        "swaminathan2019-j-jcis-2019-01-004",
         "tulsani2019-c8na00272j",
         "wang2014-ac5012014",
         "wang2017-acsami-7b07100",
         "zarei2021-s10854-021-06790-w",
         "zhan1998-mos2-jssc19987991",
+        "zhan2020-j-jcis-2020-01-109",
         "zhao2017-acs-analchem-7b01558",
         "zhong2023-acsanm-3c04589",
         "zhu2018-acs-analchem-7b04893"
@@ -329475,6 +332238,12 @@
           "title": "A novel quantum dot pillared layered transition metal sulphide: CdS–MoS2 semiconductor–metal nanohybrid"
         },
         {
+          "source_group": "liang2019-c9qm00223e",
+          "doi": "10.1039/c9qm00223e",
+          "url": "https://doi.org/10.1039/c9qm00223e",
+          "title": "1T-phase MoS2 quantum dots as a superior co-catalyst to Pt decorated on carbon nitride nanorods for photocatalytic hydrogen evolution from water"
+        },
+        {
           "source_group": "liu2017-s10854-017-7204-z",
           "doi": "10.1007/s10854-017-7204-z",
           "url": "https://doi.org/10.1007/s10854-017-7204-z",
@@ -329535,10 +332304,28 @@
           "title": "Targeted Bioimaging of Cancer Cells Using Free Folic Acid-Sensitive Molybdenum Disulfide Quantum Dots through Fluorescence “Turn-Off”"
         },
         {
+          "source_group": "roy2023-designs7010013",
+          "doi": "10.3390/designs7010013",
+          "url": "https://doi.org/10.3390/designs7010013",
+          "title": "MoS2 Quantum Dot Modified Electrode: An Efficient Probe for Electrochemical Detection of Hydrazine"
+        },
+        {
           "source_group": "schneider2023-acsanm-3c04983",
           "doi": "10.1021/acsanm.3c04983",
           "url": "https://doi.org/10.1021/acsanm.3c04983",
           "title": "Hydrothermal Synthesis of Fluorescent Functionalized MoS2 Quantum Dots for Heavy Metal Detection"
+        },
+        {
+          "source_group": "sharma2020-j-materresbull-2020-110978",
+          "doi": "10.1016/j.materresbull.2020.110978",
+          "url": "https://doi.org/10.1016/j.materresbull.2020.110978",
+          "title": "Rapid sensing of lead metal ions in an aqueous medium by MoS2 quantum dots fluorescence turn-off"
+        },
+        {
+          "source_group": "swaminathan2019-j-jcis-2019-01-004",
+          "doi": "10.1016/j.jcis.2019.01.004",
+          "url": "https://doi.org/10.1016/j.jcis.2019.01.004",
+          "title": "Design of “turn-ON and turn-OFF” fluorescence switching based photonic logic gates through multiple input-output models by MoS2 quantum dots"
         },
         {
           "source_group": "tulsani2019-c8na00272j",
@@ -329571,6 +332358,12 @@
           "title": "Solvothermal Synthesis of Nanocrystalline MoS2 from MoO3 and Elemental Sulfur"
         },
         {
+          "source_group": "zhan2020-j-jcis-2020-01-109",
+          "doi": "10.1016/j.jcis.2020.01.109",
+          "url": "https://doi.org/10.1016/j.jcis.2020.01.109",
+          "title": "MoS2 quantum dots decorated ultrathin NiO nanosheets for overall water splitting"
+        },
+        {
           "source_group": "zhao2017-acs-analchem-7b01558",
           "doi": "10.1021/acs.analchem.7b01558",
           "url": "https://doi.org/10.1021/acs.analchem.7b01558",
@@ -329601,6 +332394,7 @@
         "han2017-acs-nanolett-7b03968-mos2-qss-1",
         "hyun2023-acsabm-3c00176-mos2-qds-1",
         "ke2019-acsbiomaterials-8b01253-mos2-qds-1",
+        "liang2019-c9qm00223e-1t-mos2-c3n4-nrs-5-0-wt-1",
         "liu2017-s10854-017-7204-z-mos2-quantum-dots-1",
         "maddala2025-acsaem-5c00030-mos2-qds-1",
         "marqus2018-acsanm-8b00559-mos2-quantum-dots-qds-synthesized-after-1",
@@ -329613,15 +332407,19 @@
         "paria2024-acsanm-4c02542-mos2-qds-1",
         "priya2026-adsu-202501705-mos2-qd-ti3c2tx-mxene-1",
         "roy2021-acsabm-1c00090-cysteine-functionalized-mos2-qds-1",
+        "roy2023-designs7010013-mos2-quantum-dots-qds-1",
         "schneider2023-acsanm-3c04983-mos2-qds-1-1",
         "schneider2023-acsanm-3c04983-mos2-qds-2-2",
         "schneider2023-acsanm-3c04983-mos2-qds-3-3",
         "schneider2023-acsanm-3c04983-mos2-qds-4-4",
+        "sharma2020-j-materresbull-2020-110978-mos2-qds-1",
+        "swaminathan2019-j-jcis-2019-01-004-mos2-qds-1",
         "tulsani2019-c8na00272j-mos2-nanosheets-1",
         "wang2014-ac5012014-mos2-qds-1",
         "wang2017-acsami-7b07100-mos2-nps-rgo-2",
         "zarei2021-s10854-021-06790-w-mos2-fe3o4-g-c3n4qds-1",
         "zhan1998-mos2-jssc19987991",
+        "zhan2020-j-jcis-2020-01-109-mos2-qds-nio-nss-1",
         "zhao2017-acs-analchem-7b01558-mos2-qds-1",
         "zhong2023-acsanm-3c04589-cys-functionalized-mos2-quantum-dots-mos-1",
         "zhu2018-acs-analchem-7b04893-pristine-mos2-qds-1"
@@ -335061,7 +337859,7 @@
       "notes": [
         "Numeric benchmark only, one source. 100 selected rows include95 optical outcomes and5 source-coded failures; no reviewed synthesis hub."
       ],
-      "direct_synthesis_route_variant_count": 260,
+      "direct_synthesis_route_variant_count": 261,
       "direct_route_record_ids": [
         "al2011-nn103303q-pbs-nc-film-2",
         "al2011-nn203728t-pbs-nanocrystals-capped-with-c18-oleic-a-1",
@@ -335263,6 +338061,7 @@
         "stavrinadis2017-acsenergylett-7b00091-pbs-qds-doped-with-iodide-i-pb-1-5-1",
         "sun2015-srep10626-pbs-quantum-dots-1",
         "taghipour2023-acs-nanolett-3c02468-pbs-cqds-donor-1",
+        "takahashi2020-en13195037-pbs-quantum-dot-qd-active-layer-1",
         "tanaka2010-physrevlett-105-227403-pbs-quantum-dots-qds-hybridized-with-pla-1",
         "tanaka2025-acsomega-5c02599-i-qd-2",
         "tanaka2025-acsomega-5c02599-oa-qd-1",
@@ -335372,7 +338171,7 @@
       "benchmark_row_count": 100,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 314,
+      "public_hub_route_contributions": 315,
       "component_route_contribution_count": 54,
       "component_route_record_ids": [
         "al2014-cm501739h-pbs-cds-core-shell-nanocrystals-1",
@@ -335599,6 +338398,7 @@
         "stylianou2026-acs-nanolett-6c00158",
         "sun2015-srep10626",
         "taghipour2023-acs-nanolett-3c02468",
+        "takahashi2020-en13195037",
         "talapin2007-jp074319i",
         "tanaka2010-physrevlett-105-227403",
         "tanaka2025-acsomega-5c02599",
@@ -336640,6 +339440,12 @@
           "title": "Ultrafast Cascade Charge Transfer in Multibandgap Colloidal Quantum Dot Solids Enables Threshold Reduction for Optical Gain and Stimulated Emission"
         },
         {
+          "source_group": "takahashi2020-en13195037",
+          "doi": "10.3390/en13195037",
+          "url": "https://doi.org/10.3390/en13195037",
+          "title": "Annealing-Temperature Dependent Carrier-Transportation in ZnO/PbS Quantum Dot Solar Cells Fabricated Using Liquid-Phase Ligand Exchange Methods"
+        },
+        {
           "source_group": "talapin2007-jp074319i",
           "doi": "10.1021/jp074319i",
           "url": "https://doi.org/10.1021/jp074319i",
@@ -337114,6 +339920,7 @@
         "stavrinadis2017-acsenergylett-7b00091-pbs-qds-doped-with-iodide-i-pb-1-5-1",
         "sun2015-srep10626-pbs-quantum-dots-1",
         "taghipour2023-acs-nanolett-3c02468-pbs-cqds-donor-1",
+        "takahashi2020-en13195037-pbs-quantum-dot-qd-active-layer-1",
         "tanaka2010-physrevlett-105-227403-pbs-quantum-dots-qds-hybridized-with-pla-1",
         "tanaka2025-acsomega-5c02599-i-qd-2",
         "tanaka2025-acsomega-5c02599-oa-qd-1",
@@ -341583,14 +344390,15 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 21,
-      "component_route_contribution_count": 5,
+      "public_hub_route_contributions": 22,
+      "component_route_contribution_count": 6,
       "component_route_record_ids": [
         "anh2018-acsanm-8b00210-au-s-gqd-1",
         "hou2024-acs-jpclett-4c01527-cgzs-ncs-1st-0-25-h-1",
         "hou2024-acs-jpclett-4c01527-cgzs-ncs-1st-1-h-2",
         "hou2024-acs-jpclett-4c01527-cgzs-ncs-2nd-1-h-3",
-        "hou2024-acs-jpclett-4c01527-cgzs-ncs-3rd-1-h-4"
+        "hou2024-acs-jpclett-4c01527-cgzs-ncs-3rd-1-h-4",
+        "liu2022-j-jcis-2021-09-145-znin2s4-s-cnts-rp-zis-s-cnts-rp-nanocomp-1"
       ],
       "primary_reviewed_source_count": 0,
       "material_hub_id": "s-8de0b3",
@@ -341604,6 +344412,7 @@
         "hou2024-acs-jpclett-4c01527",
         "li2020-acsomega-9b04465",
         "li2024-acsami-4c05739",
+        "liu2022-j-jcis-2021-09-145",
         "lu2022-acs-jpclett-2c02113",
         "ma2025-acsanm-4c07009",
         "shen2018-jacs-8b02792",
@@ -341658,6 +344467,12 @@
           "doi": "10.1021/acsami.4c05739",
           "url": "https://doi.org/10.1021/acsami.4c05739",
           "title": "Facile Light-Driven Synthesis of Highly Luminous Sulfur Quantum Dots for Fluorescence Sensing and Cell Imaging"
+        },
+        {
+          "source_group": "liu2022-j-jcis-2021-09-145",
+          "doi": "10.1016/j.jcis.2021.09.145",
+          "url": "https://doi.org/10.1016/j.jcis.2021.09.145",
+          "title": "Constructing a Z-scheme ZnIn2S4-S/CNTs/RP nanocomposite with modulated energy band alignment for enhanced photocatalytic hydrogen evolution"
         },
         {
           "source_group": "lu2022-acs-jpclett-2c02113",
@@ -346379,8 +349194,8 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 61,
-      "component_route_contribution_count": 9,
+      "public_hub_route_contributions": 62,
+      "component_route_contribution_count": 10,
       "component_route_record_ids": [
         "al2025-j-jiec-2025-04-043-gcn-snqd-1",
         "konstantinova2011-pssc-201000140-sno2-3-3",
@@ -346390,7 +349205,8 @@
         "li2010-sno2-graphene-jp1050047-composite-0p6",
         "li2010-sno2-graphene-jp1050047-composite-1p2",
         "lu2008-s11664-008-0500-x-sno2cnt-hybrid-structures-2",
-        "niu2008-cg701048d-sno2-r-fe2o3-snchs-1"
+        "niu2008-cg701048d-sno2-r-fe2o3-snchs-1",
+        "vattikuti2024-catal14110824-3-sn-c3n4-1"
       ],
       "primary_reviewed_source_count": 3,
       "material_hub_id": "sno2-0fe88f",
@@ -346427,6 +349243,7 @@
         "santilli1999-jp984129v",
         "selvi2017-s10854-017-6465-x",
         "torkhov2003-a-1027349509269",
+        "vattikuti2024-catal14110824",
         "williams1999-s0883769400052477",
         "xu2008-ja8040527",
         "yang2006-j-1551-2916-2006-00947-x",
@@ -346623,6 +349440,12 @@
           "title": "Hydrothermal Synthesis of Nanocrystalline SnO2 for Gas Sensors"
         },
         {
+          "source_group": "vattikuti2024-catal14110824",
+          "doi": "10.3390/catal14110824",
+          "url": "https://doi.org/10.3390/catal14110824",
+          "title": "SnO2 Quantum Dot-Decorated g-C3N4 Ultrathin Nanosheets: A Dual-Function Photocatalyst for Pollutant Degradation and Hydrogen Evolution"
+        },
+        {
           "source_group": "williams1999-s0883769400052477",
           "doi": "10.1557/s0883769400052477",
           "url": "https://doi.org/10.1557/s0883769400052477",
@@ -346714,6 +349537,42 @@
         "zheng1996-1-362434-nanocrystalline-sno2-thin-films-1",
         "zhou2005-s00339-004-2742-7-sno2-nanocrystal-1",
         "zhou2025-acsami-4c16911-lioh-aging-sno2-nanocrystal-solution-1"
+      ]
+    },
+    {
+      "material_system": "SnO2/C3N4",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "vattikuti2024-catal14110824-3-sn-c3n4-1"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "sno2-c3n4-78bd08",
+      "material_hub_url": "material.html?id=sno2-c3n4-78bd08",
+      "source_groups": [
+        "vattikuti2024-catal14110824"
+      ],
+      "source_links": [
+        {
+          "source_group": "vattikuti2024-catal14110824",
+          "doi": "10.3390/catal14110824",
+          "url": "https://doi.org/10.3390/catal14110824",
+          "title": "SnO2 Quantum Dot-Decorated g-C3N4 Ultrathin Nanosheets: A Dual-Function Photocatalyst for Pollutant Degradation and Hydrogen Evolution"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "vattikuti2024-catal14110824-3-sn-c3n4-1"
       ]
     },
     {
@@ -348594,13 +351453,14 @@
     {
       "material_system": "Ti3C2",
       "notes": [],
-      "direct_synthesis_route_variant_count": 5,
+      "direct_synthesis_route_variant_count": 6,
       "direct_route_record_ids": [
         "ai2021-acsanm-1c01425-ti3c2-mxene-quantum-dots-mqds-1",
         "alijani2021-acsnano-1c03428-ti3c2-mxene-quantum-dots-mqds-after-10-n-1",
         "bera2026-acsanm-6c00268-c-mqds-1",
         "chen2025-acsanm-4c07332-arg-ti3c2-qds-1",
-        "wan2022-acsanm-2c02699-n-mqds-1"
+        "wan2022-acsanm-2c02699-n-mqds-1",
+        "wang2020-d0tb02078h-uric-acid-ti3c2-quantum-dots-ua-ti3c2-qd-1"
       ],
       "contextual_control_count": 0,
       "contextual_control_record_ids": [],
@@ -348610,7 +351470,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 6,
+      "public_hub_route_contributions": 7,
       "component_route_contribution_count": 1,
       "component_route_record_ids": [
         "jiang2022-j-cej-2021-132771-zno-n-ti3c2-1"
@@ -348624,7 +351484,8 @@
         "bera2026-acsanm-6c00268",
         "chen2025-acsanm-4c07332",
         "jiang2022-j-cej-2021-132771",
-        "wan2022-acsanm-2c02699"
+        "wan2022-acsanm-2c02699",
+        "wang2020-d0tb02078h"
       ],
       "source_links": [
         {
@@ -348662,6 +351523,12 @@
           "doi": "10.1021/acsanm.2c02699",
           "url": "https://doi.org/10.1021/acsanm.2c02699",
           "title": "Covalently N-Doped MXene Quantum Dots for Highly Stable Fluorescent Cu 2+ Ion Sensor"
+        },
+        {
+          "source_group": "wang2020-d0tb02078h",
+          "doi": "10.1039/d0tb02078h",
+          "url": "https://doi.org/10.1039/d0tb02078h",
+          "title": "A facile and rapid approach to synthesize uric acid-capped Ti3C2 MXene quantum dots for the sensitive determination of 2,4,6-trinitrophenol both on surfaces and in solution"
         }
       ],
       "direct_route_recipe_family_ids": [
@@ -348669,7 +351536,8 @@
         "alijani2021-acsnano-1c03428-ti3c2-mxene-quantum-dots-mqds-after-10-n-1",
         "bera2026-acsanm-6c00268-c-mqds-1",
         "chen2025-acsanm-4c07332-arg-ti3c2-qds-1",
-        "wan2022-acsanm-2c02699-n-mqds-1"
+        "wan2022-acsanm-2c02699-n-mqds-1",
+        "wang2020-d0tb02078h-uric-acid-ti3c2-quantum-dots-ua-ti3c2-qd-1"
       ]
     },
     {
@@ -348864,7 +351732,7 @@
     {
       "material_system": "TiO2",
       "notes": [],
-      "direct_synthesis_route_variant_count": 125,
+      "direct_synthesis_route_variant_count": 126,
       "direct_route_record_ids": [
         "al-s10876-008-0181-x-tio2-nanoparticles-annealed-at-200c-1",
         "al-s10876-008-0181-x-tio2-nanoparticles-annealed-at-250c-2",
@@ -348983,6 +351851,7 @@
         "xu2026-d6nj01489e-chlorinated-tio2-nanocrystals-2",
         "yermakov2020-pssb-202000399-tio2-al-fe-nanopowders-1",
         "yin2014-nl500378k-tio2-nanocrystals-1",
+        "zaine2021-coatings11121442-qd-tio2-1",
         "zhang1998-jp982948-11-nm-tio2-doped-with-0-05-at-fe3-2",
         "zhang1998-jp982948-21-nm-tio2-doped-with-0-5-at-nb5-and-loa-3",
         "zhang1998-jp982948-6-nm-tio2-doped-with-0-2-at-fe3-1",
@@ -349003,7 +351872,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 147,
+      "public_hub_route_contributions": 148,
       "component_route_contribution_count": 22,
       "component_route_record_ids": [
         "al2003-cm031003o-tio2-hgte-composite-inverse-opals-2",
@@ -349114,6 +351983,7 @@
         "yermakov2020-pssb-202000399",
         "yin2014-nl500378k",
         "yun2004-b412396d",
+        "zaine2021-coatings11121442",
         "zarazua2011-jp207744n",
         "zhang1998-jp982948",
         "zhang1999-jp984574q",
@@ -349608,6 +352478,12 @@
           "title": "Synthesis of self-standing mesoporous nanocrystalline titania–phosphorus oxide composite films"
         },
         {
+          "source_group": "zaine2021-coatings11121442",
+          "doi": "10.3390/coatings11121442",
+          "url": "https://doi.org/10.3390/coatings11121442",
+          "title": "Enhancement of Charge Transport of a Dye-Sensitized Solar Cell Utilizing TiO2 Quantum Dot Photoelectrode Film"
+        },
+        {
           "source_group": "zarazua2011-jp207744n",
           "doi": "10.1021/jp207744n",
           "url": "https://doi.org/10.1021/jp207744n",
@@ -349746,6 +352622,7 @@
         "xu2026-d6nj01489e-chlorinated-tio2-nanocrystals-2",
         "yermakov2020-pssb-202000399-tio2-al-fe-nanopowders-1",
         "yin2014-nl500378k-tio2-nanocrystals-1",
+        "zaine2021-coatings11121442-qd-tio2-1",
         "zhang1998-jp982948-11-nm-tio2-doped-with-0-05-at-fe3-2",
         "zhang1998-jp982948-21-nm-tio2-doped-with-0-5-at-nb5-and-loa-3",
         "zhang1998-jp982948-6-nm-tio2-doped-with-0-2-at-fe3-1",
@@ -350985,9 +353862,10 @@
     {
       "material_system": "WOx",
       "notes": [],
-      "direct_synthesis_route_variant_count": 1,
+      "direct_synthesis_route_variant_count": 2,
       "direct_route_record_ids": [
-        "guo2026-acsanm-5c05791-wox-qds-oa-capped-1"
+        "guo2026-acsanm-5c05791-wox-qds-oa-capped-1",
+        "yu2020-j-colsurfa-2020-124734-wox-pg-fa-dox-1"
       ],
       "contextual_control_count": 0,
       "contextual_control_record_ids": [],
@@ -350997,14 +353875,15 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 1,
+      "public_hub_route_contributions": 2,
       "component_route_contribution_count": 0,
       "component_route_record_ids": [],
       "primary_reviewed_source_count": 0,
       "material_hub_id": "wox-7563d5",
       "material_hub_url": "material.html?id=wox-7563d5",
       "source_groups": [
-        "guo2026-acsanm-5c05791"
+        "guo2026-acsanm-5c05791",
+        "yu2020-j-colsurfa-2020-124734"
       ],
       "source_links": [
         {
@@ -351012,10 +353891,17 @@
           "doi": "10.1021/acsanm.5c05791",
           "url": "https://doi.org/10.1021/acsanm.5c05791",
           "title": "Colloidal WOx Quantum Dot Films with Tunable Electrochromic Performance via Surface Ligand Engineering: Implications for Flexible Electrochromic Devices"
+        },
+        {
+          "source_group": "yu2020-j-colsurfa-2020-124734",
+          "doi": "10.1016/j.colsurfa.2020.124734",
+          "url": "https://doi.org/10.1016/j.colsurfa.2020.124734",
+          "title": "Hyperbranched polyglycerol-grafted WOx nanowires: Synthesis, characterization, functionalization and as effective drug targeted delivery vehicle"
         }
       ],
       "direct_route_recipe_family_ids": [
-        "guo2026-acsanm-5c05791-wox-qds-oa-capped-1"
+        "guo2026-acsanm-5c05791-wox-qds-oa-capped-1",
+        "yu2020-j-colsurfa-2020-124734-wox-pg-fa-dox-1"
       ]
     },
     {
@@ -353694,16 +356580,18 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": true,
-      "public_hub_route_contributions": 1,
-      "component_route_contribution_count": 1,
+      "public_hub_route_contributions": 2,
+      "component_route_contribution_count": 2,
       "component_route_record_ids": [
-        "han2026-s10562-026-05481-7-c3n4-qds-zis-1-1"
+        "han2026-s10562-026-05481-7-c3n4-qds-zis-1-1",
+        "liu2022-j-jcis-2021-09-145-znin2s4-s-cnts-rp-zis-s-cnts-rp-nanocomp-1"
       ],
       "primary_reviewed_source_count": 0,
       "material_hub_id": "znin2s4-0de722",
       "material_hub_url": "material.html?id=znin2s4-0de722",
       "source_groups": [
-        "han2026-s10562-026-05481-7"
+        "han2026-s10562-026-05481-7",
+        "liu2022-j-jcis-2021-09-145"
       ],
       "source_links": [
         {
@@ -353711,9 +356599,51 @@
           "doi": "10.1007/s10562-026-05481-7",
           "url": "https://doi.org/10.1007/s10562-026-05481-7",
           "title": "Quantum Dot-Sensitized ZnIn2S4 Composite Heterostructures for Efficient Solar-Driven Hydrogen Evolution"
+        },
+        {
+          "source_group": "liu2022-j-jcis-2021-09-145",
+          "doi": "10.1016/j.jcis.2021.09.145",
+          "url": "https://doi.org/10.1016/j.jcis.2021.09.145",
+          "title": "Constructing a Z-scheme ZnIn2S4-S/CNTs/RP nanocomposite with modulated energy band alignment for enhanced photocatalytic hydrogen evolution"
         }
       ],
       "direct_route_recipe_family_ids": []
+    },
+    {
+      "material_system": "ZnIn2S4-S/CNTs/RP",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "liu2022-j-jcis-2021-09-145-znin2s4-s-cnts-rp-zis-s-cnts-rp-nanocomp-1"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "znin2s4-s-cnts-rp-397337",
+      "material_hub_url": "material.html?id=znin2s4-s-cnts-rp-397337",
+      "source_groups": [
+        "liu2022-j-jcis-2021-09-145"
+      ],
+      "source_links": [
+        {
+          "source_group": "liu2022-j-jcis-2021-09-145",
+          "doi": "10.1016/j.jcis.2021.09.145",
+          "url": "https://doi.org/10.1016/j.jcis.2021.09.145",
+          "title": "Constructing a Z-scheme ZnIn2S4-S/CNTs/RP nanocomposite with modulated energy band alignment for enhanced photocatalytic hydrogen evolution"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "liu2022-j-jcis-2021-09-145-znin2s4-s-cnts-rp-zis-s-cnts-rp-nanocomp-1"
+      ]
     },
     {
       "material_system": "ZnMgO",
@@ -353881,7 +356811,7 @@
     {
       "material_system": "ZnO",
       "notes": [],
-      "direct_synthesis_route_variant_count": 119,
+      "direct_synthesis_route_variant_count": 120,
       "direct_route_record_ids": [
         "al2014-nn502588k-zno-nanoparticles-2",
         "barpuzary2015-acsami-5b01039-zno-nanodisks-nds-1",
@@ -353904,6 +356834,7 @@
         "fu-2007-zno-s3",
         "fu-2007-zno-s4",
         "gangopadhyay2024-acsanm-4c03682-teos-capped-zno-quantum-dots-1",
+        "geng2017-j-snb-2017-06-118-peg-zno-qds-1",
         "greenberg2015-acs-nanolett-5b03600-al-doped-zno-azo-nanocrystals-1",
         "hara2009-pssa-200824446-zno-nanorods-1-1-sol-1",
         "hara2009-pssa-200824446-zno-nanorods-3-1-sol-2",
@@ -354021,7 +356952,7 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 132,
+      "public_hub_route_contributions": 133,
       "component_route_contribution_count": 13,
       "component_route_record_ids": [
         "aldeek2009-jp905695f-cdte-cds-zno-mpa-qds-zn-cd-0-8-1",
@@ -354062,6 +356993,7 @@
         "dutta2022-s43578-022-00654-7",
         "fu2007",
         "gangopadhyay2024-acsanm-4c03682",
+        "geng2017-j-snb-2017-06-118",
         "greenberg2015-acs-nanolett-5b03600",
         "hara2009-pssa-200824446",
         "hassan2019-j-materresbull-2019-110588",
@@ -354266,6 +357198,12 @@
           "doi": "10.1021/acsanm.4c03682",
           "url": "https://doi.org/10.1021/acsanm.4c03682",
           "title": "Low-Temperature Base-Catalyzed Si-Capped ZnO Quantum Dots for pH-Switchable Dual Sensing of Amoxicillin and Cr3+"
+        },
+        {
+          "source_group": "geng2017-j-snb-2017-06-118",
+          "doi": "10.1016/j.snb.2017.06.118",
+          "url": "https://doi.org/10.1016/j.snb.2017.06.118",
+          "title": "Polyethylene glycol capped ZnO quantum dots as a fluorescent probe for determining copper(II) ion"
         },
         {
           "source_group": "greenberg2015-acs-nanolett-5b03600",
@@ -354785,6 +357723,7 @@
         "dutta2022-s43578-022-00654-7-zn1xcoxo-x-0-04-1",
         "fu2007-zno-aqueous-dea-oa",
         "gangopadhyay2024-acsanm-4c03682-teos-capped-zno-quantum-dots-1",
+        "geng2017-j-snb-2017-06-118-peg-zno-qds-1",
         "greenberg2015-acs-nanolett-5b03600-al-doped-zno-azo-nanocrystals-1",
         "hara2009-pssa-200824446-zno-nanorods-1-1-sol-1",
         "hara2009-pssa-200824446-zno-nanorods-3-1-sol-2",
@@ -355520,9 +358459,11 @@
       "notes": [
         "Shell-component context only; this page does not claim an isolated ZnS synthesis."
       ],
-      "direct_synthesis_route_variant_count": 41,
+      "direct_synthesis_route_variant_count": 44,
       "direct_route_record_ids": [
         "al2013-nn402844m-zns-nanoparticles-2",
+        "bailon-ruiz2025-micro5030031-1-fe-doped-zns-quantum-dots-2",
+        "bailon-ruiz2025-micro5030031-pure-zns-quantum-dots-1",
         "banerjee2005-ja054907e-zns-nanocrystals-on-m1-peptide-nanotubes-1",
         "bhattacharya2023-aginte2-zns-ic3c03156-zns-seed",
         "chen2014-jp500270d-cuznsns-x000",
@@ -355542,6 +358483,7 @@
         "jia2014-ja505541q-zns-quantum-rods-2",
         "joo2003-ja0357902-zns-nanocrystals-11-nm-2",
         "kho2000-jcis-2000-6894-zns-ncs-old-1-1",
+        "kim2025-acsphotonics-5c00865-zns-nps-2",
         "li2010-ie901086d-mps-replaced-zns-qds-1",
         "mansur2015-c4gc02072c-zns-chi-abcd20-1",
         "meldrum1999-1-122991-zns-nanocrystals-in-amorphous-si-1",
@@ -355575,8 +358517,8 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 455,
-      "component_route_contribution_count": 414,
+      "public_hub_route_contributions": 459,
+      "component_route_contribution_count": 415,
       "component_route_record_ids": [
         "1-1863445-cds-zns-nc-silica-composite-film-1",
         "a2021-j-cap-2021-07-001-cdse-zns-qds-1",
@@ -355927,6 +358869,7 @@
         "wang2013-nn3045215-520-nm-cdse-cds-zns-qd-barcodes-1",
         "wang2014-ac501020b-apba-qds-2",
         "wang2018-acs-chemmater-8b04282-cis-zns-core-shell-qds-1",
+        "wang2019-nano9020305-mips-based-on-qd-grafted-cofs-1",
         "wang2021-acsami-1c02515-cdznse-cdzns-zns-qds-1",
         "wang2023-acs-analchem-3c00845-cdse-cds-zns-qds-1",
         "wang2024-acsanm-4c05265-inp-zns-core-shell-qds-1",
@@ -356024,6 +358967,7 @@
         "ashokan2021-acs-chemmater-0c04416",
         "b-b-s2011-ja1089809",
         "baek2024-s11814-024-00278-z",
+        "bailon-ruiz2025-micro5030031",
         "banerjee2005-ja054907e",
         "banerjee2009-jp9019574",
         "bang2010-cm9027995",
@@ -356148,6 +359092,7 @@
         "kim2021-s41598-021-99358-x",
         "kim2024-s13391-023-00482-9",
         "kim2025-acsanm-5c00275",
+        "kim2025-acsphotonics-5c00865",
         "kim2025-adma-202420633",
         "kim2025-d4mh01182a",
         "kimura2004-jp048406b",
@@ -356279,6 +359224,7 @@
         "wang2013-nn3045215",
         "wang2014-ac501020b",
         "wang2018-acs-chemmater-8b04282",
+        "wang2019-nano9020305",
         "wang2021-acsami-1c02515",
         "wang2023-acs-analchem-3c00845",
         "wang2024-acsanm-4c05265",
@@ -356496,6 +359442,12 @@
           "doi": "10.1007/s11814-024-00278-z",
           "url": "https://doi.org/10.1007/s11814-024-00278-z",
           "title": "Improving Quantum Dot Stability Against Heat and Moisture with Cyclic Olefin Copolymer Matrix"
+        },
+        {
+          "source_group": "bailon-ruiz2025-micro5030031",
+          "doi": "10.3390/micro5030031",
+          "url": "https://doi.org/10.3390/micro5030031",
+          "title": "Fe-Doped ZnS Quantum Dot Photocatalysts for the Degradation of Cefalexin in Water"
         },
         {
           "source_group": "banerjee2005-ja054907e",
@@ -357240,6 +360192,12 @@
           "doi": "10.1021/acsanm.5c00275",
           "url": "https://doi.org/10.1021/acsanm.5c00275",
           "title": "Synthesis of ZnSTe/ZnSe/ZnS Core/Shell/Shell Quantum Dots for High-Color-Purity Blue QLEDs"
+        },
+        {
+          "source_group": "kim2025-acsphotonics-5c00865",
+          "doi": "10.1021/acsphotonics.5c00865",
+          "url": "https://doi.org/10.1021/acsphotonics.5c00865",
+          "title": "Improved Efficiency and Operational Lifetime in InP-Based Quantum-Dot Light-Emitting Diodes Using a ZnO:ZnS Nanocomposite Electron Transport Layer"
         },
         {
           "source_group": "kim2025-adma-202420633",
@@ -358028,6 +360986,12 @@
           "title": "Facile Synthesis of Cu–In–S/ZnS Core/Shell Quantum Dots in 1-Dodecanethiol for Efficient Light-Emitting Diodes with an External Quantum Efficiency of 7.8%"
         },
         {
+          "source_group": "wang2019-nano9020305",
+          "doi": "10.3390/nano9020305",
+          "url": "https://doi.org/10.3390/nano9020305",
+          "title": "A Novel Fluorescence and SPE Adsorption Nanomaterials of Molecularly Imprinted Polymers Based on Quantum Dot-Grafted Covalent Organic Frameworks for the High Selectivity and Sensitivity Detection of Ferulic Acid"
+        },
+        {
           "source_group": "wang2021-acsami-1c02515",
           "doi": "10.1021/acsami.1c02515",
           "url": "https://doi.org/10.1021/acsami.1c02515",
@@ -358354,6 +361318,8 @@
       ],
       "direct_route_recipe_family_ids": [
         "al2013-nn402844m-zns-nanoparticles-2",
+        "bailon-ruiz2025-micro5030031-1-fe-doped-zns-quantum-dots-2",
+        "bailon-ruiz2025-micro5030031-pure-zns-quantum-dots-1",
         "banerjee2005-ja054907e-zns-nanocrystals-on-m1-peptide-nanotubes-1",
         "bhattacharya2023-aginte2-zns-ic3c03156",
         "chen2014-jp500270d-cuznsns",
@@ -358373,6 +361339,7 @@
         "jia2014-ja505541q-zns-quantum-rods-2",
         "joo2003-ja0357902-zns-nanocrystals-11-nm-2",
         "kho2000-jcis-2000-6894-zns-ncs-old-1-1",
+        "kim2025-acsphotonics-5c00865-zns-nps-2",
         "li2010-ie901086d-mps-replaced-zns-qds-1",
         "mansur2015-c4gc02072c-zns-chi-abcd20-1",
         "meldrum1999-1-122991-zns-nanocrystals-in-amorphous-si-1",
@@ -359207,6 +362174,42 @@
       ]
     },
     {
+      "material_system": "ZnS:PbS",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "virpal2016-j-apsusc-2016-03-046-zns-pbs-x-0-01-1"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "zns-pbs-923ba0",
+      "material_hub_url": "material.html?id=zns-pbs-923ba0",
+      "source_groups": [
+        "virpal2016-j-apsusc-2016-03-046"
+      ],
+      "source_links": [
+        {
+          "source_group": "virpal2016-j-apsusc-2016-03-046",
+          "doi": "10.1016/j.apsusc.2016.03.046",
+          "url": "https://doi.org/10.1016/j.apsusc.2016.03.046",
+          "title": "Structural, optical and dielectric properties of lead doped ZnS nanoparticles"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "virpal2016-j-apsusc-2016-03-046-zns-pbs-x-0-01-1"
+      ]
+    },
+    {
       "material_system": "ZnS:Tb",
       "notes": [],
       "direct_synthesis_route_variant_count": 1,
@@ -359491,8 +362494,8 @@
       "benchmark_row_count": 0,
       "public_hub_exists": true,
       "public_hub_component_only": false,
-      "public_hub_route_contributions": 137,
-      "component_route_contribution_count": 105,
+      "public_hub_route_contributions": 138,
+      "component_route_contribution_count": 106,
       "component_route_record_ids": [
         "achorn2020-acs-chemmater-0c01906-inp-znse-core-shell-qds-1",
         "al2012-nn204601n-znse-zns-nrs-1",
@@ -359505,6 +362508,7 @@
         "chen2004-jp047035w-znse-zns-qds-2",
         "chen2004-jp047035w-znse-znses-qds-3",
         "chen2025-acsabm-4c01467-inp-znse-zns-aca-qds-1",
+        "chiu2009-j-orgel-2009-03-011-cdse-znse-quantum-dots-1",
         "cho2022-acsanm-2c04677-znsete-znse-zns-core-shell-shell-c-s-s-q-1",
         "danek-1996-bare-dot-film",
         "danek-1996-overcoated-dot-film",
@@ -359615,6 +362619,7 @@
         "chen2004-jp040689k",
         "chen2004-jp047035w",
         "chen2025-acsabm-4c01467",
+        "chiu2009-j-orgel-2009-03-011",
         "cho2022-acsanm-2c04677",
         "danek1996",
         "darwan2021-acs-nanolett-1c01223",
@@ -359772,6 +362777,12 @@
           "doi": "10.1021/acsabm.4c01467",
           "url": "https://doi.org/10.1021/acsabm.4c01467",
           "title": "InP-Based Quantum Dots as Photosensitizers in Photodynamic Antimicrobial Materials"
+        },
+        {
+          "source_group": "chiu2009-j-orgel-2009-03-011",
+          "doi": "10.1016/j.orgel.2009.03.011",
+          "url": "https://doi.org/10.1016/j.orgel.2009.03.011",
+          "title": "An optical programming/electrical erasing memory device: Organic thin film transistors incorporating core/shell CdSe@ZnSe quantum dots and poly(3-hexylthiophene)"
         },
         {
           "source_group": "cho2022-acsanm-2c04677",
@@ -362755,6 +365766,42 @@
       "direct_route_recipe_family_ids": []
     },
     {
+      "material_system": "carbon",
+      "notes": [],
+      "direct_synthesis_route_variant_count": 1,
+      "direct_route_record_ids": [
+        "yan2016-j-msec-2016-05-123-cnds-1"
+      ],
+      "contextual_control_count": 0,
+      "contextual_control_record_ids": [],
+      "contextual_observation_count": 0,
+      "contextual_observation_record_ids": [],
+      "procedure_count": 0,
+      "benchmark_row_count": 0,
+      "public_hub_exists": true,
+      "public_hub_component_only": false,
+      "public_hub_route_contributions": 1,
+      "component_route_contribution_count": 0,
+      "component_route_record_ids": [],
+      "primary_reviewed_source_count": 0,
+      "material_hub_id": "carbon-28d79d",
+      "material_hub_url": "material.html?id=carbon-28d79d",
+      "source_groups": [
+        "yan2016-j-msec-2016-05-123"
+      ],
+      "source_links": [
+        {
+          "source_group": "yan2016-j-msec-2016-05-123",
+          "doi": "10.1016/j.msec.2016.05.123",
+          "url": "https://doi.org/10.1016/j.msec.2016.05.123",
+          "title": "Carbon nanodots prepared for dopamine and Al3+ sensing, cellular imaging and logic gate operation"
+        }
+      ],
+      "direct_route_recipe_family_ids": [
+        "yan2016-j-msec-2016-05-123-cnds-1"
+      ]
+    },
+    {
       "material_system": "copper phthalocyanine",
       "notes": [],
       "direct_synthesis_route_variant_count": 0,
@@ -364145,8 +367192,8 @@
   "provenance": {
     "mode": "deterministic_build_output",
     "baseline_inventory_sha256": "50722472316cf532ff12b4fc765bb80a658661d69172adec6e4439936b2221e8",
-    "reviewed_evidence_sha256": "49ace880ad404fd49e7e76a5f115ac4962b317ad0d88a15bb2b4948039e05a15",
-    "record_ids_sha256": "d08848d51bfedec8cfa0607850858468391b91ef51244d2bd065f4d4f1ea589f",
+    "reviewed_evidence_sha256": "e25d788cf774303956f6cf9cf5a96d04f0c20b63e7583982987830cb416bbbdf",
+    "record_ids_sha256": "64917819f64256c2b5cdb581820873708d281e8548bf9febf0d572f3635b9ff2",
     "generated_dataset_version_observed": "0.41.2",
     "publication_verification": "Separate live deployment receipt; generation alone grants no publication credit."
   }

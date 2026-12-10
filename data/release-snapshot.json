@@ -1,12 +1,12 @@
 {
   "schema": "mattersyn-generated-release-metadata/1",
-  "release_id": "tanjin-x21-hydrate-label-correction",
-  "updated_at": "2026-12-07T13:36:21.127602+00:00",
-  "source_commit": "0143e188e31d69d55ca20499494255b202137315",
-  "canonical_records": 7898,
-  "primary_sources": 3629,
-  "manifest_sha256": "083d36cc312978f4cf76b546ed6fc60e85b4fc6179b9cb0c53c2d347520e8315",
+  "release_id": "tanjin-x-release23",
+  "updated_at": "2026-12-10T00:42:19.530038+00:00",
+  "source_commit": "0cef561a52d96febb8820dbc738f63505681a69d",
+  "canonical_records": 7930,
+  "primary_sources": 3660,
+  "manifest_sha256": "4a9a5300f71e99fd8d5af15261f448df7a0c1563a88583081b351557b377c01d",
   "progress_public": false,
   "progress_sha256": null,
-  "bibliography_sha256": "2c5307ce681b4d0f4ef08c08535565ec46a6996300384216aab58b011a4f7433"
+  "bibliography_sha256": "7f9e873f73cd6bde7f60737ea8c7e9478a23ba03a27e654cb8709e40ff4b9b4e"
 }
