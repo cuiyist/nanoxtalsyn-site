@@ -1,13 +1,1 @@
-{
-  "record_id": "hirai1997-1-120248-transparent-nanocrystalline-diamond-cera-1",
-  "source_record_sha256": "ff88aba334c0fac1d38b407dde8a4cd0da4a883f274ed2fbc886fe8ac78b5874",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/hirai1997-1-120248-transparent-nanocrystalline-diamond-cera-1-s01-heat.svg",
-      "asset_sha256": "0348ace207e22a435dca45e9b5becb8913532c2ea49a4cf1d094cc6dcf20cab7",
-      "caption": "Heating C60 fullerene crystals in a vacuum chamber. temperature: 400 °C. duration: 6 h. Recipe-level reported vessel: capsule. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"hirai1997-1-120248-transparent-nanocrystalline-diamond-cera-1","source_record_sha256":"ff88aba334c0fac1d38b407dde8a4cd0da4a883f274ed2fbc886fe8ac78b5874","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/hirai1997-1-120248-transparent-nanocrystalline-diamond-cera-1-s01-heat.svg","asset_sha256":"0348ace207e22a435dca45e9b5becb8913532c2ea49a4cf1d094cc6dcf20cab7","caption":"Heating C60 fullerene crystals in a vacuum chamber. temperature: 400 °C. duration: 6 h. Recipe-level reported vessel: capsule. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

@@ -1,13 +1,1 @@
-{
-  "record_id": "preske2019-acs-chemmater-9b00962-pbse-qds-dippse-3",
-  "source_record_sha256": "8f70f84926055f13da14f48f89b2a99aff97a849b65f5a329a5ab1ced1e0c565",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/preske2019-acs-chemmater-9b00962-pbse-qds-dippse-3-s01-heat.svg",
-      "asset_sha256": "aeb33844b1d73809b225d74d0a454c1eb3063e1e147fa30019251664a5e59629",
-      "caption": "Heat PbO and oleic acid in decane. temperature: 120 °C. duration: 25 min. Recipe-level reported vessel: 100 mL 3-neck flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"preske2019-acs-chemmater-9b00962-pbse-qds-dippse-3","source_record_sha256":"8f70f84926055f13da14f48f89b2a99aff97a849b65f5a329a5ab1ced1e0c565","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/preske2019-acs-chemmater-9b00962-pbse-qds-dippse-3-s01-heat.svg","asset_sha256":"aeb33844b1d73809b225d74d0a454c1eb3063e1e147fa30019251664a5e59629","caption":"Heat PbO and oleic acid in decane. temperature: 120 °C. duration: 25 min. Recipe-level reported vessel: 100 mL 3-neck flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

@@ -1,13 +1,1 @@
-{
-  "record_id": "lifshitz2003-nl0342085-pbse-cubes-3",
-  "source_record_sha256": "b87c150d3cfccf9c601ee4fad27061e81a724dd9e1e6bdd3c477bd9b6945558f",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/lifshitz2003-nl0342085-pbse-cubes-3-s01-heat.svg",
-      "asset_sha256": "984a5e2ae1d995e9e9f16ae79a6a133ae81ef2b66c8b6493aee5ba2c4baf80ee",
-      "caption": "Heat the reaction at 117°C. temperature: 117 °C. Recipe-level reported vessel: 70 mL three-neck flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"lifshitz2003-nl0342085-pbse-cubes-3","source_record_sha256":"b87c150d3cfccf9c601ee4fad27061e81a724dd9e1e6bdd3c477bd9b6945558f","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/lifshitz2003-nl0342085-pbse-cubes-3-s01-heat.svg","asset_sha256":"984a5e2ae1d995e9e9f16ae79a6a133ae81ef2b66c8b6493aee5ba2c4baf80ee","caption":"Heat the reaction at 117°C. temperature: 117 °C. Recipe-level reported vessel: 70 mL three-neck flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

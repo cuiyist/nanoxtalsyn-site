@@ -1,13 +1,1 @@
-{
-  "record_id": "lifshitz2003-nl0342085-pbse-quantum-rods-2",
-  "source_record_sha256": "b0df171d855ff737002080f26dd634364d76391e485f1d9d7784b89da7c20a81",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/lifshitz2003-nl0342085-pbse-quantum-rods-2-s01-heat.svg",
-      "asset_sha256": "c7f784cc41d283107b85812259ea7d2bd3c5127e08bd5e71416c0f63671a5208",
-      "caption": "Heat the reaction at 60°C. Recipe-level reported vessel: 70 mL three-neck flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"lifshitz2003-nl0342085-pbse-quantum-rods-2","source_record_sha256":"b0df171d855ff737002080f26dd634364d76391e485f1d9d7784b89da7c20a81","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/lifshitz2003-nl0342085-pbse-quantum-rods-2-s01-heat.svg","asset_sha256":"c7f784cc41d283107b85812259ea7d2bd3c5127e08bd5e71416c0f63671a5208","caption":"Heat the reaction at 60°C. Recipe-level reported vessel: 70 mL three-neck flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

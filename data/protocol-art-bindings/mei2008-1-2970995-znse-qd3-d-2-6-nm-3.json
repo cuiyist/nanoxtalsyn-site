@@ -1,13 +1,1 @@
-{
-  "record_id": "mei2008-1-2970995-znse-qd3-d-2-6-nm-3",
-  "source_record_sha256": "43c2b41d8093677138cb5cce92cb4f6a05f94f225005ac48404fed42acd055fd",
-  "bindings": [
-    {
-      "operation_id": "s01-hold",
-      "asset_path": "assets/protocol/mei2008-1-2970995-znse-qd3-d-2-6-nm-3-s01-hold.svg",
-      "asset_sha256": "f4e3c6cf6cb40044de7f06850bae81b8eae2338f202c45cedda874cce59115bf",
-      "caption": "Grow QDs at 275 °C. temperature: 275 °C. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"mei2008-1-2970995-znse-qd3-d-2-6-nm-3","source_record_sha256":"43c2b41d8093677138cb5cce92cb4f6a05f94f225005ac48404fed42acd055fd","bindings":[{"operation_id":"s01-hold","asset_path":"assets/protocol/mei2008-1-2970995-znse-qd3-d-2-6-nm-3-s01-hold.svg","asset_sha256":"f4e3c6cf6cb40044de7f06850bae81b8eae2338f202c45cedda874cce59115bf","caption":"Grow QDs at 275 °C. temperature: 275 °C. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

@@ -1,13 +1,1 @@
-{
-  "record_id": "naoe2008-la702908y-palladium-nanocrystals-w-10-extracted-wi-1",
-  "source_record_sha256": "cfcdbaf8259d027f3e9f5fb9ba91e9b4e677b6120fafa49fd6922778a4cd1f4e",
-  "bindings": [
-    {
-      "operation_id": "s01-evaporate",
-      "asset_path": "assets/protocol/naoe2008-la702908y-palladium-nanocrystals-w-10-extracted-wi-1-s01-evaporate.svg",
-      "asset_sha256": "81a3ee4e51ec908b4d48eee203d59fb5ce8df85786ae0d1b89ef189d01251473",
-      "caption": "Evaporate isooctane. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"naoe2008-la702908y-palladium-nanocrystals-w-10-extracted-wi-1","source_record_sha256":"cfcdbaf8259d027f3e9f5fb9ba91e9b4e677b6120fafa49fd6922778a4cd1f4e","bindings":[{"operation_id":"s01-evaporate","asset_path":"assets/protocol/naoe2008-la702908y-palladium-nanocrystals-w-10-extracted-wi-1-s01-evaporate.svg","asset_sha256":"81a3ee4e51ec908b4d48eee203d59fb5ce8df85786ae0d1b89ef189d01251473","caption":"Evaporate isooctane. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

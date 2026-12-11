@@ -1,13 +1,1 @@
-{
-  "record_id": "he2011-nl200841a-dodecanethiol-ligated-gold-nanocrystals-1",
-  "source_record_sha256": "66d26e18685d1348ef1febf384ffc04a9022344121babc7c819ba3df7a37b642",
-  "bindings": [
-    {
-      "operation_id": "s01-dissolve",
-      "asset_path": "assets/protocol/he2011-nl200841a-dodecanethiol-ligated-gold-nanocrystals-1-s01-dissolve.svg",
-      "asset_sha256": "6bf662461b8008af13704a6061f660e5d6e3e11ccef901705c3e0ca1f6692e69",
-      "caption": "Dissolve gold nanocrystals in toluene. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"he2011-nl200841a-dodecanethiol-ligated-gold-nanocrystals-1","source_record_sha256":"66d26e18685d1348ef1febf384ffc04a9022344121babc7c819ba3df7a37b642","bindings":[{"operation_id":"s01-dissolve","asset_path":"assets/protocol/he2011-nl200841a-dodecanethiol-ligated-gold-nanocrystals-1-s01-dissolve.svg","asset_sha256":"6bf662461b8008af13704a6061f660e5d6e3e11ccef901705c3e0ca1f6692e69","caption":"Dissolve gold nanocrystals in toluene. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

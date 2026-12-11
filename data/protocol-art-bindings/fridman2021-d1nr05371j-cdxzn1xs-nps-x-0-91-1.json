@@ -1,13 +1,1 @@
-{
-  "record_id": "fridman2021-d1nr05371j-cdxzn1xs-nps-x-0-91-1",
-  "source_record_sha256": "cef09c9d6a75b0069cb398bb8549c2b99c2f5e61257f7afbe68c0b8c5d8b6c59",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/fridman2021-d1nr05371j-cdxzn1xs-nps-x-0-91-1-s01-heat.svg",
-      "asset_sha256": "c8be0a71e1af4217c21e17e8475118dd2857ad52083f0292ba7926071ef4e9d2",
-      "caption": "Heating to 90 °C. temperature: 90 °C. Recipe-level reported vessel: HTK1200 0.8 mm deep sample carrier. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.7"
-    }
-  ]
-}
+{"record_id":"fridman2021-d1nr05371j-cdxzn1xs-nps-x-0-91-1","source_record_sha256":"cef09c9d6a75b0069cb398bb8549c2b99c2f5e61257f7afbe68c0b8c5d8b6c59","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/fridman2021-d1nr05371j-cdxzn1xs-nps-x-0-91-1-s01-heat.svg","asset_sha256":"c8be0a71e1af4217c21e17e8475118dd2857ad52083f0292ba7926071ef4e9d2","caption":"Heating to 90 °C. temperature: 90 °C. Recipe-level reported vessel: HTK1200 0.8 mm deep sample carrier. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.7"}]}

@@ -1,13 +1,1 @@
-{
-  "record_id": "yadav2018-s11664-018-6200-2-ni-nanocrystals-2-610-nm-1",
-  "source_record_sha256": "16515a4897565c9a1990023c7b2fc1d6e4d6304609509059e561f9f809d241f3",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/yadav2018-s11664-018-6200-2-ni-nanocrystals-2-610-nm-1-s01-heat.svg",
-      "asset_sha256": "b37d84037a1021be4b7314eff76cbbf735369c035002424eea8c49d1d493af53",
-      "caption": "Microwave reaction. temperature: 220 °C. duration: 45 min. Recipe-level reported vessel: Anton Paar monowave-300 microwave reactor. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"yadav2018-s11664-018-6200-2-ni-nanocrystals-2-610-nm-1","source_record_sha256":"16515a4897565c9a1990023c7b2fc1d6e4d6304609509059e561f9f809d241f3","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/yadav2018-s11664-018-6200-2-ni-nanocrystals-2-610-nm-1-s01-heat.svg","asset_sha256":"b37d84037a1021be4b7314eff76cbbf735369c035002424eea8c49d1d493af53","caption":"Microwave reaction. temperature: 220 °C. duration: 45 min. Recipe-level reported vessel: Anton Paar monowave-300 microwave reactor. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

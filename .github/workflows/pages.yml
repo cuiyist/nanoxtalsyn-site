@@ -41,6 +41,28 @@ jobs:
             --manifest-out "$RECEIPTS/release-manifest.json" \
             --report-out "$RECEIPTS/boundary-report.json"
 
+      - name: Check validated Pages payload byte budget
+        env:
+          STAGE: ${{ runner.temp }}/mattersyn-site-stage
+        run: |
+          python - "$STAGE" <<'PAGES_BUDGET_PY'
+          from pathlib import Path
+          import stat
+          import sys
+          root = Path(sys.argv[1])
+          total = count = 0
+          for path in root.rglob('*'):
+              mode = path.lstat().st_mode
+              if stat.S_ISREG(mode):
+                  count += 1
+                  total += path.stat().st_size
+              elif not stat.S_ISDIR(mode):
+                  raise SystemExit('Non-regular path in the Pages payload')
+          print(f'Pages payload: {total:,} bytes; {count:,} files')
+          if not count or total > 900000000:
+              raise SystemExit('Validated Pages artifact exceeds the configured capacity')
+          PAGES_BUDGET_PY
+
       - name: Upload only the validated stage
         uses: actions/upload-pages-artifact@v3
         with:
@@ -59,3 +81,5 @@ jobs:
       - name: Deploy the validated Pages artifact
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          timeout: 300000

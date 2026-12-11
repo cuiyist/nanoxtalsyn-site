@@ -1,13 +1,1 @@
-{
-  "record_id": "gu2021-acsanm-1c03404-nitrogen-doped-graphdiyne-quantum-dots-n-1",
-  "source_record_sha256": "64ba93750026c1ae207e18eaf448f9334760f2e5c52af076914212a1ff708ef4",
-  "bindings": [
-    {
-      "operation_id": "s01-pyrolysis",
-      "asset_path": "assets/protocol/gu2021-acsanm-1c03404-nitrogen-doped-graphdiyne-quantum-dots-n-1-s01-pyrolysis.svg",
-      "asset_sha256": "63defe8b637b9b84483db185a270abaab0e0263da8c4e246a07acfdaf9dc9220",
-      "caption": "Pyrolysis of NGDY in Ar atmosphere. temperature: 800 °C. duration: 3 h. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"gu2021-acsanm-1c03404-nitrogen-doped-graphdiyne-quantum-dots-n-1","source_record_sha256":"64ba93750026c1ae207e18eaf448f9334760f2e5c52af076914212a1ff708ef4","bindings":[{"operation_id":"s01-pyrolysis","asset_path":"assets/protocol/gu2021-acsanm-1c03404-nitrogen-doped-graphdiyne-quantum-dots-n-1-s01-pyrolysis.svg","asset_sha256":"63defe8b637b9b84483db185a270abaab0e0263da8c4e246a07acfdaf9dc9220","caption":"Pyrolysis of NGDY in Ar atmosphere. temperature: 800 °C. duration: 3 h. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

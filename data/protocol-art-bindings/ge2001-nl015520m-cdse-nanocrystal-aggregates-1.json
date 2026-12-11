@@ -1,13 +1,1 @@
-{
-  "record_id": "ge2001-nl015520m-cdse-nanocrystal-aggregates-1",
-  "source_record_sha256": "4bd5668c884c1069f09b445429589f0f508be68efb06ffdc51240a6822ebda68",
-  "bindings": [
-    {
-      "operation_id": "s01-spin-coat",
-      "asset_path": "assets/protocol/ge2001-nl015520m-cdse-nanocrystal-aggregates-1-s01-spin-coat.svg",
-      "asset_sha256": "86cbb0357596aea633bd68d68beb339d5436a9252615469bb78ecbe47c902636",
-      "caption": "Spin coating of dilute nanocrystal solution in chloroform. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.1"
-    }
-  ]
-}
+{"record_id":"ge2001-nl015520m-cdse-nanocrystal-aggregates-1","source_record_sha256":"4bd5668c884c1069f09b445429589f0f508be68efb06ffdc51240a6822ebda68","bindings":[{"operation_id":"s01-spin-coat","asset_path":"assets/protocol/ge2001-nl015520m-cdse-nanocrystal-aggregates-1-s01-spin-coat.svg","asset_sha256":"86cbb0357596aea633bd68d68beb339d5436a9252615469bb78ecbe47c902636","caption":"Spin coating of dilute nanocrystal solution in chloroform. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.1"}]}

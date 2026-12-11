@@ -1,13 +1,1 @@
-{
-  "record_id": "zheng1996-1-362434-nanocrystalline-sno2-thin-films-1",
-  "source_record_sha256": "35e4fedcd767bf6505f0ea56ddafe92643973bc8f98c7ed91cf0130190901757",
-  "bindings": [
-    {
-      "operation_id": "s01-evaporate",
-      "asset_path": "assets/protocol/zheng1996-1-362434-nanocrystalline-sno2-thin-films-1-s01-evaporate.svg",
-      "asset_sha256": "f86a70eb87044f2b1e00d400cda241a439ce2fb49502fec14a66c33fdb969b41",
-      "caption": "Electron-beam evaporation of SnO2 onto NaCl substrates. Recipe-level reported vessel: NaCl single crystal substrate. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"zheng1996-1-362434-nanocrystalline-sno2-thin-films-1","source_record_sha256":"35e4fedcd767bf6505f0ea56ddafe92643973bc8f98c7ed91cf0130190901757","bindings":[{"operation_id":"s01-evaporate","asset_path":"assets/protocol/zheng1996-1-362434-nanocrystalline-sno2-thin-films-1-s01-evaporate.svg","asset_sha256":"f86a70eb87044f2b1e00d400cda241a439ce2fb49502fec14a66c33fdb969b41","caption":"Electron-beam evaporation of SnO2 onto NaCl substrates. Recipe-level reported vessel: NaCl single crystal substrate. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

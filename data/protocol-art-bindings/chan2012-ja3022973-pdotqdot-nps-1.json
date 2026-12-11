@@ -1,13 +1,1 @@
-{
-  "record_id": "chan2012-ja3022973-pdotqdot-nps-1",
-  "source_record_sha256": "77605b1ed54311deb364791a51424ba72c2ef1ee9862da074735fffb00b13c68",
-  "bindings": [
-    {
-      "operation_id": "s01-convert",
-      "asset_path": "assets/protocol/chan2012-ja3022973-pdotqdot-nps-1-s01-convert.svg",
-      "asset_sha256": "010ad9aa9ab58865eeec64cd449bd33a595f94dd3d4adaa691b61ff285750707",
-      "caption": "Convert amino groups of PFBT to thiols. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.1"
-    }
-  ]
-}
+{"record_id":"chan2012-ja3022973-pdotqdot-nps-1","source_record_sha256":"77605b1ed54311deb364791a51424ba72c2ef1ee9862da074735fffb00b13c68","bindings":[{"operation_id":"s01-convert","asset_path":"assets/protocol/chan2012-ja3022973-pdotqdot-nps-1-s01-convert.svg","asset_sha256":"010ad9aa9ab58865eeec64cd449bd33a595f94dd3d4adaa691b61ff285750707","caption":"Convert amino groups of PFBT to thiols. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.1"}]}

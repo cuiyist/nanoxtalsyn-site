@@ -1,13 +1,1 @@
-{
-  "record_id": "chaudhari2003-1-1542913-nanocrystalline-silicon-in-siox-matrix-1",
-  "source_record_sha256": "8a8c9526dd96afcfad37e622ccf1604d1253bfc77db3399abccb4aae89e437ae",
-  "bindings": [
-    {
-      "operation_id": "s01-deposit",
-      "asset_path": "assets/protocol/chaudhari2003-1-1542913-nanocrystalline-silicon-in-siox-matrix-1-s01-deposit.svg",
-      "asset_sha256": "2b3f5df6ebd705a8e4082279267bae2d57072e59fec7f48c6bf392d0916861de",
-      "caption": "Deposit silicon monoxide films on p-type silicon (111) substrates. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"chaudhari2003-1-1542913-nanocrystalline-silicon-in-siox-matrix-1","source_record_sha256":"8a8c9526dd96afcfad37e622ccf1604d1253bfc77db3399abccb4aae89e437ae","bindings":[{"operation_id":"s01-deposit","asset_path":"assets/protocol/chaudhari2003-1-1542913-nanocrystalline-silicon-in-siox-matrix-1-s01-deposit.svg","asset_sha256":"2b3f5df6ebd705a8e4082279267bae2d57072e59fec7f48c6bf392d0916861de","caption":"Deposit silicon monoxide films on p-type silicon (111) substrates. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

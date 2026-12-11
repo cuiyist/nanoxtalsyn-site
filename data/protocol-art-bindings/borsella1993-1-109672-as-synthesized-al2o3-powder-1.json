@@ -1,13 +1,1 @@
-{
-  "record_id": "borsella1993-1-109672-as-synthesized-al2o3-powder-1",
-  "source_record_sha256": "82a5ebeab065f9c0ce472848e63316724d8f42e5347d2bd3e916071cece72649",
-  "bindings": [
-    {
-      "operation_id": "s01-bubbling",
-      "asset_path": "assets/protocol/borsella1993-1-109672-as-synthesized-al2o3-powder-1-s01-bubbling.svg",
-      "asset_sha256": "fa620375a4141d5370259fe11ee73bfcb0a253aacba06b13bd8b674c577f529f",
-      "caption": "Ethylene bubbled through liquid trimethylaluminum. Recipe-level reported vessel: reaction chamber with 4-mm stainless-steel nozzle. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"borsella1993-1-109672-as-synthesized-al2o3-powder-1","source_record_sha256":"82a5ebeab065f9c0ce472848e63316724d8f42e5347d2bd3e916071cece72649","bindings":[{"operation_id":"s01-bubbling","asset_path":"assets/protocol/borsella1993-1-109672-as-synthesized-al2o3-powder-1-s01-bubbling.svg","asset_sha256":"fa620375a4141d5370259fe11ee73bfcb0a253aacba06b13bd8b674c577f529f","caption":"Ethylene bubbled through liquid trimethylaluminum. Recipe-level reported vessel: reaction chamber with 4-mm stainless-steel nozzle. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

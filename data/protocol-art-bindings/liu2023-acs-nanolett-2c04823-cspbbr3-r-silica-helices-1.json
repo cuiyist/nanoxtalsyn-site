@@ -1,13 +1,1 @@
-{
-  "record_id": "liu2023-acs-nanolett-2c04823-cspbbr3-r-silica-helices-1",
-  "source_record_sha256": "63bc5ef86f0964579daccc7964023ebc53278f98f6348004600bad19259f8e90",
-  "bindings": [
-    {
-      "operation_id": "s01-deposit",
-      "asset_path": "assets/protocol/liu2023-acs-nanolett-2c04823-cspbbr3-r-silica-helices-1-s01-deposit.svg",
-      "asset_sha256": "85ea999a840a5c51558d1a26e543ac551721592a331848be46d46537e00865a1",
-      "caption": "Deposit left-/right-handed hollow helical silica ribbons on a surface. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"liu2023-acs-nanolett-2c04823-cspbbr3-r-silica-helices-1","source_record_sha256":"63bc5ef86f0964579daccc7964023ebc53278f98f6348004600bad19259f8e90","bindings":[{"operation_id":"s01-deposit","asset_path":"assets/protocol/liu2023-acs-nanolett-2c04823-cspbbr3-r-silica-helices-1-s01-deposit.svg","asset_sha256":"85ea999a840a5c51558d1a26e543ac551721592a331848be46d46537e00865a1","caption":"Deposit left-/right-handed hollow helical silica ribbons on a surface. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

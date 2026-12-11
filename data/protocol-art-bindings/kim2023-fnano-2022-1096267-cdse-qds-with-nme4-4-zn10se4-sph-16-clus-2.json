@@ -1,13 +1,1 @@
-{
-  "record_id": "kim2023-fnano-2022-1096267-cdse-qds-with-nme4-4-zn10se4-sph-16-clus-2",
-  "source_record_sha256": "afc4a8e959ef394436f1aa7587fee96418c8a249d535ed53f676b1bd6d37b1f5",
-  "bindings": [
-    {
-      "operation_id": "s01-inject",
-      "asset_path": "assets/protocol/kim2023-fnano-2022-1096267-cdse-qds-with-nme4-4-zn10se4-sph-16-clus-2-s01-inject.svg",
-      "asset_sha256": "912b0183c466e681a5add1c6639e9fe1162d814bc54e63a17955a75c6cac9f3f",
-      "caption": "Inject precursors into microfluidic reactor. temperature: 150 °C. Recipe-level reported vessel: microfluidic reactor with PFA high-pressure tubing and polyimide reaction tubing. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.5"
-    }
-  ]
-}
+{"record_id":"kim2023-fnano-2022-1096267-cdse-qds-with-nme4-4-zn10se4-sph-16-clus-2","source_record_sha256":"afc4a8e959ef394436f1aa7587fee96418c8a249d535ed53f676b1bd6d37b1f5","bindings":[{"operation_id":"s01-inject","asset_path":"assets/protocol/kim2023-fnano-2022-1096267-cdse-qds-with-nme4-4-zn10se4-sph-16-clus-2-s01-inject.svg","asset_sha256":"912b0183c466e681a5add1c6639e9fe1162d814bc54e63a17955a75c6cac9f3f","caption":"Inject precursors into microfluidic reactor. temperature: 150 °C. Recipe-level reported vessel: microfluidic reactor with PFA high-pressure tubing and polyimide reaction tubing. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.5"}]}

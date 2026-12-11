@@ -1,13 +1,1 @@
-{
-  "record_id": "carnes2002-cm011590i-nc-al2o3-mgo-2",
-  "source_record_sha256": "c6ea794e75458f7ea529bd7603ed671059dfbc0cd8e1874b366c0edae658e9c0",
-  "bindings": [
-    {
-      "operation_id": "s01-dissolve",
-      "asset_path": "assets/protocol/carnes2002-cm011590i-nc-al2o3-mgo-2-s01-dissolve.svg",
-      "asset_sha256": "6a12d34d9d71d9bb4a8bc6e4facec44d155b13a2031796731cc4d2cef20ecf1c",
-      "caption": "Dissolve aluminum tri-tert-butoxide in toluene and tert-butyl alcohol. Recipe-level reported vessel: Parr autoclave. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"carnes2002-cm011590i-nc-al2o3-mgo-2","source_record_sha256":"c6ea794e75458f7ea529bd7603ed671059dfbc0cd8e1874b366c0edae658e9c0","bindings":[{"operation_id":"s01-dissolve","asset_path":"assets/protocol/carnes2002-cm011590i-nc-al2o3-mgo-2-s01-dissolve.svg","asset_sha256":"6a12d34d9d71d9bb4a8bc6e4facec44d155b13a2031796731cc4d2cef20ecf1c","caption":"Dissolve aluminum tri-tert-butoxide in toluene and tert-butyl alcohol. Recipe-level reported vessel: Parr autoclave. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

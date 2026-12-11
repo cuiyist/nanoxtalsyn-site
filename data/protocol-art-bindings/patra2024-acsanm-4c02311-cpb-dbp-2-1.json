@@ -1,13 +1,1 @@
-{
-  "record_id": "patra2024-acsanm-4c02311-cpb-dbp-2-1",
-  "source_record_sha256": "d694ddce22c5768be07b70d0166ae4dc297299340b4aa3e80c68c82387763825",
-  "bindings": [
-    {
-      "operation_id": "s01-inject",
-      "asset_path": "assets/protocol/patra2024-acsanm-4c02311-cpb-dbp-2-1-s01-inject.svg",
-      "asset_sha256": "bb249f53b8f77bd8c3184d9c1e8011e16a7f982c978f1bafbaf58d66a3e8451d",
-      "caption": "Injecting preheated Cs-oleate. Recipe-level reported vessel: 15 mL glass vial. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"patra2024-acsanm-4c02311-cpb-dbp-2-1","source_record_sha256":"d694ddce22c5768be07b70d0166ae4dc297299340b4aa3e80c68c82387763825","bindings":[{"operation_id":"s01-inject","asset_path":"assets/protocol/patra2024-acsanm-4c02311-cpb-dbp-2-1-s01-inject.svg","asset_sha256":"bb249f53b8f77bd8c3184d9c1e8011e16a7f982c978f1bafbaf58d66a3e8451d","caption":"Injecting preheated Cs-oleate. Recipe-level reported vessel: 15 mL glass vial. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

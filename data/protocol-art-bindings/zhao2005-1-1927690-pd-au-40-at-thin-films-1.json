@@ -1,13 +1,1 @@
-{
-  "record_id": "zhao2005-1-1927690-pd-au-40-at-thin-films-1",
-  "source_record_sha256": "7fe0cabd72135a5fae2df50cbab46775029a431fd1ae69e9306e61f00a8f28c8",
-  "bindings": [
-    {
-      "operation_id": "s01-anneal",
-      "asset_path": "assets/protocol/zhao2005-1-1927690-pd-au-40-at-thin-films-1-s01-anneal.svg",
-      "asset_sha256": "9551c0df6408c5a3a2bb82ac6d1a691866942a45c09e8164431623f25ba6a0c9",
-      "caption": "Thermal annealing at 200 °C for 1 hour. duration: 1 h. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"zhao2005-1-1927690-pd-au-40-at-thin-films-1","source_record_sha256":"7fe0cabd72135a5fae2df50cbab46775029a431fd1ae69e9306e61f00a8f28c8","bindings":[{"operation_id":"s01-anneal","asset_path":"assets/protocol/zhao2005-1-1927690-pd-au-40-at-thin-films-1-s01-anneal.svg","asset_sha256":"9551c0df6408c5a3a2bb82ac6d1a691866942a45c09e8164431623f25ba6a0c9","caption":"Thermal annealing at 200 °C for 1 hour. duration: 1 h. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

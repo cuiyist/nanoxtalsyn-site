@@ -1,13 +1,1 @@
-{
-  "record_id": "ban2024-jacs-4c06202-inas-cqds-synthesized-with-tmsi-3as-1",
-  "source_record_sha256": "fe3fe246d303beacadc180730de69e7e496106976c63949a22b62a739c4e69b8",
-  "bindings": [
-    {
-      "operation_id": "s01-degas",
-      "asset_path": "assets/protocol/ban2024-jacs-4c06202-inas-cqds-synthesized-with-tmsi-3as-1-s01-degas.svg",
-      "asset_sha256": "b8c7ad1881a53ef097afd786386a17500e60c95d50d97d29a6dcf34954ea75e1",
-      "caption": "Degassing the solvent. temperature: 110 °C. Recipe-level reported vessel: 250 mL round-bottomed flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.7"
-    }
-  ]
-}
+{"record_id":"ban2024-jacs-4c06202-inas-cqds-synthesized-with-tmsi-3as-1","source_record_sha256":"fe3fe246d303beacadc180730de69e7e496106976c63949a22b62a739c4e69b8","bindings":[{"operation_id":"s01-degas","asset_path":"assets/protocol/ban2024-jacs-4c06202-inas-cqds-synthesized-with-tmsi-3as-1-s01-degas.svg","asset_sha256":"b8c7ad1881a53ef097afd786386a17500e60c95d50d97d29a6dcf34954ea75e1","caption":"Degassing the solvent. temperature: 110 °C. Recipe-level reported vessel: 250 mL round-bottomed flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.7"}]}

@@ -9,7 +9,7 @@ NanoXtalSyn organizes source-attributed synthesis, characterization and property
 <!-- mattersyn-generated-references:start -->
 ## Papers used in the published website
 
-Dataset **0.41.2** · **3667 primary source groups** · release `tanjin-x-release24`. Records are not independent experiments.
+Dataset **0.41.2** · **3672 primary source groups** · release `compact-native-boundary-receipt-fix-r02`. Records are not independent experiments.
 
 - not reported (year unrecorded). 10.1007_s11051-010-0042-z. [10.1007/s11051-010-0042-z](https://doi.org/10.1007/s11051-010-0042-z). Review scope remains stated in the linked website records.
 
@@ -4893,6 +4893,8 @@ Dataset **0.41.2** · **3667 primary source groups** · release `tanjin-x-releas
 
 - Juwon Park; Sanghwa Jeong; Jiwon Bang; Bomi Kim; Hyunmi Doh; Seungho Cho; Sungjae Hwang; Sungjee Kim (2016). Formation and Stepwise Self-Assembly of Cadmium Chalcogenide Nanocrystals to Colloidal Supra-Quantum Dots and the Superlattices. [10.1021/acs.chemmater.6b01126](https://doi.org/10.1021/acs.chemmater.6b01126). Review scope remains stated in the linked website records.
 
+- Ron Tenne; Silvia Pedetti; Miri Kazes; Sandrine Ithurria; Lothar Houben; Brice Nadal; Dan Oron; Benoit Dubertret (2016). From dilute isovalent substitution to alloying in CdSeTe nanoplatelets. [10.1039/c6cp01177b](https://doi.org/10.1039/c6cp01177b). Review scope remains stated in the linked website records.
+
 - Junjing Bai; Xiaobing Wang; Peng Fu; Zhe Cui; Qingxiang Zhao; Xinchang Pang; Minying Liu (2016). From the Unimolecuclar Template of Water-Soluble Multiarm Star Brush Copolymers to One-Dimensional Colloidal Nanocrystal Clusters: Facile Synthesis via a Combination of Magnetic Assembly with Photoinduced Cross-Linking. [10.1021/acs.jpcc.5b10100](https://doi.org/10.1021/acs.jpcc.5b10100). Review scope remains stated in the linked website records.
 
 - Hui Jin; Rijun Gui; Jie Sun; Yanfeng Wang (2016). Glycerol-regulated facile synthesis and targeted cell imaging of highly luminescent Ag 2 Te quantum dots with tunable near-infrared emission. [10.1016/j.colsurfb.2016.03.030](https://doi.org/10.1016/j.colsurfb.2016.03.030). Review scope remains stated in the linked website records.
@@ -5606,6 +5608,8 @@ Dataset **0.41.2** · **3667 primary source groups** · release `tanjin-x-releas
 - Hui Zhang; Jiabin Liu; Chao Wang; Gurpreet S. Selopal; David Barba; Zhiming M. Wang; Shuhui Sun; Haiguang Zhao; Federico Rosei (2019). Near-Infrared Colloidal Manganese-Doped Quantum Dots: Photoluminescence Mechanism and Temperature Response. [10.1021/acsphotonics.9b00491](https://doi.org/10.1021/acsphotonics.9b00491). Review scope remains stated in the linked website records.
 
 - Zackery S. Schroer; Yingfen Wu; Yuqian Xing; Xu Wu; Xiao Liu; Xu Wang; Onnica G. Pino; Chuanmin Zhou; Colin Combs; Qinqin Pu; Min Wu; Julia Xiaojun Zhao; Jiao Chen (2019). Nitrogen–Sulfur-Doped Graphene Quantum Dots with Metal Ion-Resistance for Bioimaging. [10.1021/acsanm.9b01309](https://doi.org/10.1021/acsanm.9b01309). Review scope remains stated in the linked website records.
+
+- Gaurav Bhanjana; Ganga Ram Chaudhary; Neeraj Dilbaghi; Moondeep Chauhan; Ki-Hyun Kim; Sandeep Kumar (2019). Novel electrochemical sensor for mononitrotoluenes using silver oxide quantum dots. [10.1016/j.electacta.2018.10.042](https://doi.org/10.1016/j.electacta.2018.10.042). Review scope remains stated in the linked website records.
 
 - Ryan Kastilani; Brittany P. Bishop; Vincent C. Holmberg; Lilo D. Pozzo (2019). On-Demand Sonochemical Synthesis of Ultrasmall and Magic-Size CdSe Quantum Dots in Single-Phase and Emulsion Systems. [10.1021/acs.langmuir.9b02891](https://doi.org/10.1021/acs.langmuir.9b02891). Review scope remains stated in the linked website records.
 
@@ -6853,6 +6857,8 @@ Dataset **0.41.2** · **3667 primary source groups** · release `tanjin-x-releas
 
 - Rakesh Kumar Behera, Souvik Banerjee, Nitika Kharbanda, Manvi Sachdeva, Diptam Nasipuri, Hirendra N. Ghosh, Narayan Pradhan (2024). Synthesis and Characterization of CsPbBr3−PbSe Epitaxial Heterostructures. [10.1021/jacs.4c11172](https://doi.org/10.1021/jacs.4c11172). Review scope remains stated in the linked website records.
 
+- Jianrong Wang; Luhua Wang; Yi Ren; Hongfang Zhao; Hongxia Li; Xiaohui Niu; Deyi Zhang; Yi Wang; Kunjie Wang (2024). Synthesis of N-GQDs/CuS/Cv-CNNs hydrogels and their performance in hexavalent chromium wastewater treatment. [10.1039/d4nj01917b](https://doi.org/10.1039/d4nj01917b). Review scope remains stated in the linked website records.
+
 - Justin C. Ondry, Aritrajit Gupta, Zirui Zhou, Jun Hyuk Chang, and Dmitri V. Talapin (2024). Synthesis of Ternary and Quaternary Group III-Arsenide Colloidal Quantum Dots via High-Temperature Cation Exchange in Molten Salts: The Importance of Molten Salt Speciation. [10.1021/acsnano.3c09490](https://doi.org/10.1021/acsnano.3c09490). Review scope remains stated in the linked website records.
 
 - Sujay Munshi; A. M. Roychaudhury; Debtanu Ghosh; Partha Chatterjee; Apurba Kanti Deb (2024). Synthesis of nanocrystalline doped SnO2: Structural study and antibacterial efficacy. [10.1063/5.0178096](https://doi.org/10.1063/5.0178096). Review scope remains stated in the linked website records.
@@ -7045,6 +7051,8 @@ Dataset **0.41.2** · **3667 primary source groups** · release `tanjin-x-releas
 
 - João Paulo de Almeida; Jackson Rodrigo Silva; José Roberto Sabino-Júnior; Vinícius A. Carvalho; Willian Toito Suarez; Miguel M. Erenas; Luis Fermin Capitán-Vallvey; Severino Carlos Oliveira; Vagner Bezerra dos Santos (2025). Nitrogen-Doped Carbon Quantum Dot Nanoparticle Fluorescent Probes for Quantification of Ni(II) in Environmental Water Samples Collected using an Unmanned Aerial Vehicle. [10.1021/acsanm.5c03254](https://doi.org/10.1021/acsanm.5c03254). Review scope remains stated in the linked website records.
 
+- Sergei Bubenov; Aigerim Ospanova; Alexander Vinokurov; Asset Kainarbay; Aizhan Akhmetova; Kirill Cherednichenko; Dulat Daurenbekov; Sergey Dorofeev (2025). Observation of Direct and Indirect Effects of Surface Stabilizer on the Attenuation Coefficient of CdTe Nanoplatelet Films. [10.3390/nano15221688](https://doi.org/10.3390/nano15221688). Review scope remains stated in the linked website records.
+
 - Songli Ma; Tao Wen; Zhimin Mo; Li Zhou (2025). One-Pot Synthesis of Fluorescent Guanidyl Sulfur Quantum Dots for Antibacterial and Antioxidant Performance. [10.1021/acsanm.4c07009](https://doi.org/10.1021/acsanm.4c07009). Review scope remains stated in the linked website records.
 
 - Ahsan Farid; Lvming Qiu; Xin Zhang; Bin Hu; Zhen Wu; Guojie Wang (2025). One-Pot Synthesis of Luminescent Ag–Cu–Ga–S/ZnS Quantum Dots Bridging the Cyan Gap for Ultrahigh-Color-Rendering White-Light-Emitting Diodes. [10.1021/acsanm.5c02386](https://doi.org/10.1021/acsanm.5c02386). Review scope remains stated in the linked website records.
@@ -7184,6 +7192,8 @@ Dataset **0.41.2** · **3667 primary source groups** · release `tanjin-x-releas
 - Gaurav Kumar; Mariona Dalmases; Nima Taghipour; Rajesh Bera; Guy L. Whitworth; Goretti Torres Perez; Miguel Dosil; Gerasimos Konstantatos (2026). A Colloidal Quantum Dot Thermistor and Bolometer. [10.1002/adma.202519385](https://doi.org/10.1002/adma.202519385). Review scope remains stated in the linked website records.
 
 - David Ibarra; César Fernández-Sánchez; Martí Gich; Oxana Kharissova; Idalia Gomez (2026). A Comparative Study of Synthesis Routes for Nitrogen-Doped Graphene Quantum Dots in Fluorescence Quenching-Based Nitrite Detection. [10.1021/acsomega.5c12566](https://doi.org/10.1021/acsomega.5c12566). Review scope remains stated in the linked website records.
+
+- Haibo Li; Lei Yue; Hongxing Xu; Yanhong Li; Yining Zhou; Rong Zhang; Kongjie Wang; Hongzhong Zhang; Shuai Luo; Bin Ren; Fei Chen; Yufei Liu (2026). A Poly-Aromatic Hydrocarbon-Grafted Silicon-Quantum-Dot-Based Desorption Agent with High Salt Resistance and Its Influence on the Adsorption/Desorption Behavior of CBM in Deep Coal Rock. [10.3390/polym18070803](https://doi.org/10.3390/polym18070803). Review scope remains stated in the linked website records.
 
 - Thu Huong Nguyen; Ngoc Huyen Cao; Duc Duong La; Manh Ha Nguyen; Thi Thao Ta; Huy Hoang Do; Thi Kim Thuong Nguyen (2026). A ZnO quantum dot/Nafion modified voltammetric sensor for sensitive determination of cadmium and lead in food samples. [10.1007/s00396-026-05618-5](https://doi.org/10.1007/s00396-026-05618-5). Review scope remains stated in the linked website records.
 

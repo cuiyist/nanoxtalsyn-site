@@ -1,13 +1,1 @@
-{
-  "record_id": "mazur2006-1-2163009-in0-35ga0-65as-gaas-quantum-dot-stacks-2",
-  "source_record_sha256": "7ac6913de926b2453505c4be0c9cf10a39373a2302c4d8068d4b1c0eef1892c2",
-  "bindings": [
-    {
-      "operation_id": "s01-grow",
-      "asset_path": "assets/protocol/mazur2006-1-2163009-in0-35ga0-65as-gaas-quantum-dot-stacks-2-s01-grow.svg",
-      "asset_sha256": "979ad790d90fe8a8e6b82fdb536a28cb50564fd68e487df8154b9e07ac19dc0f",
-      "caption": "Grow InxGa1−xAs quantum dot layers. temperature: 520 °C. Recipe-level reported vessel: Riber-32 MBE system. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"mazur2006-1-2163009-in0-35ga0-65as-gaas-quantum-dot-stacks-2","source_record_sha256":"7ac6913de926b2453505c4be0c9cf10a39373a2302c4d8068d4b1c0eef1892c2","bindings":[{"operation_id":"s01-grow","asset_path":"assets/protocol/mazur2006-1-2163009-in0-35ga0-65as-gaas-quantum-dot-stacks-2-s01-grow.svg","asset_sha256":"979ad790d90fe8a8e6b82fdb536a28cb50564fd68e487df8154b9e07ac19dc0f","caption":"Grow InxGa1−xAs quantum dot layers. temperature: 520 °C. Recipe-level reported vessel: Riber-32 MBE system. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

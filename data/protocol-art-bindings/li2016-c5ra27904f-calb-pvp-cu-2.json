@@ -1,13 +1,1 @@
-{
-  "record_id": "li2016-c5ra27904f-calb-pvp-cu-2",
-  "source_record_sha256": "0be0846118518bf164262e151a587a22dfec3a144fff17ebf96c0fae485e9c88",
-  "bindings": [
-    {
-      "operation_id": "s01-reduce",
-      "asset_path": "assets/protocol/li2016-c5ra27904f-calb-pvp-cu-2-s01-reduce.svg",
-      "asset_sha256": "a1456aab42698ae6ace764bde521d2a95ac60e2368420c5831dd83d257e1214c",
-      "caption": "Chemical reduction of Cu2+ to Cu in the presence of sodium borohydride. Recipe-level reported vessel: aqueous solution. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"li2016-c5ra27904f-calb-pvp-cu-2","source_record_sha256":"0be0846118518bf164262e151a587a22dfec3a144fff17ebf96c0fae485e9c88","bindings":[{"operation_id":"s01-reduce","asset_path":"assets/protocol/li2016-c5ra27904f-calb-pvp-cu-2-s01-reduce.svg","asset_sha256":"a1456aab42698ae6ace764bde521d2a95ac60e2368420c5831dd83d257e1214c","caption":"Chemical reduction of Cu2+ to Cu in the presence of sodium borohydride. Recipe-level reported vessel: aqueous solution. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

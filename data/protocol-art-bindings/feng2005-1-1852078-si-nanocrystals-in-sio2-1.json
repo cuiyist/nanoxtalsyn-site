@@ -1,13 +1,1 @@
-{
-  "record_id": "feng2005-1-1852078-si-nanocrystals-in-sio2-1",
-  "source_record_sha256": "f867778e7ed279c249bb1eb67dc2dad88e52522318a6934807c00e7c3c49abc9",
-  "bindings": [
-    {
-      "operation_id": "s01-anneal",
-      "asset_path": "assets/protocol/feng2005-1-1852078-si-nanocrystals-in-sio2-1-s01-anneal.svg",
-      "asset_sha256": "eb1fb53b18a0b8c9cafc6903cb4105adbeeee68fcb111f0165ebdcf5b3b0cb62",
-      "caption": "Annealing to form Si nanocrystals. temperature: 1080 °C. duration: 5 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"feng2005-1-1852078-si-nanocrystals-in-sio2-1","source_record_sha256":"f867778e7ed279c249bb1eb67dc2dad88e52522318a6934807c00e7c3c49abc9","bindings":[{"operation_id":"s01-anneal","asset_path":"assets/protocol/feng2005-1-1852078-si-nanocrystals-in-sio2-1-s01-anneal.svg","asset_sha256":"eb1fb53b18a0b8c9cafc6903cb4105adbeeee68fcb111f0165ebdcf5b3b0cb62","caption":"Annealing to form Si nanocrystals. temperature: 1080 °C. duration: 5 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

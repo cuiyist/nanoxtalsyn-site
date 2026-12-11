@@ -1,13 +1,1 @@
-{
-  "record_id": "zhang2021-acs-inorgchem-1c02172-sqds-1",
-  "source_record_sha256": "829b39e07a57d2273d56efe249e9c6700f7064ab3c7bf3daeb7d0b6d5f38162c",
-  "bindings": [
-    {
-      "operation_id": "s01-exfoliate",
-      "asset_path": "assets/protocol/zhang2021-acs-inorgchem-1c02172-sqds-1-s01-exfoliate.svg",
-      "asset_sha256": "e62657043aca123ac77071964ad839efbf2cc81e293c19f14bd6f73c283a9f41",
-      "caption": "Fabrication of SQDs using electrochemical exfoliation. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"zhang2021-acs-inorgchem-1c02172-sqds-1","source_record_sha256":"829b39e07a57d2273d56efe249e9c6700f7064ab3c7bf3daeb7d0b6d5f38162c","bindings":[{"operation_id":"s01-exfoliate","asset_path":"assets/protocol/zhang2021-acs-inorgchem-1c02172-sqds-1-s01-exfoliate.svg","asset_sha256":"e62657043aca123ac77071964ad839efbf2cc81e293c19f14bd6f73c283a9f41","caption":"Fabrication of SQDs using electrochemical exfoliation. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

@@ -1,13 +1,1 @@
-{
-  "record_id": "leschkies2009-1-3258490-pbse-qd-zno-nanowire-solar-cell-1",
-  "source_record_sha256": "73b7247ea72db81ba805e50e162ce95e03d7d2f5a9cacfd16f9fa5a2c0ea30ae",
-  "bindings": [
-    {
-      "operation_id": "s01-grow",
-      "asset_path": "assets/protocol/leschkies2009-1-3258490-pbse-qd-zno-nanowire-solar-cell-1-s01-grow.svg",
-      "asset_sha256": "454188808a6a435daa5e0443bcfd90ba99d2358c23d7142f6bb997b3c82a022e",
-      "caption": "Grow ZnO nanowires. temperature: 95 °C. duration: 1 h. Recipe-level reported vessel: aqueous solution vessel. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"leschkies2009-1-3258490-pbse-qd-zno-nanowire-solar-cell-1","source_record_sha256":"73b7247ea72db81ba805e50e162ce95e03d7d2f5a9cacfd16f9fa5a2c0ea30ae","bindings":[{"operation_id":"s01-grow","asset_path":"assets/protocol/leschkies2009-1-3258490-pbse-qd-zno-nanowire-solar-cell-1-s01-grow.svg","asset_sha256":"454188808a6a435daa5e0443bcfd90ba99d2358c23d7142f6bb997b3c82a022e","caption":"Grow ZnO nanowires. temperature: 95 °C. duration: 1 h. Recipe-level reported vessel: aqueous solution vessel. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

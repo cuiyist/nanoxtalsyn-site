@@ -1,13 +1,1 @@
-{
-  "record_id": "jaiswal2012-la3027573-hgs-q-dots-2",
-  "source_record_sha256": "677e5839e456f2fd9d9439266ccf8df426fe076b5f67ddc066e175b0c947ebee",
-  "bindings": [
-    {
-      "operation_id": "s01-add",
-      "asset_path": "assets/protocol/jaiswal2012-la3027573-hgs-q-dots-2-s01-add.svg",
-      "asset_sha256": "c6e2e29a785c9585a6c3ecc6680a73a427b24aade4e098de08f12ab062036bfd",
-      "caption": "Add Hg2+ ions to ZnS Q-dots. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"jaiswal2012-la3027573-hgs-q-dots-2","source_record_sha256":"677e5839e456f2fd9d9439266ccf8df426fe076b5f67ddc066e175b0c947ebee","bindings":[{"operation_id":"s01-add","asset_path":"assets/protocol/jaiswal2012-la3027573-hgs-q-dots-2-s01-add.svg","asset_sha256":"c6e2e29a785c9585a6c3ecc6680a73a427b24aade4e098de08f12ab062036bfd","caption":"Add Hg2+ ions to ZnS Q-dots. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

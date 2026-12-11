@@ -1,13 +1,1 @@
-{
-  "record_id": "mondal2008-1-2841827-nanocrystalline-nb3al-in-nbal-matrix-1",
-  "source_record_sha256": "cb031cd69941b3258fc640d6d34e8f967ecfc81099a664fa959cfd5dacc40e4f",
-  "bindings": [
-    {
-      "operation_id": "s01-arc-melt",
-      "asset_path": "assets/protocol/mondal2008-1-2841827-nanocrystalline-nb3al-in-nbal-matrix-1-s01-arc-melt.svg",
-      "asset_sha256": "9438f64dfd8a7b7142689822aaf09ea99e65cfd3f84ae8337b150ecfe028ea80",
-      "caption": "Constituent elements taken in stoichiometric proportions. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"mondal2008-1-2841827-nanocrystalline-nb3al-in-nbal-matrix-1","source_record_sha256":"cb031cd69941b3258fc640d6d34e8f967ecfc81099a664fa959cfd5dacc40e4f","bindings":[{"operation_id":"s01-arc-melt","asset_path":"assets/protocol/mondal2008-1-2841827-nanocrystalline-nb3al-in-nbal-matrix-1-s01-arc-melt.svg","asset_sha256":"9438f64dfd8a7b7142689822aaf09ea99e65cfd3f84ae8337b150ecfe028ea80","caption":"Constituent elements taken in stoichiometric proportions. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

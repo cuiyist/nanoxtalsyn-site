@@ -1,13 +1,1 @@
-{
-  "record_id": "al2007-pssa-200776326-undoped-nanocrystalline-diamond-ncd-film-1",
-  "source_record_sha256": "72efebb0cba08a58b698bf6f23cb693a832a0a1b0473d3d2027424fe2c3a1771",
-  "bindings": [
-    {
-      "operation_id": "s01-treat",
-      "asset_path": "assets/protocol/al2007-pssa-200776326-undoped-nanocrystalline-diamond-ncd-film-1-s01-treat.svg",
-      "asset_sha256": "3106fab714d56631f2f3d61de2c73d64fb27ea7324d99d78228dfe6255f8806d",
-      "caption": "Oxidizing treatment in H2SO4 and KNO3. temperature: 338 °C. duration: 30 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"al2007-pssa-200776326-undoped-nanocrystalline-diamond-ncd-film-1","source_record_sha256":"72efebb0cba08a58b698bf6f23cb693a832a0a1b0473d3d2027424fe2c3a1771","bindings":[{"operation_id":"s01-treat","asset_path":"assets/protocol/al2007-pssa-200776326-undoped-nanocrystalline-diamond-ncd-film-1-s01-treat.svg","asset_sha256":"3106fab714d56631f2f3d61de2c73d64fb27ea7324d99d78228dfe6255f8806d","caption":"Oxidizing treatment in H2SO4 and KNO3. temperature: 338 °C. duration: 30 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

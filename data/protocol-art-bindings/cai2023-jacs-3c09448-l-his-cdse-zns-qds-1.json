@@ -1,13 +1,1 @@
-{
-  "record_id": "cai2023-jacs-3c09448-l-his-cdse-zns-qds-1",
-  "source_record_sha256": "eef9277d6cc9ea40436e483df0655a461fa8dda696edc52225b3fe33003c19a3",
-  "bindings": [
-    {
-      "operation_id": "s01-prepare",
-      "asset_path": "assets/protocol/cai2023-jacs-3c09448-l-his-cdse-zns-qds-1-s01-prepare.svg",
-      "asset_sha256": "9f2c49c5121552a5875c81b8535639f7a61d499a600fc4e7b20ba9e3ceceae01",
-      "caption": "Prepare aqueous solution with L-His, Zn2+, and thiourea. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"cai2023-jacs-3c09448-l-his-cdse-zns-qds-1","source_record_sha256":"eef9277d6cc9ea40436e483df0655a461fa8dda696edc52225b3fe33003c19a3","bindings":[{"operation_id":"s01-prepare","asset_path":"assets/protocol/cai2023-jacs-3c09448-l-his-cdse-zns-qds-1-s01-prepare.svg","asset_sha256":"9f2c49c5121552a5875c81b8535639f7a61d499a600fc4e7b20ba9e3ceceae01","caption":"Prepare aqueous solution with L-His, Zn2+, and thiourea. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

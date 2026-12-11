@@ -1,13 +1,1 @@
-{
-  "record_id": "lippen2007-physrevb-75-115414-inas-quantum-dot-molecules-qdms-with-an-2",
-  "source_record_sha256": "f8a20040e7a91ca8a02bc9cdfd29ce1e1d065188a10ffd5d8dc315c477725ec1",
-  "bindings": [
-    {
-      "operation_id": "s01-grow",
-      "asset_path": "assets/protocol/lippen2007-physrevb-75-115414-inas-quantum-dot-molecules-qdms-with-an-2-s01-grow.svg",
-      "asset_sha256": "8cb6996d952f36e6bfab76f13aece8eafa528f44dc40f5ee4b680b0a57ac4ebe",
-      "caption": "GaAs spacer layer. temperature: 580 °C. Recipe-level reported vessel: solid-source MBE reactor. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"lippen2007-physrevb-75-115414-inas-quantum-dot-molecules-qdms-with-an-2","source_record_sha256":"f8a20040e7a91ca8a02bc9cdfd29ce1e1d065188a10ffd5d8dc315c477725ec1","bindings":[{"operation_id":"s01-grow","asset_path":"assets/protocol/lippen2007-physrevb-75-115414-inas-quantum-dot-molecules-qdms-with-an-2-s01-grow.svg","asset_sha256":"8cb6996d952f36e6bfab76f13aece8eafa528f44dc40f5ee4b680b0a57ac4ebe","caption":"GaAs spacer layer. temperature: 580 °C. Recipe-level reported vessel: solid-source MBE reactor. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

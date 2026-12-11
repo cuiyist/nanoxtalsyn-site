@@ -1,13 +1,1 @@
-{
-  "record_id": "pu2016-acscentsci-5b00327-mn-znse-d-dots-1",
-  "source_record_sha256": "f42875e174e9db3a22ce983a6c1ea6a37baae9d36571d48e9a3fdb5f50937f2f",
-  "bindings": [
-    {
-      "operation_id": "s01-add",
-      "asset_path": "assets/protocol/pu2016-acscentsci-5b00327-mn-znse-d-dots-1-s01-add.svg",
-      "asset_sha256": "ab696b50ca990f96821868f1f924b4777b376282a45b3b53bb2c1f634c4f269d",
-      "caption": "Add fatty amine to the Se-SUS. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"pu2016-acscentsci-5b00327-mn-znse-d-dots-1","source_record_sha256":"f42875e174e9db3a22ce983a6c1ea6a37baae9d36571d48e9a3fdb5f50937f2f","bindings":[{"operation_id":"s01-add","asset_path":"assets/protocol/pu2016-acscentsci-5b00327-mn-znse-d-dots-1-s01-add.svg","asset_sha256":"ab696b50ca990f96821868f1f924b4777b376282a45b3b53bb2c1f634c4f269d","caption":"Add fatty amine to the Se-SUS. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

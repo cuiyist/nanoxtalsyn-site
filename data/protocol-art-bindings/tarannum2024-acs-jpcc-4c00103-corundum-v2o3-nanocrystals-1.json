@@ -1,13 +1,1 @@
-{
-  "record_id": "tarannum2024-acs-jpcc-4c00103-corundum-v2o3-nanocrystals-1",
-  "source_record_sha256": "a8cc791bc68fd988f0bca3c401821054b37cc9f23bb36ed945504b7fd1d183e9",
-  "bindings": [
-    {
-      "operation_id": "s01-mix",
-      "asset_path": "assets/protocol/tarannum2024-acs-jpcc-4c00103-corundum-v2o3-nanocrystals-1-s01-mix.svg",
-      "asset_sha256": "5c673fb98ece3b2709f74db6080b67133aeeac815a5d9153b1cee4b5c00eaec1",
-      "caption": "Mixing benzyl alcohol, oleylamine, and heptadecane. temperature: 125 °C. Recipe-level reported vessel: 100 mL trineck flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"tarannum2024-acs-jpcc-4c00103-corundum-v2o3-nanocrystals-1","source_record_sha256":"a8cc791bc68fd988f0bca3c401821054b37cc9f23bb36ed945504b7fd1d183e9","bindings":[{"operation_id":"s01-mix","asset_path":"assets/protocol/tarannum2024-acs-jpcc-4c00103-corundum-v2o3-nanocrystals-1-s01-mix.svg","asset_sha256":"5c673fb98ece3b2709f74db6080b67133aeeac815a5d9153b1cee4b5c00eaec1","caption":"Mixing benzyl alcohol, oleylamine, and heptadecane. temperature: 125 °C. Recipe-level reported vessel: 100 mL trineck flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

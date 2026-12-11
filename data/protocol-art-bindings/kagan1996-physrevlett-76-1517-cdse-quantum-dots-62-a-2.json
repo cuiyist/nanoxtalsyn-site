@@ -1,13 +1,1 @@
-{
-  "record_id": "kagan1996-physrevlett-76-1517-cdse-quantum-dots-62-a-2",
-  "source_record_sha256": "439943b0faddec7fb37e830cfc38d81074492226a39eda5ddd22fc098bbbfbd8",
-  "bindings": [
-    {
-      "operation_id": "s01-synthesize",
-      "asset_path": "assets/protocol/kagan1996-physrevlett-76-1517-cdse-quantum-dots-62-a-2-s01-synthesize.svg",
-      "asset_sha256": "6c5458c88ef117e54a6f1dee96c0d8cb1e584f416c8f1508d2f5f7e1990283cc",
-      "caption": "CdSe quantum dots synthesized according to the method of Murray, Norri. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.1"
-    }
-  ]
-}
+{"record_id":"kagan1996-physrevlett-76-1517-cdse-quantum-dots-62-a-2","source_record_sha256":"439943b0faddec7fb37e830cfc38d81074492226a39eda5ddd22fc098bbbfbd8","bindings":[{"operation_id":"s01-synthesize","asset_path":"assets/protocol/kagan1996-physrevlett-76-1517-cdse-quantum-dots-62-a-2-s01-synthesize.svg","asset_sha256":"6c5458c88ef117e54a6f1dee96c0d8cb1e584f416c8f1508d2f5f7e1990283cc","caption":"CdSe quantum dots synthesized according to the method of Murray, Norri. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.1"}]}

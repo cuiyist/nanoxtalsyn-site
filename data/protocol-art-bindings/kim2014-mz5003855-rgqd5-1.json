@@ -1,13 +1,1 @@
-{
-  "record_id": "kim2014-mz5003855-rgqd5-1",
-  "source_record_sha256": "b5df56d0a06889a87e88c9a87e27735fba0dc6b2c24e88bc02a19f2180b1dcea",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/kim2014-mz5003855-rgqd5-1-s01-heat.svg",
-      "asset_sha256": "fd565f60cbe6d4c13e8366e291da6b79480fe4d7aae29404a83b32eacd5251ab",
-      "caption": "Thermal reduction of GQDs. temperature: 150 °C. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"kim2014-mz5003855-rgqd5-1","source_record_sha256":"b5df56d0a06889a87e88c9a87e27735fba0dc6b2c24e88bc02a19f2180b1dcea","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/kim2014-mz5003855-rgqd5-1-s01-heat.svg","asset_sha256":"fd565f60cbe6d4c13e8366e291da6b79480fe4d7aae29404a83b32eacd5251ab","caption":"Thermal reduction of GQDs. temperature: 150 °C. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

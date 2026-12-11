@@ -1,13 +1,1 @@
-{
-  "record_id": "zhou2011-cm202368w-mpa-stabilized-cdte-qds-1",
-  "source_record_sha256": "9dd2581f47d7efbd46eb3c7b39c39b9d0752ca5dd67617d6a407d80c687e113a",
-  "bindings": [
-    {
-      "operation_id": "s01-store",
-      "asset_path": "assets/protocol/zhou2011-cm202368w-mpa-stabilized-cdte-qds-1-s01-store.svg",
-      "asset_sha256": "f06bb51f6d847d04a2154a14edc56affc2b8e7e09b9be0db1442e73aacd2afb8",
-      "caption": "Store at room temperature for growth. duration: 2 h. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"zhou2011-cm202368w-mpa-stabilized-cdte-qds-1","source_record_sha256":"9dd2581f47d7efbd46eb3c7b39c39b9d0752ca5dd67617d6a407d80c687e113a","bindings":[{"operation_id":"s01-store","asset_path":"assets/protocol/zhou2011-cm202368w-mpa-stabilized-cdte-qds-1-s01-store.svg","asset_sha256":"f06bb51f6d847d04a2154a14edc56affc2b8e7e09b9be0db1442e73aacd2afb8","caption":"Store at room temperature for growth. duration: 2 h. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

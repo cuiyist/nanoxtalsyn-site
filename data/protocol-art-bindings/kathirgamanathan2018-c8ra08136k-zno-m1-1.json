@@ -1,13 +1,1 @@
-{
-  "record_id": "kathirgamanathan2018-c8ra08136k-zno-m1-1",
-  "source_record_sha256": "5463073fa42c72749c02ff52576a6457d33a21a9954395a5b386d7168eef4a62",
-  "bindings": [
-    {
-      "operation_id": "s01-anneal",
-      "asset_path": "assets/protocol/kathirgamanathan2018-c8ra08136k-zno-m1-1-s01-anneal.svg",
-      "asset_sha256": "6e110374aa71e4c1814296650f09d35bf442e63fec992d02402e75204aad11aa",
-      "caption": "ZnO film annealed at 60 °C in vacuum for 30 minutes. temperature: 60 °C. duration: 30 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"kathirgamanathan2018-c8ra08136k-zno-m1-1","source_record_sha256":"5463073fa42c72749c02ff52576a6457d33a21a9954395a5b386d7168eef4a62","bindings":[{"operation_id":"s01-anneal","asset_path":"assets/protocol/kathirgamanathan2018-c8ra08136k-zno-m1-1-s01-anneal.svg","asset_sha256":"6e110374aa71e4c1814296650f09d35bf442e63fec992d02402e75204aad11aa","caption":"ZnO film annealed at 60 °C in vacuum for 30 minutes. temperature: 60 °C. duration: 30 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

@@ -1,13 +1,1 @@
-{
-  "record_id": "heyn2007-1-2737123-gaas-quantum-dots-qds-with-55-facets-2",
-  "source_record_sha256": "13af56bd384417e420b13284d3d19ab9059a6f55753af24638d8360fa24b86fc",
-  "bindings": [
-    {
-      "operation_id": "s01-anneal",
-      "asset_path": "assets/protocol/heyn2007-1-2737123-gaas-quantum-dots-qds-with-55-facets-2-s01-anneal.svg",
-      "asset_sha256": "f072aeb692820ed9c4fe348a80852ae5e063bf75de1514456ed257ab3aedb287",
-      "caption": "Anneal under As pressure. temperature: 350 °C. duration: 10 min. Recipe-level reported vessel: solid source molecular beam epitaxy system. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"heyn2007-1-2737123-gaas-quantum-dots-qds-with-55-facets-2","source_record_sha256":"13af56bd384417e420b13284d3d19ab9059a6f55753af24638d8360fa24b86fc","bindings":[{"operation_id":"s01-anneal","asset_path":"assets/protocol/heyn2007-1-2737123-gaas-quantum-dots-qds-with-55-facets-2-s01-anneal.svg","asset_sha256":"f072aeb692820ed9c4fe348a80852ae5e063bf75de1514456ed257ab3aedb287","caption":"Anneal under As pressure. temperature: 350 °C. duration: 10 min. Recipe-level reported vessel: solid source molecular beam epitaxy system. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

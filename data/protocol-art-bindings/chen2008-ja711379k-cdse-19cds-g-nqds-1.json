@@ -1,13 +1,1 @@
-{
-  "record_id": "chen2008-ja711379k-cdse-19cds-g-nqds-1",
-  "source_record_sha256": "db400de8176dcc14fe63789b0f677f441dde782209767a5102f7e83cb9fd6ea0",
-  "bindings": [
-    {
-      "operation_id": "s01-grow",
-      "asset_path": "assets/protocol/chen2008-ja711379k-cdse-19cds-g-nqds-1-s01-grow.svg",
-      "asset_sha256": "3a1843cb2c533db3ddb6e51f9592225d4824b448fc65236cbc7f14378796d003",
-      "caption": "Grow CdS shell layers onto CdSe cores. duration: 5 d. Recipe-level reported vessel: not specified. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.1"
-    }
-  ]
-}
+{"record_id":"chen2008-ja711379k-cdse-19cds-g-nqds-1","source_record_sha256":"db400de8176dcc14fe63789b0f677f441dde782209767a5102f7e83cb9fd6ea0","bindings":[{"operation_id":"s01-grow","asset_path":"assets/protocol/chen2008-ja711379k-cdse-19cds-g-nqds-1-s01-grow.svg","asset_sha256":"3a1843cb2c533db3ddb6e51f9592225d4824b448fc65236cbc7f14378796d003","caption":"Grow CdS shell layers onto CdSe cores. duration: 5 d. Recipe-level reported vessel: not specified. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.1"}]}

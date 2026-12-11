@@ -1,13 +1,1 @@
-{
-  "record_id": "zhou2011-nn2024896-zns-mn-qds-1",
-  "source_record_sha256": "a7f0dd8b8fcf3b1040e567901368c7fe5fcfbeeb5951c1126b5a7fb48126e19d",
-  "bindings": [
-    {
-      "operation_id": "s01-incubate",
-      "asset_path": "assets/protocol/zhou2011-nn2024896-zns-mn-qds-1-s01-incubate.svg",
-      "asset_sha256": "35b9484bd1ae367ecd235e45767c2cb22f183a9905b863d5889062d222f1ebe3",
-      "caption": "Incubation at 37°C for 5 days. temperature: 37 °C. duration: 5 d. Recipe-level reported vessel: 18 mm diameter round-bottom test tube. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.5"
-    }
-  ]
-}
+{"record_id":"zhou2011-nn2024896-zns-mn-qds-1","source_record_sha256":"a7f0dd8b8fcf3b1040e567901368c7fe5fcfbeeb5951c1126b5a7fb48126e19d","bindings":[{"operation_id":"s01-incubate","asset_path":"assets/protocol/zhou2011-nn2024896-zns-mn-qds-1-s01-incubate.svg","asset_sha256":"35b9484bd1ae367ecd235e45767c2cb22f183a9905b863d5889062d222f1ebe3","caption":"Incubation at 37°C for 5 days. temperature: 37 °C. duration: 5 d. Recipe-level reported vessel: 18 mm diameter round-bottom test tube. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.5"}]}

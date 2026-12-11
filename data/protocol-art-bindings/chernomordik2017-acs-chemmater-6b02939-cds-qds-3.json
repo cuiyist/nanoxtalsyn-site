@@ -1,13 +1,1 @@
-{
-  "record_id": "chernomordik2017-acs-chemmater-6b02939-cds-qds-3",
-  "source_record_sha256": "642ba5421f337044ee83b7abc464652bc194ad1a1349ca51fcc3ee2a37acf37d",
-  "bindings": [
-    {
-      "operation_id": "s01-mix",
-      "asset_path": "assets/protocol/chernomordik2017-acs-chemmater-6b02939-cds-qds-3-s01-mix.svg",
-      "asset_sha256": "0a572fa48b7822c1d89f975353202d95df07e4df6ef6e17ce07951a43110d1d7",
-      "caption": "Prepare precursor solution by mixing CdO, OA, and ODE. temperature: 260 °C. Recipe-level reported vessel: 100 mL round-bottom flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.6"
-    }
-  ]
-}
+{"record_id":"chernomordik2017-acs-chemmater-6b02939-cds-qds-3","source_record_sha256":"642ba5421f337044ee83b7abc464652bc194ad1a1349ca51fcc3ee2a37acf37d","bindings":[{"operation_id":"s01-mix","asset_path":"assets/protocol/chernomordik2017-acs-chemmater-6b02939-cds-qds-3-s01-mix.svg","asset_sha256":"0a572fa48b7822c1d89f975353202d95df07e4df6ef6e17ce07951a43110d1d7","caption":"Prepare precursor solution by mixing CdO, OA, and ODE. temperature: 260 °C. Recipe-level reported vessel: 100 mL round-bottom flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.6"}]}

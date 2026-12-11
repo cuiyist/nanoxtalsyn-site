@@ -1,13 +1,1 @@
-{
-  "record_id": "breus2007-jp075848p-cdse-zns-core-shell-quantum-dots-1",
-  "source_record_sha256": "46e4a2bf96db8348fe705b4625642eb5c7cae47690199db40f470dfc1a2f4400",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/breus2007-jp075848p-cdse-zns-core-shell-quantum-dots-1-s01-heat.svg",
-      "asset_sha256": "849134ec8f7a8d814f1a22a4c3eb6c8412163bb578aadfc7a213b284d3c34d3d",
-      "caption": "Heat CdO and stearic acid to 190-210 °C under argon. temperature: 190 °C. Recipe-level reported vessel: three-neck flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"breus2007-jp075848p-cdse-zns-core-shell-quantum-dots-1","source_record_sha256":"46e4a2bf96db8348fe705b4625642eb5c7cae47690199db40f470dfc1a2f4400","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/breus2007-jp075848p-cdse-zns-core-shell-quantum-dots-1-s01-heat.svg","asset_sha256":"849134ec8f7a8d814f1a22a4c3eb6c8412163bb578aadfc7a213b284d3c34d3d","caption":"Heat CdO and stearic acid to 190-210 °C under argon. temperature: 190 °C. Recipe-level reported vessel: three-neck flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

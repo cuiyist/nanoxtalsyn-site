@@ -1,13 +1,1 @@
-{
-  "record_id": "springholz2003-1-1539279-pbse-pb1-xeuxte-quantum-dot-superlattice-1",
-  "source_record_sha256": "514576823292de07770d2171e165e53f2d20c390e2c779e563101f90e2cd9b27",
-  "bindings": [
-    {
-      "operation_id": "s01-grow",
-      "asset_path": "assets/protocol/springholz2003-1-1539279-pbse-pb1-xeuxte-quantum-dot-superlattice-1-s01-grow.svg",
-      "asset_sha256": "2a1101e43b90c43bfe7e37346428421378818eb1304386e866e7a503a20ab784",
-      "caption": "Grow PbSe quantum dot superlattices with varying PbSe layer thickness. temperature: 360 °C. Recipe-level reported vessel: molecular beam epitaxy system. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"springholz2003-1-1539279-pbse-pb1-xeuxte-quantum-dot-superlattice-1","source_record_sha256":"514576823292de07770d2171e165e53f2d20c390e2c779e563101f90e2cd9b27","bindings":[{"operation_id":"s01-grow","asset_path":"assets/protocol/springholz2003-1-1539279-pbse-pb1-xeuxte-quantum-dot-superlattice-1-s01-grow.svg","asset_sha256":"2a1101e43b90c43bfe7e37346428421378818eb1304386e866e7a503a20ab784","caption":"Grow PbSe quantum dot superlattices with varying PbSe layer thickness. temperature: 360 °C. Recipe-level reported vessel: molecular beam epitaxy system. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

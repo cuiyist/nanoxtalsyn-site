@@ -1,13 +1,1 @@
-{
-  "record_id": "chen2016-acssuschemeng-6b00490-lg-pbs-qds-3rd-batch-3",
-  "source_record_sha256": "721b84b49f45f96bc273bc3818073e778c03fdfdcc0b50a067e08858274cb4c6",
-  "bindings": [
-    {
-      "operation_id": "s01-mix",
-      "asset_path": "assets/protocol/chen2016-acssuschemeng-6b00490-lg-pbs-qds-3rd-batch-3-s01-mix.svg",
-      "asset_sha256": "fc9194921ebb846f8ce317d6ed9438353b759d7b7d1922275917a23dc560b24f",
-      "caption": "Mixing of Pb(OAc)2 and LG. Recipe-level reported vessel: microwave unit. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"chen2016-acssuschemeng-6b00490-lg-pbs-qds-3rd-batch-3","source_record_sha256":"721b84b49f45f96bc273bc3818073e778c03fdfdcc0b50a067e08858274cb4c6","bindings":[{"operation_id":"s01-mix","asset_path":"assets/protocol/chen2016-acssuschemeng-6b00490-lg-pbs-qds-3rd-batch-3-s01-mix.svg","asset_sha256":"fc9194921ebb846f8ce317d6ed9438353b759d7b7d1922275917a23dc560b24f","caption":"Mixing of Pb(OAc)2 and LG. Recipe-level reported vessel: microwave unit. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

@@ -1,13 +1,1 @@
-{
-  "record_id": "liu2010-b918759f-geo2-nanocubes-2",
-  "source_record_sha256": "bceff0a5cfa235a85f1e7c7a835feda6ff468cc2a7a850b287ff01e100faad55",
-  "bindings": [
-    {
-      "operation_id": "s01-ablate",
-      "asset_path": "assets/protocol/liu2010-b918759f-geo2-nanocubes-2-s01-ablate.svg",
-      "asset_sha256": "b05a439bd95c36ced6cb563e099d3a560e6c6cee0e31d106992a568d76578d93",
-      "caption": "Pulsed-laser ablation of the solid target. Recipe-level reported vessel: quartz chamber. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"liu2010-b918759f-geo2-nanocubes-2","source_record_sha256":"bceff0a5cfa235a85f1e7c7a835feda6ff468cc2a7a850b287ff01e100faad55","bindings":[{"operation_id":"s01-ablate","asset_path":"assets/protocol/liu2010-b918759f-geo2-nanocubes-2-s01-ablate.svg","asset_sha256":"b05a439bd95c36ced6cb563e099d3a560e6c6cee0e31d106992a568d76578d93","caption":"Pulsed-laser ablation of the solid target. Recipe-level reported vessel: quartz chamber. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

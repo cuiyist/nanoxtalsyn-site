@@ -1,13 +1,1 @@
-{
-  "record_id": "cui2006-1-2201047-pbse-nqds-p3ht-hybrid-photovoltaic-devic-1",
-  "source_record_sha256": "458778ccae0047480410b5e35b106dfee51845de834a8015fd8e158f23c616e1",
-  "bindings": [
-    {
-      "operation_id": "s01-evaporate",
-      "asset_path": "assets/protocol/cui2006-1-2201047-pbse-nqds-p3ht-hybrid-photovoltaic-devic-1-s01-evaporate.svg",
-      "asset_sha256": "9c4131073204b26ce7f47554b3a1fcb8e693136aae51dc0d997bfddeefa7d7cf",
-      "caption": "An aluminum electrode was thermally evaporated through a shadow mask.. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"cui2006-1-2201047-pbse-nqds-p3ht-hybrid-photovoltaic-devic-1","source_record_sha256":"458778ccae0047480410b5e35b106dfee51845de834a8015fd8e158f23c616e1","bindings":[{"operation_id":"s01-evaporate","asset_path":"assets/protocol/cui2006-1-2201047-pbse-nqds-p3ht-hybrid-photovoltaic-devic-1-s01-evaporate.svg","asset_sha256":"9c4131073204b26ce7f47554b3a1fcb8e693136aae51dc0d997bfddeefa7d7cf","caption":"An aluminum electrode was thermally evaporated through a shadow mask.. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

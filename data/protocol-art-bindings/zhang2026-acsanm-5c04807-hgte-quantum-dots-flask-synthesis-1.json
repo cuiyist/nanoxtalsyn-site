@@ -1,13 +1,1 @@
-{
-  "record_id": "zhang2026-acsanm-5c04807-hgte-quantum-dots-flask-synthesis-1",
-  "source_record_sha256": "0144e6ed7cf0733e5f764b7f579b0d07095a03fcde3fe9f2c734577877d475b8",
-  "bindings": [
-    {
-      "operation_id": "s01-mix",
-      "asset_path": "assets/protocol/zhang2026-acsanm-5c04807-hgte-quantum-dots-flask-synthesis-1-s01-mix.svg",
-      "asset_sha256": "973e87eb215b0da724701ef14e222bd6e3004d980c466750df2fefd20a066491",
-      "caption": "Mix mercury and Te precursors in a flask. Recipe-level reported vessel: flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"zhang2026-acsanm-5c04807-hgte-quantum-dots-flask-synthesis-1","source_record_sha256":"0144e6ed7cf0733e5f764b7f579b0d07095a03fcde3fe9f2c734577877d475b8","bindings":[{"operation_id":"s01-mix","asset_path":"assets/protocol/zhang2026-acsanm-5c04807-hgte-quantum-dots-flask-synthesis-1-s01-mix.svg","asset_sha256":"973e87eb215b0da724701ef14e222bd6e3004d980c466750df2fefd20a066491","caption":"Mix mercury and Te precursors in a flask. Recipe-level reported vessel: flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

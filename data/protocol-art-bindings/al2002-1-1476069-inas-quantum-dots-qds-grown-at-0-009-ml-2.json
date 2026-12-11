@@ -1,13 +1,1 @@
-{
-  "record_id": "al2002-1-1476069-inas-quantum-dots-qds-grown-at-0-009-ml-2",
-  "source_record_sha256": "e6574913d1945ca8832eb03f757eeaa2300b996a3e76c4a6824b3bd2b44fb96c",
-  "bindings": [
-    {
-      "operation_id": "s01-deposit",
-      "asset_path": "assets/protocol/al2002-1-1476069-inas-quantum-dots-qds-grown-at-0-009-ml-2-s01-deposit.svg",
-      "asset_sha256": "16c1dc890711a0c7674bd5ffa8c890b6342953ed57d00ed68dc2ed657bed0ec0",
-      "caption": "Deposit InAs on GaAs/AlAs buffer layer. Recipe-level reported vessel: solid source molecular beam epitaxy system. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"al2002-1-1476069-inas-quantum-dots-qds-grown-at-0-009-ml-2","source_record_sha256":"e6574913d1945ca8832eb03f757eeaa2300b996a3e76c4a6824b3bd2b44fb96c","bindings":[{"operation_id":"s01-deposit","asset_path":"assets/protocol/al2002-1-1476069-inas-quantum-dots-qds-grown-at-0-009-ml-2-s01-deposit.svg","asset_sha256":"16c1dc890711a0c7674bd5ffa8c890b6342953ed57d00ed68dc2ed657bed0ec0","caption":"Deposit InAs on GaAs/AlAs buffer layer. Recipe-level reported vessel: solid source molecular beam epitaxy system. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

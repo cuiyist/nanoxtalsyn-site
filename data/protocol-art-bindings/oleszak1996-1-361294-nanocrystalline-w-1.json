@@ -1,13 +1,1 @@
-{
-  "record_id": "oleszak1996-1-361294-nanocrystalline-w-1",
-  "source_record_sha256": "03a71a56ea0a4699c8723785480992897975eef8ea6f5e6c8da2c20d227628c2",
-  "bindings": [
-    {
-      "operation_id": "s01-mill",
-      "asset_path": "assets/protocol/oleszak1996-1-361294-nanocrystalline-w-1-s01-mill.svg",
-      "asset_sha256": "91367fa33c3ac896c194370cc1883b50273ef1350a33427b889693a1e23dfcc1",
-      "caption": "Ball milling process. duration: 600 h. Recipe-level reported vessel: cylindrical stainless steel vial of inner diameter 130 mm and height 128 mm. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"oleszak1996-1-361294-nanocrystalline-w-1","source_record_sha256":"03a71a56ea0a4699c8723785480992897975eef8ea6f5e6c8da2c20d227628c2","bindings":[{"operation_id":"s01-mill","asset_path":"assets/protocol/oleszak1996-1-361294-nanocrystalline-w-1-s01-mill.svg","asset_sha256":"91367fa33c3ac896c194370cc1883b50273ef1350a33427b889693a1e23dfcc1","caption":"Ball milling process. duration: 600 h. Recipe-level reported vessel: cylindrical stainless steel vial of inner diameter 130 mm and height 128 mm. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

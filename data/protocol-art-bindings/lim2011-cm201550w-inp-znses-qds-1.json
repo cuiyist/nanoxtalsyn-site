@@ -1,13 +1,1 @@
-{
-  "record_id": "lim2011-cm201550w-inp-znses-qds-1",
-  "source_record_sha256": "ce19320ec809e549029062592d8428907d661b2effe0a3b5d6a9b403d7c63f96",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/lim2011-cm201550w-inp-znses-qds-1-s01-heat.svg",
-      "asset_sha256": "d666adbc63459adcbf0b29ec5be615ef2fffedd834b931a5e1fba6826ff71494",
-      "caption": "Heating up from 200 to 300 °C. temperature: 300 °C. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"lim2011-cm201550w-inp-znses-qds-1","source_record_sha256":"ce19320ec809e549029062592d8428907d661b2effe0a3b5d6a9b403d7c63f96","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/lim2011-cm201550w-inp-znses-qds-1-s01-heat.svg","asset_sha256":"d666adbc63459adcbf0b29ec5be615ef2fffedd834b931a5e1fba6826ff71494","caption":"Heating up from 200 to 300 °C. temperature: 300 °C. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

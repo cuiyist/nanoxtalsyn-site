@@ -1,13 +1,1 @@
-{
-  "record_id": "frase1999-1-370517-ni3fe-annealed-at-265-c-2",
-  "source_record_sha256": "ec799010489ebfdce3257cfe4ec9095a09b370d2ddb56055c21e578a2b023989",
-  "bindings": [
-    {
-      "operation_id": "s01-annealing",
-      "asset_path": "assets/protocol/frase1999-1-370517-ni3fe-annealed-at-265-c-2-s01-annealing.svg",
-      "asset_sha256": "6321f07ac68a818bca55bbaa931d141ad460d97f1466dbbe382cfd27edfdd969",
-      "caption": "Annealing of as-milled powder. temperature: 265 °C. duration: 90 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"frase1999-1-370517-ni3fe-annealed-at-265-c-2","source_record_sha256":"ec799010489ebfdce3257cfe4ec9095a09b370d2ddb56055c21e578a2b023989","bindings":[{"operation_id":"s01-annealing","asset_path":"assets/protocol/frase1999-1-370517-ni3fe-annealed-at-265-c-2-s01-annealing.svg","asset_sha256":"6321f07ac68a818bca55bbaa931d141ad460d97f1466dbbe382cfd27edfdd969","caption":"Annealing of as-milled powder. temperature: 265 °C. duration: 90 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

@@ -1,13 +1,1 @@
-{
-  "record_id": "brock1999-jp991009u-tba-manganese-oxide-colloid-4",
-  "source_record_sha256": "8f5101956f8a9c6a74392c915eb716f7174e3e602e24abce69933b8db5071e3c",
-  "bindings": [
-    {
-      "operation_id": "s01-dissolve",
-      "asset_path": "assets/protocol/brock1999-jp991009u-tba-manganese-oxide-colloid-4-s01-dissolve.svg",
-      "asset_sha256": "4b02a3d2293da069b95f55ef65e837dc8bd2fb112440ee48eba735d74177415f",
-      "caption": "Dissolve TBA bromide in DDW. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"brock1999-jp991009u-tba-manganese-oxide-colloid-4","source_record_sha256":"8f5101956f8a9c6a74392c915eb716f7174e3e602e24abce69933b8db5071e3c","bindings":[{"operation_id":"s01-dissolve","asset_path":"assets/protocol/brock1999-jp991009u-tba-manganese-oxide-colloid-4-s01-dissolve.svg","asset_sha256":"4b02a3d2293da069b95f55ef65e837dc8bd2fb112440ee48eba735d74177415f","caption":"Dissolve TBA bromide in DDW. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

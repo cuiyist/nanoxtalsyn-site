@@ -1,13 +1,1 @@
-{
-  "record_id": "schmidt1999-a-1010068903324-palladium-nanoparticles-1",
-  "source_record_sha256": "d493e747a253a57cde9754c9846a5c8fead97581c38f8cd1bc31671b6aa8656b",
-  "bindings": [
-    {
-      "operation_id": "s01-equilibrate",
-      "asset_path": "assets/protocol/schmidt1999-a-1010068903324-palladium-nanoparticles-1-s01-equilibrate.svg",
-      "asset_sha256": "4c85ea96fa21e44788f5ba39d34961bb83d46ef0c08569366b1d8bbd2c1729fa",
-      "caption": "Equilibrate microemulsions to 25°C. temperature: 25 °C. Recipe-level reported vessel: 200 mL glassy tank with four baffles and a four pitched blade turbine impeller. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.4"
-    }
-  ]
-}
+{"record_id":"schmidt1999-a-1010068903324-palladium-nanoparticles-1","source_record_sha256":"d493e747a253a57cde9754c9846a5c8fead97581c38f8cd1bc31671b6aa8656b","bindings":[{"operation_id":"s01-equilibrate","asset_path":"assets/protocol/schmidt1999-a-1010068903324-palladium-nanoparticles-1-s01-equilibrate.svg","asset_sha256":"4c85ea96fa21e44788f5ba39d34961bb83d46ef0c08569366b1d8bbd2c1729fa","caption":"Equilibrate microemulsions to 25°C. temperature: 25 °C. Recipe-level reported vessel: 200 mL glassy tank with four baffles and a four pitched blade turbine impeller. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.4"}]}

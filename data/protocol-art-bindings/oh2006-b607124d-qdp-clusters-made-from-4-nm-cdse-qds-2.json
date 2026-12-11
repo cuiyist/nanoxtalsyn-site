@@ -1,13 +1,1 @@
-{
-  "record_id": "oh2006-b607124d-qdp-clusters-made-from-4-nm-cdse-qds-2",
-  "source_record_sha256": "9da640423c9cc05b29090fd5f04e3aca887f96f53fe65314a91b89736fadba06",
-  "bindings": [
-    {
-      "operation_id": "s01-inject",
-      "asset_path": "assets/protocol/oh2006-b607124d-qdp-clusters-made-from-4-nm-cdse-qds-2-s01-inject.svg",
-      "asset_sha256": "7d01ded432f3e8abff5d14a8a4a9394cc794a11fa18a75a498b6d8b74dcc5aaa",
-      "caption": "Inject Cd and Se precursors. Recipe-level reported vessel: reaction vessel. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"oh2006-b607124d-qdp-clusters-made-from-4-nm-cdse-qds-2","source_record_sha256":"9da640423c9cc05b29090fd5f04e3aca887f96f53fe65314a91b89736fadba06","bindings":[{"operation_id":"s01-inject","asset_path":"assets/protocol/oh2006-b607124d-qdp-clusters-made-from-4-nm-cdse-qds-2-s01-inject.svg","asset_sha256":"7d01ded432f3e8abff5d14a8a4a9394cc794a11fa18a75a498b6d8b74dcc5aaa","caption":"Inject Cd and Se precursors. Recipe-level reported vessel: reaction vessel. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

@@ -1,13 +1,1 @@
-{
-  "record_id": "rownaghi2011-ie201549j-nano-zsm-5-1",
-  "source_record_sha256": "1bb94b27f279416c0cdabaea3911f0ee5d13ee0eaef52e551e894374ed142d7a",
-  "bindings": [
-    {
-      "operation_id": "s01-calcine",
-      "asset_path": "assets/protocol/rownaghi2011-ie201549j-nano-zsm-5-1-s01-calcine.svg",
-      "asset_sha256": "64718dc74ec92f8ddffc6cf2b387c0e90cb494df4fe4faf08b46cd6384152cb5",
-      "caption": "Calcine at 500 ˚C in air to remove template molecules. temperature: 500 °C. duration: 16 h. Recipe-level reported vessel: Teflon-lined stainless steel autoclave. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"rownaghi2011-ie201549j-nano-zsm-5-1","source_record_sha256":"1bb94b27f279416c0cdabaea3911f0ee5d13ee0eaef52e551e894374ed142d7a","bindings":[{"operation_id":"s01-calcine","asset_path":"assets/protocol/rownaghi2011-ie201549j-nano-zsm-5-1-s01-calcine.svg","asset_sha256":"64718dc74ec92f8ddffc6cf2b387c0e90cb494df4fe4faf08b46cd6384152cb5","caption":"Calcine at 500 ˚C in air to remove template molecules. temperature: 500 °C. duration: 16 h. Recipe-level reported vessel: Teflon-lined stainless steel autoclave. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

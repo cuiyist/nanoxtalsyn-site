@@ -1,13 +1,1 @@
-{
-  "record_id": "shen2019-acs-chemmater-8b04727-hgse-cdse-core-shell-2",
-  "source_record_sha256": "016d067310f8dcba00d9809662af8a0c2d9144a83e96de4e985af78dbd249905",
-  "bindings": [
-    {
-      "operation_id": "s01-degas",
-      "asset_path": "assets/protocol/shen2019-acs-chemmater-8b04727-hgse-cdse-core-shell-2-s01-degas.svg",
-      "asset_sha256": "144c5ebd21445054ca40d3dfa633d8b0b557394aef16b158a642b49b03a4331e",
-      "caption": "Degas flask. duration: 30 min. Recipe-level reported vessel: three-neck flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"shen2019-acs-chemmater-8b04727-hgse-cdse-core-shell-2","source_record_sha256":"016d067310f8dcba00d9809662af8a0c2d9144a83e96de4e985af78dbd249905","bindings":[{"operation_id":"s01-degas","asset_path":"assets/protocol/shen2019-acs-chemmater-8b04727-hgse-cdse-core-shell-2-s01-degas.svg","asset_sha256":"144c5ebd21445054ca40d3dfa633d8b0b557394aef16b158a642b49b03a4331e","caption":"Degas flask. duration: 30 min. Recipe-level reported vessel: three-neck flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

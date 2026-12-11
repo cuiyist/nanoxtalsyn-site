@@ -1,13 +1,1 @@
-{
-  "record_id": "provided2014-nl500932q-h-terminated-si-ncs-with-f4-tcnq-1",
-  "source_record_sha256": "314bc5f605f6d83ed81be46cfe0afb29d0bf5406ba92165c50f7d2e1367cd7cf",
-  "bindings": [
-    {
-      "operation_id": "s01-dope",
-      "asset_path": "assets/protocol/provided2014-nl500932q-h-terminated-si-ncs-with-f4-tcnq-1-s01-dope.svg",
-      "asset_sha256": "e02669d8c163833157cac6fa64d2a6bb378f41524014856a39bd9eca59c95dd0",
-      "caption": "Add F4-TCNQ to chlorobenzene. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"provided2014-nl500932q-h-terminated-si-ncs-with-f4-tcnq-1","source_record_sha256":"314bc5f605f6d83ed81be46cfe0afb29d0bf5406ba92165c50f7d2e1367cd7cf","bindings":[{"operation_id":"s01-dope","asset_path":"assets/protocol/provided2014-nl500932q-h-terminated-si-ncs-with-f4-tcnq-1-s01-dope.svg","asset_sha256":"e02669d8c163833157cac6fa64d2a6bb378f41524014856a39bd9eca59c95dd0","caption":"Add F4-TCNQ to chlorobenzene. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

@@ -1,13 +1,1 @@
-{
-  "record_id": "saucedo-zeni2004-1-1705577-inas-quantum-dots-qds-on-gaas-100-surfac-1",
-  "source_record_sha256": "81e78e95155f2a32ee14ed5461bd54f42e78d1044183f0b2e8dc1d0b30c86e4b",
-  "bindings": [
-    {
-      "operation_id": "s01-deposit",
-      "asset_path": "assets/protocol/saucedo-zeni2004-1-1705577-inas-quantum-dots-qds-on-gaas-100-surfac-1-s01-deposit.svg",
-      "asset_sha256": "98855ae778f672f3642ce1902712d781bcfab55af5fb44f65c3c94254a17bd55",
-      "caption": "InAs deposition at 500 °C. temperature: 500 °C. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"saucedo-zeni2004-1-1705577-inas-quantum-dots-qds-on-gaas-100-surfac-1","source_record_sha256":"81e78e95155f2a32ee14ed5461bd54f42e78d1044183f0b2e8dc1d0b30c86e4b","bindings":[{"operation_id":"s01-deposit","asset_path":"assets/protocol/saucedo-zeni2004-1-1705577-inas-quantum-dots-qds-on-gaas-100-surfac-1-s01-deposit.svg","asset_sha256":"98855ae778f672f3642ce1902712d781bcfab55af5fb44f65c3c94254a17bd55","caption":"InAs deposition at 500 °C. temperature: 500 °C. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

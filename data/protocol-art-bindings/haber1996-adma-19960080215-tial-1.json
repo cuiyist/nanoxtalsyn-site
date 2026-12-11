@@ -1,13 +1,1 @@
-{
-  "record_id": "haber1996-adma-19960080215-tial-1",
-  "source_record_sha256": "6b5ee13b93785c10b2f403a7dbbdf7c1d0f9db1dd9e980755d844d79c8d52827",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/haber1996-adma-19960080215-tial-1-s01-heat.svg",
-      "asset_sha256": "e2965bb59e6cba320e9bff65e0d279ae5551c77315cc2b2e54c81618909782c6",
-      "caption": "Heating the precipitates in the solid state at 550°C. temperature: 550 °C. Recipe-level reported vessel: slurry in refluxing mesitylene. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"haber1996-adma-19960080215-tial-1","source_record_sha256":"6b5ee13b93785c10b2f403a7dbbdf7c1d0f9db1dd9e980755d844d79c8d52827","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/haber1996-adma-19960080215-tial-1-s01-heat.svg","asset_sha256":"e2965bb59e6cba320e9bff65e0d279ae5551c77315cc2b2e54c81618909782c6","caption":"Heating the precipitates in the solid state at 550°C. temperature: 550 °C. Recipe-level reported vessel: slurry in refluxing mesitylene. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

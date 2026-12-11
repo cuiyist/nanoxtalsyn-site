@@ -1,13 +1,1 @@
-{
-  "record_id": "raab2003-physrevb-67-165321-pbse-quantum-dot-superlattices-with-420-5",
-  "source_record_sha256": "8c0f4951ea62d41324a66319f7d424b2874db89da0c1152a77f734e9d21923a9",
-  "bindings": [
-    {
-      "operation_id": "s01-grow",
-      "asset_path": "assets/protocol/raab2003-physrevb-67-165321-pbse-quantum-dot-superlattices-with-420-5-s01-grow.svg",
-      "asset_sha256": "6ba64f3c5f4567a2d99c5b880eec67400f6342bc9241251bd965f9b765bee4cd",
-      "caption": "Grow PbSe quantum dot superlattices. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.1"
-    }
-  ]
-}
+{"record_id":"raab2003-physrevb-67-165321-pbse-quantum-dot-superlattices-with-420-5","source_record_sha256":"8c0f4951ea62d41324a66319f7d424b2874db89da0c1152a77f734e9d21923a9","bindings":[{"operation_id":"s01-grow","asset_path":"assets/protocol/raab2003-physrevb-67-165321-pbse-quantum-dot-superlattices-with-420-5-s01-grow.svg","asset_sha256":"6ba64f3c5f4567a2d99c5b880eec67400f6342bc9241251bd965f9b765bee4cd","caption":"Grow PbSe quantum dot superlattices. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.1"}]}

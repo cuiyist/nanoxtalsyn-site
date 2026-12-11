@@ -1,13 +1,1 @@
-{
-  "record_id": "brock1999-jp991009u-tea-manganese-oxide-colloid-2",
-  "source_record_sha256": "e8ebc5a4caadf26f2d9e3ec9c5f62a43a09d984486de5bd19f67cebc3b4c4e10",
-  "bindings": [
-    {
-      "operation_id": "s01-dissolve",
-      "asset_path": "assets/protocol/brock1999-jp991009u-tea-manganese-oxide-colloid-2-s01-dissolve.svg",
-      "asset_sha256": "b2ece0a7bfbc661c3681dd2851548f31e335809adf1dacff13e15a30b93cfe98",
-      "caption": "Dissolve TEABr in DDW. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"brock1999-jp991009u-tea-manganese-oxide-colloid-2","source_record_sha256":"e8ebc5a4caadf26f2d9e3ec9c5f62a43a09d984486de5bd19f67cebc3b4c4e10","bindings":[{"operation_id":"s01-dissolve","asset_path":"assets/protocol/brock1999-jp991009u-tea-manganese-oxide-colloid-2-s01-dissolve.svg","asset_sha256":"b2ece0a7bfbc661c3681dd2851548f31e335809adf1dacff13e15a30b93cfe98","caption":"Dissolve TEABr in DDW. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

@@ -1,13 +1,1 @@
-{
-  "record_id": "yazdanparast2020-acs-cgd-9b01007-cdse1xsx-nanocrystals-1",
-  "source_record_sha256": "6a25466ecda1f90732e16be8331bad671c4fbad7fcc442cbab54fed19bbadc9d",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/yazdanparast2020-acs-cgd-9b01007-cdse1xsx-nanocrystals-1-s01-heat.svg",
-      "asset_sha256": "7f937f41b5200b37b028646b808faed4891178a87e2012b97b14bc3868251194",
-      "caption": "Heating to form Cd(oleate)2. Recipe-level reported vessel: microwave vial. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.7"
-    }
-  ]
-}
+{"record_id":"yazdanparast2020-acs-cgd-9b01007-cdse1xsx-nanocrystals-1","source_record_sha256":"6a25466ecda1f90732e16be8331bad671c4fbad7fcc442cbab54fed19bbadc9d","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/yazdanparast2020-acs-cgd-9b01007-cdse1xsx-nanocrystals-1-s01-heat.svg","asset_sha256":"7f937f41b5200b37b028646b808faed4891178a87e2012b97b14bc3868251194","caption":"Heating to form Cd(oleate)2. Recipe-level reported vessel: microwave vial. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.7"}]}

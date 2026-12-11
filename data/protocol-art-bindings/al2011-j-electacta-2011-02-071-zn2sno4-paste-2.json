@@ -1,13 +1,1 @@
-{
-  "record_id": "al2011-j-electacta-2011-02-071-zn2sno4-paste-2",
-  "source_record_sha256": "7a0a00b56104c6bdef7b3d51f2ad3be4132475199f3543e3859dc62710fcadd2",
-  "bindings": [
-    {
-      "operation_id": "s01-disperse",
-      "asset_path": "assets/protocol/al2011-j-electacta-2011-02-071-zn2sno4-paste-2-s01-disperse.svg",
-      "asset_sha256": "8e6c2cd88c30088db72b6a939f6133b66c57550048d41448369035ce93315386",
-      "caption": "Disperse the mixture with a homogenizer. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"al2011-j-electacta-2011-02-071-zn2sno4-paste-2","source_record_sha256":"7a0a00b56104c6bdef7b3d51f2ad3be4132475199f3543e3859dc62710fcadd2","bindings":[{"operation_id":"s01-disperse","asset_path":"assets/protocol/al2011-j-electacta-2011-02-071-zn2sno4-paste-2-s01-disperse.svg","asset_sha256":"8e6c2cd88c30088db72b6a939f6133b66c57550048d41448369035ce93315386","caption":"Disperse the mixture with a homogenizer. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

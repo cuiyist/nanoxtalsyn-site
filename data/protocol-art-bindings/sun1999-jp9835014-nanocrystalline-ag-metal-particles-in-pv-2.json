@@ -1,13 +1,1 @@
-{
-  "record_id": "sun1999-jp9835014-nanocrystalline-ag-metal-particles-in-pv-2",
-  "source_record_sha256": "854cc2dc032f364899fe7998cc4b57111b139143b4fe6034b3312511dae565d6",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/sun1999-jp9835014-nanocrystalline-ag-metal-particles-in-pv-2-s01-heat.svg",
-      "asset_sha256": "faa673271a1c2084d5fb0cba3663ab41dd0690b2dee9706d50b1fc39355b45bb",
-      "caption": "Heat solution to 160 °C. temperature: 160 °C. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"sun1999-jp9835014-nanocrystalline-ag-metal-particles-in-pv-2","source_record_sha256":"854cc2dc032f364899fe7998cc4b57111b139143b4fe6034b3312511dae565d6","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/sun1999-jp9835014-nanocrystalline-ag-metal-particles-in-pv-2-s01-heat.svg","asset_sha256":"faa673271a1c2084d5fb0cba3663ab41dd0690b2dee9706d50b1fc39355b45bb","caption":"Heat solution to 160 °C. temperature: 160 °C. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

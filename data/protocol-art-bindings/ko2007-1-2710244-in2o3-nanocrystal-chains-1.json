@@ -1,13 +1,1 @@
-{
-  "record_id": "ko2007-1-2710244-in2o3-nanocrystal-chains-1",
-  "source_record_sha256": "49bf0801a6b5911f90b6af3d02d96e98de4f91968a72f16b8c1ac8a971ac10c4",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/ko2007-1-2710244-in2o3-nanocrystal-chains-1-s01-heat.svg",
-      "asset_sha256": "bdf69a27fe07e5d747c90b9f97423296808076b2c2eb8b6ef15412f3e54255c3",
-      "caption": "Grow nanochains in vacuum furnace. temperature: 900 °C. duration: 6 h. Recipe-level reported vessel: two-zone vacuum furnace. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"ko2007-1-2710244-in2o3-nanocrystal-chains-1","source_record_sha256":"49bf0801a6b5911f90b6af3d02d96e98de4f91968a72f16b8c1ac8a971ac10c4","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/ko2007-1-2710244-in2o3-nanocrystal-chains-1-s01-heat.svg","asset_sha256":"bdf69a27fe07e5d747c90b9f97423296808076b2c2eb8b6ef15412f3e54255c3","caption":"Grow nanochains in vacuum furnace. temperature: 900 °C. duration: 6 h. Recipe-level reported vessel: two-zone vacuum furnace. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

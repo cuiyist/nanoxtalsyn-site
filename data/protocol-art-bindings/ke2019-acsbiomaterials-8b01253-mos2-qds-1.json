@@ -1,13 +1,1 @@
-{
-  "record_id": "ke2019-acsbiomaterials-8b01253-mos2-qds-1",
-  "source_record_sha256": "8dc97e5a1875b0ecdf2bbe7c374e1787b136b4b1c2e931726fd605a66af04f42",
-  "bindings": [
-    {
-      "operation_id": "s01-ultrafiltration",
-      "asset_path": "assets/protocol/ke2019-acsbiomaterials-8b01253-mos2-qds-1-s01-ultrafiltration.svg",
-      "asset_sha256": "8c21d0f6f5b53f07b193eb6db292064369ef4a43b061e7f70e7d05e5bccd0d4b",
-      "caption": "Separate the supernatant by ultrafiltration. duration: 1 d. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"ke2019-acsbiomaterials-8b01253-mos2-qds-1","source_record_sha256":"8dc97e5a1875b0ecdf2bbe7c374e1787b136b4b1c2e931726fd605a66af04f42","bindings":[{"operation_id":"s01-ultrafiltration","asset_path":"assets/protocol/ke2019-acsbiomaterials-8b01253-mos2-qds-1-s01-ultrafiltration.svg","asset_sha256":"8c21d0f6f5b53f07b193eb6db292064369ef4a43b061e7f70e7d05e5bccd0d4b","caption":"Separate the supernatant by ultrafiltration. duration: 1 d. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

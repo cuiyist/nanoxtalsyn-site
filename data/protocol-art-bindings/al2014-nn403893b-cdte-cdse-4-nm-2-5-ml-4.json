@@ -1,13 +1,1 @@
-{
-  "record_id": "al2014-nn403893b-cdte-cdse-4-nm-2-5-ml-4",
-  "source_record_sha256": "fcc02a0917241936305d2042a2bb77f57ea8df021aa864a933536a1742c05bfe",
-  "bindings": [
-    {
-      "operation_id": "s01-degas",
-      "asset_path": "assets/protocol/al2014-nn403893b-cdte-cdse-4-nm-2-5-ml-4-s01-degas.svg",
-      "asset_sha256": "68aac914f305ecda53f57f425f99bbaf1740663ff0636ea014f11708714c2062",
-      "caption": "Degassing under vacuum. temperature: 100 °C. duration: 20 min. Recipe-level reported vessel: flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.7"
-    }
-  ]
-}
+{"record_id":"al2014-nn403893b-cdte-cdse-4-nm-2-5-ml-4","source_record_sha256":"fcc02a0917241936305d2042a2bb77f57ea8df021aa864a933536a1742c05bfe","bindings":[{"operation_id":"s01-degas","asset_path":"assets/protocol/al2014-nn403893b-cdte-cdse-4-nm-2-5-ml-4-s01-degas.svg","asset_sha256":"68aac914f305ecda53f57f425f99bbaf1740663ff0636ea014f11708714c2062","caption":"Degassing under vacuum. temperature: 100 °C. duration: 20 min. Recipe-level reported vessel: flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.7"}]}

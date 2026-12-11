@@ -1,13 +1,1 @@
-{
-  "record_id": "zhang2001-1-1407311-large-ring-structures-of-sige-alloy-2",
-  "source_record_sha256": "f4978fcbd721cb47c930c7d7fa74c2a76f835c3e22be62d8aa3d18fe3f40c43a",
-  "bindings": [
-    {
-      "operation_id": "s01-anneal",
-      "asset_path": "assets/protocol/zhang2001-1-1407311-large-ring-structures-of-sige-alloy-2-s01-anneal.svg",
-      "asset_sha256": "8a6d5e7c9e6718e205fc20490f8f870d80083a4d83367744b06d8be5460e9ccb",
-      "caption": "Anneal at 850 °C. temperature: 850 °C. duration: 10 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"zhang2001-1-1407311-large-ring-structures-of-sige-alloy-2","source_record_sha256":"f4978fcbd721cb47c930c7d7fa74c2a76f835c3e22be62d8aa3d18fe3f40c43a","bindings":[{"operation_id":"s01-anneal","asset_path":"assets/protocol/zhang2001-1-1407311-large-ring-structures-of-sige-alloy-2-s01-anneal.svg","asset_sha256":"8a6d5e7c9e6718e205fc20490f8f870d80083a4d83367744b06d8be5460e9ccb","caption":"Anneal at 850 °C. temperature: 850 °C. duration: 10 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

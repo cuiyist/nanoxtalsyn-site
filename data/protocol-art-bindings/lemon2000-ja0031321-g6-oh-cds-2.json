@@ -1,13 +1,1 @@
-{
-  "record_id": "lemon2000-ja0031321-g6-oh-cds-2",
-  "source_record_sha256": "2c77fcdb53044e7fd1f6100296cdd9fa6f0676540beea1ce6130a26d5dc5c898",
-  "bindings": [
-    {
-      "operation_id": "s01-add",
-      "asset_path": "assets/protocol/lemon2000-ja0031321-g6-oh-cds-2-s01-add.svg",
-      "asset_sha256": "19e9a7cee156f161fc9f9a84348083695d27f331a9b21d32f2ad8e75249b703e",
-      "caption": "Alternating dropwise addition of Cd2+ and S2-. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.1"
-    }
-  ]
-}
+{"record_id":"lemon2000-ja0031321-g6-oh-cds-2","source_record_sha256":"2c77fcdb53044e7fd1f6100296cdd9fa6f0676540beea1ce6130a26d5dc5c898","bindings":[{"operation_id":"s01-add","asset_path":"assets/protocol/lemon2000-ja0031321-g6-oh-cds-2-s01-add.svg","asset_sha256":"19e9a7cee156f161fc9f9a84348083695d27f331a9b21d32f2ad8e75249b703e","caption":"Alternating dropwise addition of Cd2+ and S2-. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.1"}]}

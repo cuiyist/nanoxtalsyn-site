@@ -1,13 +1,1 @@
-{
-  "record_id": "xiao2009-1-3076104-nanocrystalline-naalh4-1",
-  "source_record_sha256": "6abc83621af27e7ca8759721c996e5abea6354d62ae4cde350d91aa367a99537",
-  "bindings": [
-    {
-      "operation_id": "s01-milling",
-      "asset_path": "assets/protocol/xiao2009-1-3076104-nanocrystalline-naalh4-1-s01-milling.svg",
-      "asset_sha256": "804a31dd7932fdc4e876c9079517e29c47c1166013cea871615ec4e2bb5e1257",
-      "caption": "Ball milling of NaH/Al+TiF3 under hydrogen pressure. duration: 50 h. Recipe-level reported vessel: stainless steel vessel with stainless steel balls. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"xiao2009-1-3076104-nanocrystalline-naalh4-1","source_record_sha256":"6abc83621af27e7ca8759721c996e5abea6354d62ae4cde350d91aa367a99537","bindings":[{"operation_id":"s01-milling","asset_path":"assets/protocol/xiao2009-1-3076104-nanocrystalline-naalh4-1-s01-milling.svg","asset_sha256":"804a31dd7932fdc4e876c9079517e29c47c1166013cea871615ec4e2bb5e1257","caption":"Ball milling of NaH/Al+TiF3 under hydrogen pressure. duration: 50 h. Recipe-level reported vessel: stainless steel vessel with stainless steel balls. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

@@ -1,13 +1,1 @@
-{
-  "record_id": "chen2004-jp047035w-znse-zns-qds-2",
-  "source_record_sha256": "0d8c5abcb9d62590277c549b96f7b2963a29251042dcbe3c21837ce2ae463f41",
-  "bindings": [
-    {
-      "operation_id": "s01-dissolve",
-      "asset_path": "assets/protocol/chen2004-jp047035w-znse-zns-qds-2-s01-dissolve.svg",
-      "asset_sha256": "41f736234152230d67ce3e38ffcf383c1b5f84175e8b44ae29678c5ff10de462",
-      "caption": "Dissolve ZnO in lauric acid/hexadecylamine. temperature: 300 °C. Recipe-level reported vessel: flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.1"
-    }
-  ]
-}
+{"record_id":"chen2004-jp047035w-znse-zns-qds-2","source_record_sha256":"0d8c5abcb9d62590277c549b96f7b2963a29251042dcbe3c21837ce2ae463f41","bindings":[{"operation_id":"s01-dissolve","asset_path":"assets/protocol/chen2004-jp047035w-znse-zns-qds-2-s01-dissolve.svg","asset_sha256":"41f736234152230d67ce3e38ffcf383c1b5f84175e8b44ae29678c5ff10de462","caption":"Dissolve ZnO in lauric acid/hexadecylamine. temperature: 300 °C. Recipe-level reported vessel: flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.1"}]}

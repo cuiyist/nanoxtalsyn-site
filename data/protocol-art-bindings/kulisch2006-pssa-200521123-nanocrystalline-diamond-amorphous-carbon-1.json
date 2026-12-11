@@ -1,13 +1,1 @@
-{
-  "record_id": "kulisch2006-pssa-200521123-nanocrystalline-diamond-amorphous-carbon-1",
-  "source_record_sha256": "b06eeb6cef9c556cc2708465cf7191a1067e88457e327fb6bf09b8e9046490cb",
-  "bindings": [
-    {
-      "operation_id": "s01-pretreat",
-      "asset_path": "assets/protocol/kulisch2006-pssa-200521123-nanocrystalline-diamond-amorphous-carbon-1-s01-pretreat.svg",
-      "asset_sha256": "2f2437999706cf2b8b990398599550ebbaad9dbb629136dee61318be424324e9",
-      "caption": "Pretreatment with diamond powder in n-pentane. duration: 30 min. Recipe-level reported vessel: Plasma Technology, with a 1.5 kW ASTEX microwave source. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"kulisch2006-pssa-200521123-nanocrystalline-diamond-amorphous-carbon-1","source_record_sha256":"b06eeb6cef9c556cc2708465cf7191a1067e88457e327fb6bf09b8e9046490cb","bindings":[{"operation_id":"s01-pretreat","asset_path":"assets/protocol/kulisch2006-pssa-200521123-nanocrystalline-diamond-amorphous-carbon-1-s01-pretreat.svg","asset_sha256":"2f2437999706cf2b8b990398599550ebbaad9dbb629136dee61318be424324e9","caption":"Pretreatment with diamond powder in n-pentane. duration: 30 min. Recipe-level reported vessel: Plasma Technology, with a 1.5 kW ASTEX microwave source. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

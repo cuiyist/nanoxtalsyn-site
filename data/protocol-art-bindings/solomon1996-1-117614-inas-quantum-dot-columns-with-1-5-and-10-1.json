@@ -1,13 +1,1 @@
-{
-  "record_id": "solomon1996-1-117614-inas-quantum-dot-columns-with-1-5-and-10-1",
-  "source_record_sha256": "8bd663837bbba9984a8a48fdc193c17cbe77087aa673b4da7335b572e24a8aae",
-  "bindings": [
-    {
-      "operation_id": "s01-grow",
-      "asset_path": "assets/protocol/solomon1996-1-117614-inas-quantum-dot-columns-with-1-5-and-10-1-s01-grow.svg",
-      "asset_sha256": "e4231e9dd69577ff0f08098b052d903e3dbd80d2fb05394aa741ccdfdce5e935",
-      "caption": "MBE growth of InAs quantum dot layers. temperature: 457 °C. Recipe-level reported vessel: Varian Gen II molecular beam epitaxy system. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"solomon1996-1-117614-inas-quantum-dot-columns-with-1-5-and-10-1","source_record_sha256":"8bd663837bbba9984a8a48fdc193c17cbe77087aa673b4da7335b572e24a8aae","bindings":[{"operation_id":"s01-grow","asset_path":"assets/protocol/solomon1996-1-117614-inas-quantum-dot-columns-with-1-5-and-10-1-s01-grow.svg","asset_sha256":"e4231e9dd69577ff0f08098b052d903e3dbd80d2fb05394aa741ccdfdce5e935","caption":"MBE growth of InAs quantum dot layers. temperature: 457 °C. Recipe-level reported vessel: Varian Gen II molecular beam epitaxy system. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

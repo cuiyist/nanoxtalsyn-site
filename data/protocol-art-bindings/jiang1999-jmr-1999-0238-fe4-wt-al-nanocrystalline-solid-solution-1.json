@@ -1,13 +1,1 @@
-{
-  "record_id": "jiang1999-jmr-1999-0238-fe4-wt-al-nanocrystalline-solid-solution-1",
-  "source_record_sha256": "c8a7e536f1d14c76506441378c8ab7836c4c1b582a52584710e23f9fec1e811f",
-  "bindings": [
-    {
-      "operation_id": "s01-blend",
-      "asset_path": "assets/protocol/jiang1999-jmr-1999-0238-fe4-wt-al-nanocrystalline-solid-solution-1-s01-blend.svg",
-      "asset_sha256": "14543998c9b0354aece32ceb7ccc9b165fa74030ee42eb6af02671655c283bc5",
-      "caption": "Fe and Al powders are blended to prepare Fe–4 wt% Al composition. Recipe-level reported vessel: stainless steel vial. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"jiang1999-jmr-1999-0238-fe4-wt-al-nanocrystalline-solid-solution-1","source_record_sha256":"c8a7e536f1d14c76506441378c8ab7836c4c1b582a52584710e23f9fec1e811f","bindings":[{"operation_id":"s01-blend","asset_path":"assets/protocol/jiang1999-jmr-1999-0238-fe4-wt-al-nanocrystalline-solid-solution-1-s01-blend.svg","asset_sha256":"14543998c9b0354aece32ceb7ccc9b165fa74030ee42eb6af02671655c283bc5","caption":"Fe and Al powders are blended to prepare Fe–4 wt% Al composition. Recipe-level reported vessel: stainless steel vial. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

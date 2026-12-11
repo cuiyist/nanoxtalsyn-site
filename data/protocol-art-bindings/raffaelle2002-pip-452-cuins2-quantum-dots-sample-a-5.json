@@ -1,13 +1,1 @@
-{
-  "record_id": "raffaelle2002-pip-452-cuins2-quantum-dots-sample-a-5",
-  "source_record_sha256": "3ac9b6c77091da13d47234d8e8aa1ffcb3661f496cd780793cf5412fce828dc2",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/raffaelle2002-pip-452-cuins2-quantum-dots-sample-a-5-s01-heat.svg",
-      "asset_sha256": "f345a908ee2e7f5f05091ec0de6ac6fbb825166e4169987aa152e5f613f89b7f",
-      "caption": "TOPO is heated under an inert atmosphere. temperature: 300 °C. Recipe-level reported vessel: flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"raffaelle2002-pip-452-cuins2-quantum-dots-sample-a-5","source_record_sha256":"3ac9b6c77091da13d47234d8e8aa1ffcb3661f496cd780793cf5412fce828dc2","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/raffaelle2002-pip-452-cuins2-quantum-dots-sample-a-5-s01-heat.svg","asset_sha256":"f345a908ee2e7f5f05091ec0de6ac6fbb825166e4169987aa152e5f613f89b7f","caption":"TOPO is heated under an inert atmosphere. temperature: 300 °C. Recipe-level reported vessel: flask. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

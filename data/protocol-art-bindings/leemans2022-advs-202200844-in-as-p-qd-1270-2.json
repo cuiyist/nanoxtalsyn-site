@@ -1,13 +1,1 @@
-{
-  "record_id": "leemans2022-advs-202200844-in-as-p-qd-1270-2",
-  "source_record_sha256": "779c5b3c266429aaaf75b999c15ef8a21ec17c49bd516a58e0655a7f98e6fb04",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/leemans2022-advs-202200844-in-as-p-qd-1270-2-s01-heat.svg",
-      "asset_sha256": "56d435ce27d777bc49615963f94a3ec1f4a270491247f8c6511d249890388f71",
-      "caption": "Maintaining reaction temperature. temperature: 270 °C. duration: 60 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.6"
-    }
-  ]
-}
+{"record_id":"leemans2022-advs-202200844-in-as-p-qd-1270-2","source_record_sha256":"779c5b3c266429aaaf75b999c15ef8a21ec17c49bd516a58e0655a7f98e6fb04","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/leemans2022-advs-202200844-in-as-p-qd-1270-2-s01-heat.svg","asset_sha256":"56d435ce27d777bc49615963f94a3ec1f4a270491247f8c6511d249890388f71","caption":"Maintaining reaction temperature. temperature: 270 °C. duration: 60 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.6"}]}

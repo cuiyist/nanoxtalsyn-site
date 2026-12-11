@@ -1,13 +1,1 @@
-{
-  "record_id": "chen2008-ja711379k-cdse-11cds-6cdxznys-2zns-g-nqds-2",
-  "source_record_sha256": "a279161002dd5f31a4878eee37e6ddfacfa3da8e57bd21d05c2b352f538f9cf5",
-  "bindings": [
-    {
-      "operation_id": "s01-grow",
-      "asset_path": "assets/protocol/chen2008-ja711379k-cdse-11cds-6cdxznys-2zns-g-nqds-2-s01-grow.svg",
-      "asset_sha256": "b4d09c34787e8f18e1ba5e2c2a51d198399a5c13db544534b5dad42216881c62",
-      "caption": "Grow CdS, CdxZnyS, and ZnS shell layers onto CdSe cores. duration: 5 d. Recipe-level reported vessel: not specified. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.1"
-    }
-  ]
-}
+{"record_id":"chen2008-ja711379k-cdse-11cds-6cdxznys-2zns-g-nqds-2","source_record_sha256":"a279161002dd5f31a4878eee37e6ddfacfa3da8e57bd21d05c2b352f538f9cf5","bindings":[{"operation_id":"s01-grow","asset_path":"assets/protocol/chen2008-ja711379k-cdse-11cds-6cdxznys-2zns-g-nqds-2-s01-grow.svg","asset_sha256":"b4d09c34787e8f18e1ba5e2c2a51d198399a5c13db544534b5dad42216881c62","caption":"Grow CdS, CdxZnyS, and ZnS shell layers onto CdSe cores. duration: 5 d. Recipe-level reported vessel: not specified. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.1"}]}

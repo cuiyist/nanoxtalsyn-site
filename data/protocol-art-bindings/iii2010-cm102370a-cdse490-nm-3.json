@@ -1,13 +1,1 @@
-{
-  "record_id": "iii2010-cm102370a-cdse490-nm-3",
-  "source_record_sha256": "97e1341ded63f3ba46ab77b53d62fbb34c30d08f31562706c630703956ed3d31",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/iii2010-cm102370a-cdse490-nm-3-s01-heat.svg",
-      "asset_sha256": "2b965c331f69c53d747bce107c653c8747c732375e558dbb2dd81aabb81783d2",
-      "caption": "Heat to 150 ˚C. temperature: 150 °C. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"iii2010-cm102370a-cdse490-nm-3","source_record_sha256":"97e1341ded63f3ba46ab77b53d62fbb34c30d08f31562706c630703956ed3d31","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/iii2010-cm102370a-cdse490-nm-3-s01-heat.svg","asset_sha256":"2b965c331f69c53d747bce107c653c8747c732375e558dbb2dd81aabb81783d2","caption":"Heat to 150 ˚C. temperature: 150 °C. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

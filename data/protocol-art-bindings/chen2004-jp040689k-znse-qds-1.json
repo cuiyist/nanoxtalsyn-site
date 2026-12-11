@@ -1,13 +1,1 @@
-{
-  "record_id": "chen2004-jp040689k-znse-qds-1",
-  "source_record_sha256": "c2af3c1e6028e5a00878bef0d422aa913ce5124589ab61d05cdb6f90045c294a",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/chen2004-jp040689k-znse-qds-1-s01-heat.svg",
-      "asset_sha256": "97d504d64a427531fe8eb45ab9e560e5de38e9663817d304a6e149c975512c8b",
-      "caption": "Grow ZnSe QDs. duration: 18 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.1"
-    }
-  ]
-}
+{"record_id":"chen2004-jp040689k-znse-qds-1","source_record_sha256":"c2af3c1e6028e5a00878bef0d422aa913ce5124589ab61d05cdb6f90045c294a","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/chen2004-jp040689k-znse-qds-1-s01-heat.svg","asset_sha256":"97d504d64a427531fe8eb45ab9e560e5de38e9663817d304a6e149c975512c8b","caption":"Grow ZnSe QDs. duration: 18 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.1"}]}

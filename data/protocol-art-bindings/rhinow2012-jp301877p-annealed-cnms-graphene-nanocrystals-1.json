@@ -1,13 +1,1 @@
-{
-  "record_id": "rhinow2012-jp301877p-annealed-cnms-graphene-nanocrystals-1",
-  "source_record_sha256": "f0c5d1e13ddc181ba10f6882e35a7da9e3dc3ec11d264cb04ceb786296b2c9dd",
-  "bindings": [
-    {
-      "operation_id": "s01-anneal",
-      "asset_path": "assets/protocol/rhinow2012-jp301877p-annealed-cnms-graphene-nanocrystals-1-s01-anneal.svg",
-      "asset_sha256": "51d0f6e442f36b06f5c5781988ab9b032b5b4d0097964d91a675e4d31c1dfc7a",
-      "caption": "CNMs are annealed in a flow of Ar/H2 at atmospheric pressure.. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"rhinow2012-jp301877p-annealed-cnms-graphene-nanocrystals-1","source_record_sha256":"f0c5d1e13ddc181ba10f6882e35a7da9e3dc3ec11d264cb04ceb786296b2c9dd","bindings":[{"operation_id":"s01-anneal","asset_path":"assets/protocol/rhinow2012-jp301877p-annealed-cnms-graphene-nanocrystals-1-s01-anneal.svg","asset_sha256":"51d0f6e442f36b06f5c5781988ab9b032b5b4d0097964d91a675e4d31c1dfc7a","caption":"CNMs are annealed in a flow of Ar/H2 at atmospheric pressure.. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

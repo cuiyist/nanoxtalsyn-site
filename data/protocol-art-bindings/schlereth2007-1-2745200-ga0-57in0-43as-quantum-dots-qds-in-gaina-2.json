@@ -1,13 +1,1 @@
-{
-  "record_id": "schlereth2007-1-2745200-ga0-57in0-43as-quantum-dots-qds-in-gaina-2",
-  "source_record_sha256": "9c7e6b2954e8b9d5459449fbb2444c01cdcc2f04abfb3351e382711609213133",
-  "bindings": [
-    {
-      "operation_id": "s01-grow",
-      "asset_path": "assets/protocol/schlereth2007-1-2745200-ga0-57in0-43as-quantum-dots-qds-in-gaina-2-s01-grow.svg",
-      "asset_sha256": "54949299b8173a40466b54d4445723c6d6a97d77d4d7e94f36d77bbdcc25e867",
-      "caption": "Grow Ga0.57In0.43As quantum dots. Recipe-level reported vessel: EIKO solid source molecular beam epitaxy system. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"schlereth2007-1-2745200-ga0-57in0-43as-quantum-dots-qds-in-gaina-2","source_record_sha256":"9c7e6b2954e8b9d5459449fbb2444c01cdcc2f04abfb3351e382711609213133","bindings":[{"operation_id":"s01-grow","asset_path":"assets/protocol/schlereth2007-1-2745200-ga0-57in0-43as-quantum-dots-qds-in-gaina-2-s01-grow.svg","asset_sha256":"54949299b8173a40466b54d4445723c6d6a97d77d4d7e94f36d77bbdcc25e867","caption":"Grow Ga0.57In0.43As quantum dots. Recipe-level reported vessel: EIKO solid source molecular beam epitaxy system. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

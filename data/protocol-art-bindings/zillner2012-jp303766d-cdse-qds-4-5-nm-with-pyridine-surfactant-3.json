@@ -1,13 +1,1 @@
-{
-  "record_id": "zillner2012-jp303766d-cdse-qds-4-5-nm-with-pyridine-surfactant-3",
-  "source_record_sha256": "422cba218313f8c111b87b26c8d51cc9bffc3d7dba1176bced0c2020e6468d5f",
-  "bindings": [
-    {
-      "operation_id": "s01-reflux",
-      "asset_path": "assets/protocol/zillner2012-jp303766d-cdse-qds-4-5-nm-with-pyridine-surfactant-3-s01-reflux.svg",
-      "asset_sha256": "1bcb26669c67934b9851366c2adfc73d7f69447f32e5cc84ef18095b9cd38029",
-      "caption": "QDs were refluxed in pyridine under a nitrogen atmosphere. duration: 8 h. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"zillner2012-jp303766d-cdse-qds-4-5-nm-with-pyridine-surfactant-3","source_record_sha256":"422cba218313f8c111b87b26c8d51cc9bffc3d7dba1176bced0c2020e6468d5f","bindings":[{"operation_id":"s01-reflux","asset_path":"assets/protocol/zillner2012-jp303766d-cdse-qds-4-5-nm-with-pyridine-surfactant-3-s01-reflux.svg","asset_sha256":"1bcb26669c67934b9851366c2adfc73d7f69447f32e5cc84ef18095b9cd38029","caption":"QDs were refluxed in pyridine under a nitrogen atmosphere. duration: 8 h. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

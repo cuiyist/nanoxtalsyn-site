@@ -1,13 +1,1 @@
-{
-  "record_id": "liu2010-s10800-010-0118-6-nio-hollow-spheres-with-cmc-binder-1",
-  "source_record_sha256": "a3cc6edfde8d561adfe33aabbb691b531cf9a649c630fe843f6b4e64b75b5952",
-  "bindings": [
-    {
-      "operation_id": "s01-pump",
-      "asset_path": "assets/protocol/liu2010-s10800-010-0118-6-nio-hollow-spheres-with-cmc-binder-1-s01-pump.svg",
-      "asset_sha256": "e530c719f9c8f25221c4b248e32693f8e2a9856a26196a70fe17789da0ba55fd",
-      "caption": "Peristaltically pumped into a three-zone spray pyrolysis furnace. temperature: 700 °C. Recipe-level reported vessel: three-zone spray pyrolysis furnace. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"liu2010-s10800-010-0118-6-nio-hollow-spheres-with-cmc-binder-1","source_record_sha256":"a3cc6edfde8d561adfe33aabbb691b531cf9a649c630fe843f6b4e64b75b5952","bindings":[{"operation_id":"s01-pump","asset_path":"assets/protocol/liu2010-s10800-010-0118-6-nio-hollow-spheres-with-cmc-binder-1-s01-pump.svg","asset_sha256":"e530c719f9c8f25221c4b248e32693f8e2a9856a26196a70fe17789da0ba55fd","caption":"Peristaltically pumped into a three-zone spray pyrolysis furnace. temperature: 700 °C. Recipe-level reported vessel: three-zone spray pyrolysis furnace. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

@@ -1,12 +1,12 @@
 {
   "status": "passed",
   "dataset_version": "0.41.2",
-  "records": 7939,
-  "recipe_records": 6356,
+  "records": 7945,
+  "recipe_records": 6362,
   "shared_procedures": 1018,
   "independent_experiment_count": null,
-  "source_groups": 3667,
-  "families": 1613,
+  "source_groups": 3672,
+  "families": 1614,
   "eligible_by_task": {
     "precursor_selection": 97,
     "partial_protocol": 139,
@@ -31,7 +31,7 @@
     "PbS benchmark rows are published numeric experiments, not individually reviewed complete protocols. The baseline is evaluated separately within that study.",
     "Five selected PbS failure rows are retained as evidence with null continuous targets."
   ],
-  "curated_recipes": 6256,
+  "curated_recipes": 6262,
   "contextual_observation_records": 565,
   "published_benchmark_rows": 100,
   "structure_recipe_coverage": {
@@ -53,12 +53,12 @@
     },
     "ready_record_ids": [],
     "exclusion_reason_record_counts": {
-      "audited_task_profile_missing": 7939,
+      "audited_task_profile_missing": 7945,
       "explicit_sample_recipe_link_missing": 21,
       "measured_label_not_approved": 38,
-      "no_sample_coordinate_asset": 7879,
-      "source_review_required": 5054,
-      "task_not_requested": 7914
+      "no_sample_coordinate_asset": 7885,
+      "source_review_required": 5060,
+      "task_not_requested": 7920
     }
   },
   "structure_outcome_coverage": {
@@ -74,7 +74,7 @@
   },
   "reader_collection": {
     "schema_version": "mattersyn.reader-collection/1",
-    "material_families": 1445,
+    "material_families": 1446,
     "material_family_definition": "Distinct directly synthesized material systems; component-only cross-links excluded.",
     "material_systems": [
       "(4-FPEA)4AgBiI8",
@@ -1071,6 +1071,7 @@
       "N-CQDs",
       "N-CdSe",
       "N-GQD/CsPbBr3",
+      "N-GQDs/CuS/Cv-CNNs",
       "N/S-CQDs",
       "NAT-CQDs",
       "NHC−Ag",
@@ -1523,12 +1524,12 @@
       "γ-Fe2O3/HgS",
       "γ-Fe2O3/ZnS"
     ],
-    "contributing_papers": 3667,
+    "contributing_papers": 3672,
     "source_coverage": {
-      "total_contributing_papers": 3667,
+      "total_contributing_papers": 3672,
       "reviewed_contributing_papers": 244,
       "audited_contributing_papers": 244,
-      "machine_extracted_contributing_papers": 3423,
+      "machine_extracted_contributing_papers": 3428,
       "audited_primary_dois": [
         "10.1002/1521-4095(20021002)14:19<1405::aid-adma1405>3.0.co;2-b",
         "10.1002/adfm.200500603",
@@ -2245,6 +2246,7 @@
         "10.1016/j.electacta.2015.11.042",
         "10.1016/j.electacta.2017.08.134",
         "10.1016/j.electacta.2018.01.186",
+        "10.1016/j.electacta.2018.10.042",
         "10.1016/j.electacta.2020.135818",
         "10.1016/j.electacta.2020.136207",
         "10.1016/j.electacta.2020.136606",
@@ -4267,6 +4269,7 @@
         "10.1039/c5ra27904f",
         "10.1039/c5ta05304h",
         "10.1039/c6an01760f",
+        "10.1039/c6cp01177b",
         "10.1039/c6dt03382b",
         "10.1039/c6nr07155d",
         "10.1039/c6ra14181a",
@@ -4316,6 +4319,7 @@
         "10.1039/d3tc01698f",
         "10.1039/d3tc02894a",
         "10.1039/d4mh01182a",
+        "10.1039/d4nj01917b",
         "10.1039/d4nr02401j",
         "10.1039/d4nr04942j",
         "10.1039/d4sc01135j",
@@ -5191,9 +5195,11 @@
         "10.3390/nano14060552",
         "10.3390/nano14161354",
         "10.3390/nano15070498",
+        "10.3390/nano15221688",
         "10.3390/nano9020305",
         "10.3390/pharmaceutics15061651",
         "10.3390/pharmaceutics16111365",
+        "10.3390/polym18070803",
         "10.3390/pr8020253",
         "10.3390/suschem7010003",
         "10.3762/bjnano.10.202",
@@ -5202,14 +5208,14 @@
       ],
       "count_definition": "Distinct primary sources represented in regular material pages, separated by review status. Each paper counts once regardless of variants; supporting citations do not add papers. Source-extracted contributions are not independently audited or training eligible."
     },
-    "synthesis_structure_pairs": 5818,
+    "synthesis_structure_pairs": 5824,
     "audited_synthesis_structure_pairs": 864,
-    "source_extracted_record_pairs": 4954,
+    "source_extracted_record_pairs": 4960,
     "more_comprehensive_pairs": 6,
-    "partial_pairs": 5812,
+    "partial_pairs": 5818,
     "count_definition": "Audited recipe/sample rows retain their existing definition and identifiers. The display also includes one row per additional source-linked record, including supporting and assembly records. Missing product or structural details remain blank. Multiple measurements do not add rows. This display count does not grant training eligibility or establish independent physical batches.",
     "documentation_rubric": "More comprehensive means at least two source-backed quantified synthesis inputs, two source-located operations, reported temperature and duration, sample-linked phase, morphology and dimensions, and an available reference unit cell. Partial pairs lack one or more of these categories. Neither category implies a complete laboratory SOP or training readiness.",
-    "all_records": 7939,
+    "all_records": 7945,
     "experimental_series_rows": 100
   },
   "queue_count": 37,
@@ -5218,21 +5224,21 @@
     "schema": "nanoxtalsyn-record-export/1",
     "download_name": "records.jsonl",
     "encoding": "utf-8",
-    "record_count": 7939,
-    "bytes": 123083772,
-    "sha256": "62006d229e7fe81fc4ad2f5e69cea2238598955a3b4610a152a5146508fb1c28",
+    "record_count": 7945,
+    "bytes": 123161450,
+    "sha256": "6f1704e23c4fbe55bd3484aab59d37069758e8ae146b6d4e8f79e868006545f3",
     "parts": [
       {
         "path": "records.part0001.jsonl",
-        "bytes": 83882167,
-        "record_count": 5166,
-        "sha256": "13628b45b7f1dae82dde46b9ca258d0c9d692d9ab49900ebfeb5e984b7130e26"
+        "bytes": 83878833,
+        "record_count": 5167,
+        "sha256": "8bf915ddff0185712f6d51936d17f000b8b3f684a079b95197b50351c1ee48cd"
       },
       {
         "path": "records.part0002.jsonl",
-        "bytes": 39201605,
-        "record_count": 2773,
-        "sha256": "3fb872e7304fd05a0b3395a5b07cbd7329e410ab7211c23fedea6094c1eccd44"
+        "bytes": 39282617,
+        "record_count": 2778,
+        "sha256": "1298af11a2734df92d16dcff9350a87482ff50399bd6d6d851dbb1485c4ea46d"
       }
     ]
   }

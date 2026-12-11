@@ -1,13 +1,1 @@
-{
-  "record_id": "reddy2001-jssc-2001-9090-nanocrystalline-anatase-tio2-1",
-  "source_record_sha256": "b22ca32f4459e3bc41a2b9d47399a09c158df53331bc3467552f71771508d1e8",
-  "bindings": [
-    {
-      "operation_id": "s01-stir",
-      "asset_path": "assets/protocol/reddy2001-jssc-2001-9090-nanocrystalline-anatase-tio2-1-s01-stir.svg",
-      "asset_sha256": "e46f5e58340cfa4872219b3a9f7d8a5ebf0e33746b31cbd6e813af704210d041",
-      "caption": "Stir the mixture at room temperature. duration: 1 h. Recipe-level reported vessel: reaction vessel in an ice-water bath. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"reddy2001-jssc-2001-9090-nanocrystalline-anatase-tio2-1","source_record_sha256":"b22ca32f4459e3bc41a2b9d47399a09c158df53331bc3467552f71771508d1e8","bindings":[{"operation_id":"s01-stir","asset_path":"assets/protocol/reddy2001-jssc-2001-9090-nanocrystalline-anatase-tio2-1-s01-stir.svg","asset_sha256":"e46f5e58340cfa4872219b3a9f7d8a5ebf0e33746b31cbd6e813af704210d041","caption":"Stir the mixture at room temperature. duration: 1 h. Recipe-level reported vessel: reaction vessel in an ice-water bath. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

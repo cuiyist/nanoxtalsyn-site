@@ -1,13 +1,1 @@
-{
-  "record_id": "1-362408-fe50al50-alloy-1",
-  "source_record_sha256": "95fbf57410e3f0fd01aece725ddafe6e4a9be412fd6e464b2f1ec10e40e4e3df",
-  "bindings": [
-    {
-      "operation_id": "s01-mill",
-      "asset_path": "assets/protocol/1-362408-fe50al50-alloy-1-s01-mill.svg",
-      "asset_sha256": "be058e7d2354bf1ddeb0fff13cf2b0fe13fca9744b8928c3bde94bdec7f253f2",
-      "caption": "Milling of Fe and Al powders in equiatomic composition. duration: 32 h. Recipe-level reported vessel: hardened tool steel vial of a SPEX mixer/mill model 8000. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"1-362408-fe50al50-alloy-1","source_record_sha256":"95fbf57410e3f0fd01aece725ddafe6e4a9be412fd6e464b2f1ec10e40e4e3df","bindings":[{"operation_id":"s01-mill","asset_path":"assets/protocol/1-362408-fe50al50-alloy-1-s01-mill.svg","asset_sha256":"be058e7d2354bf1ddeb0fff13cf2b0fe13fca9744b8928c3bde94bdec7f253f2","caption":"Milling of Fe and Al powders in equiatomic composition. duration: 32 h. Recipe-level reported vessel: hardened tool steel vial of a SPEX mixer/mill model 8000. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

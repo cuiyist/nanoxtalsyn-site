@@ -1,13 +1,1 @@
-{
-  "record_id": "wen2021-d0ta10394b-znte-qds-1",
-  "source_record_sha256": "eb89d10a660677a45a67018d712486944d7f1aa5c29810ce56c0ff5205036b6f",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/wen2021-d0ta10394b-znte-qds-1-s01-heat.svg",
-      "asset_sha256": "c1ebe5e60e70c22c97dadebf29e5abfd371b4e586a88b3221adb2b3d213c3696",
-      "caption": "Heat to 300 °C. temperature: 300 °C. duration: 30 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"wen2021-d0ta10394b-znte-qds-1","source_record_sha256":"eb89d10a660677a45a67018d712486944d7f1aa5c29810ce56c0ff5205036b6f","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/wen2021-d0ta10394b-znte-qds-1-s01-heat.svg","asset_sha256":"c1ebe5e60e70c22c97dadebf29e5abfd371b4e586a88b3221adb2b3d213c3696","caption":"Heat to 300 °C. temperature: 300 °C. duration: 30 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

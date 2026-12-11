@@ -1,13 +1,1 @@
-{
-  "record_id": "li2003-j-1151-2916-2003-tb03449-x-nanocrystalline-cubic-phase-nbn-powder-1",
-  "source_record_sha256": "832dc602547f710863c106ed32a2b260a2bf8b2ee80f8300ad2a46f8b088d588",
-  "bindings": [
-    {
-      "operation_id": "s01-calcine",
-      "asset_path": "assets/protocol/li2003-j-1151-2916-2003-tb03449-x-nanocrystalline-cubic-phase-nbn-powder-1-s01-calcine.svg",
-      "asset_sha256": "bbf6e7915a84e7dd0024fd45622e16fbb79991eddacbf4bfcc40240ad379e0f0",
-      "caption": "Dried powder was calcined at 300°C for 2 h. temperature: 300 °C. duration: 2 h. Recipe-level reported vessel: tube furnace. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.1"
-    }
-  ]
-}
+{"record_id":"li2003-j-1151-2916-2003-tb03449-x-nanocrystalline-cubic-phase-nbn-powder-1","source_record_sha256":"832dc602547f710863c106ed32a2b260a2bf8b2ee80f8300ad2a46f8b088d588","bindings":[{"operation_id":"s01-calcine","asset_path":"assets/protocol/li2003-j-1151-2916-2003-tb03449-x-nanocrystalline-cubic-phase-nbn-powder-1-s01-calcine.svg","asset_sha256":"bbf6e7915a84e7dd0024fd45622e16fbb79991eddacbf4bfcc40240ad379e0f0","caption":"Dried powder was calcined at 300°C for 2 h. temperature: 300 °C. duration: 2 h. Recipe-level reported vessel: tube furnace. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.1"}]}

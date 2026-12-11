@@ -1,13 +1,1 @@
-{
-  "record_id": "krivchenko2010-1-3277054-nanocrystalline-graphite-ncg-films-1",
-  "source_record_sha256": "f8b530a8148f4b38a89010c59cd2821cbd1b20cd3088fe064445fc9a5ea05fcf",
-  "bindings": [
-    {
-      "operation_id": "s01-clean",
-      "asset_path": "assets/protocol/krivchenko2010-1-3277054-nanocrystalline-graphite-ncg-films-1-s01-clean.svg",
-      "asset_sha256": "04951870263f3c743374d05edf22d4f9dc754d2cad0c09a2245848977c4d8b40",
-      "caption": "Scratching and ultrasonic cleaning. Recipe-level reported vessel: dc glow discharge reactor. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"krivchenko2010-1-3277054-nanocrystalline-graphite-ncg-films-1","source_record_sha256":"f8b530a8148f4b38a89010c59cd2821cbd1b20cd3088fe064445fc9a5ea05fcf","bindings":[{"operation_id":"s01-clean","asset_path":"assets/protocol/krivchenko2010-1-3277054-nanocrystalline-graphite-ncg-films-1-s01-clean.svg","asset_sha256":"04951870263f3c743374d05edf22d4f9dc754d2cad0c09a2245848977c4d8b40","caption":"Scratching and ultrasonic cleaning. Recipe-level reported vessel: dc glow discharge reactor. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

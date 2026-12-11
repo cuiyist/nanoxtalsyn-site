@@ -1,13 +1,1 @@
-{
-  "record_id": "jang2024-mi15111297-zno-nanoparticles-synthesized-at-50c-in-2",
-  "source_record_sha256": "f87b889436f02f2a17a4e8e60614aa54c3949047210295fdefe241f333eafaba",
-  "bindings": [
-    {
-      "operation_id": "s01-dissolve",
-      "asset_path": "assets/protocol/jang2024-mi15111297-zno-nanoparticles-synthesized-at-50c-in-2-s01-dissolve.svg",
-      "asset_sha256": "d06e086e789458c4b3b05625b084b1aee6c18b7dccaf260f84641be2cd1eeb2d",
-      "caption": "Dissolve potassium hydroxide and zinc acetate dihydrate in methanol. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"jang2024-mi15111297-zno-nanoparticles-synthesized-at-50c-in-2","source_record_sha256":"f87b889436f02f2a17a4e8e60614aa54c3949047210295fdefe241f333eafaba","bindings":[{"operation_id":"s01-dissolve","asset_path":"assets/protocol/jang2024-mi15111297-zno-nanoparticles-synthesized-at-50c-in-2-s01-dissolve.svg","asset_sha256":"d06e086e789458c4b3b05625b084b1aee6c18b7dccaf260f84641be2cd1eeb2d","caption":"Dissolve potassium hydroxide and zinc acetate dihydrate in methanol. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

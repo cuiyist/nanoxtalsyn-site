@@ -1,13 +1,1 @@
-{
-  "record_id": "patra2012-jp210528n-cysteine-capped-cdte-quantum-dots-1",
-  "source_record_sha256": "54f8ec2343a35f2b9a80016b84bb2be24d0826fc9100b1c6889015421baa001e",
-  "bindings": [
-    {
-      "operation_id": "s01-prepare",
-      "asset_path": "assets/protocol/patra2012-jp210528n-cysteine-capped-cdte-quantum-dots-1-s01-prepare.svg",
-      "asset_sha256": "8243fd3d5dd04f7cafe03b07f4674de199f4870e4a9200524e7864ff1bfd3432",
-      "caption": "Prepare aqueous solution of Cd2+ and L-cysteine. Recipe-level reported vessel: aqueous solution. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"patra2012-jp210528n-cysteine-capped-cdte-quantum-dots-1","source_record_sha256":"54f8ec2343a35f2b9a80016b84bb2be24d0826fc9100b1c6889015421baa001e","bindings":[{"operation_id":"s01-prepare","asset_path":"assets/protocol/patra2012-jp210528n-cysteine-capped-cdte-quantum-dots-1-s01-prepare.svg","asset_sha256":"8243fd3d5dd04f7cafe03b07f4674de199f4870e4a9200524e7864ff1bfd3432","caption":"Prepare aqueous solution of Cd2+ and L-cysteine. Recipe-level reported vessel: aqueous solution. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

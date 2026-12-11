@@ -1,13 +1,1 @@
-{
-  "record_id": "qian1999-sici-1521-4095-199909-11-13-11-inp-nanocrystallites-1",
-  "source_record_sha256": "af8f1a3195cb139e22a028674743118aa72edd730ff3e38144f96ffea9bb6fbe",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/qian1999-sici-1521-4095-199909-11-13-11-inp-nanocrystallites-1-s01-heat.svg",
-      "asset_sha256": "134a62bd1a480fcaaa14269bd2e6a39474a6ca312fda8cc273af860fed1b2049",
-      "caption": "Heat the autoclave. temperature: 180 °C. duration: 12 h. Recipe-level reported vessel: autoclave. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.1"
-    }
-  ]
-}
+{"record_id":"qian1999-sici-1521-4095-199909-11-13-11-inp-nanocrystallites-1","source_record_sha256":"af8f1a3195cb139e22a028674743118aa72edd730ff3e38144f96ffea9bb6fbe","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/qian1999-sici-1521-4095-199909-11-13-11-inp-nanocrystallites-1-s01-heat.svg","asset_sha256":"134a62bd1a480fcaaa14269bd2e6a39474a6ca312fda8cc273af860fed1b2049","caption":"Heat the autoclave. temperature: 180 °C. duration: 12 h. Recipe-level reported vessel: autoclave. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.1"}]}

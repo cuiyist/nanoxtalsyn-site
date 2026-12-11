@@ -1,13 +1,1 @@
-{
-  "record_id": "sma-tt2004-b405208k-co3o4-monolith-1",
-  "source_record_sha256": "da1809aee1c8797f2013f148714adebbc28f4fe89a435219d8d56d8cd3b0722e",
-  "bindings": [
-    {
-      "operation_id": "s01-leach",
-      "asset_path": "assets/protocol/sma-tt2004-b405208k-co3o4-monolith-1-s01-leach.svg",
-      "asset_sha256": "5b886926825d52c610f31528c93f02bcb5d29220844f3389a2db84c37fd8342b",
-      "caption": "Leach out silica with NaOH. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"sma-tt2004-b405208k-co3o4-monolith-1","source_record_sha256":"da1809aee1c8797f2013f148714adebbc28f4fe89a435219d8d56d8cd3b0722e","bindings":[{"operation_id":"s01-leach","asset_path":"assets/protocol/sma-tt2004-b405208k-co3o4-monolith-1-s01-leach.svg","asset_sha256":"5b886926825d52c610f31528c93f02bcb5d29220844f3389a2db84c37fd8342b","caption":"Leach out silica with NaOH. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

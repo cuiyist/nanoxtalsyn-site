@@ -1,13 +1,1 @@
-{
-  "record_id": "almjasheva2016-s107042721606001x-cofe2o4-nanocrystalline-powders-external-2",
-  "source_record_sha256": "646f87ffb1dc1be59075c31dd7ef37dd45ff42243866f487ac911135be1760de",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/almjasheva2016-s107042721606001x-cofe2o4-nanocrystalline-powders-external-2-s01-heat.svg",
-      "asset_sha256": "38c8f861330a561d53e10540029e22abfd72d3a6ad747041a00cad079681f3ab",
-      "caption": "External heating of the reaction medium. temperature: 130 °C. Recipe-level reported vessel: steel autoclaves with Teflon crucibles. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"almjasheva2016-s107042721606001x-cofe2o4-nanocrystalline-powders-external-2","source_record_sha256":"646f87ffb1dc1be59075c31dd7ef37dd45ff42243866f487ac911135be1760de","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/almjasheva2016-s107042721606001x-cofe2o4-nanocrystalline-powders-external-2-s01-heat.svg","asset_sha256":"38c8f861330a561d53e10540029e22abfd72d3a6ad747041a00cad079681f3ab","caption":"External heating of the reaction medium. temperature: 130 °C. Recipe-level reported vessel: steel autoclaves with Teflon crucibles. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

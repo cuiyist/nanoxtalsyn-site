@@ -1,13 +1,1 @@
-{
-  "record_id": "x2011-jp109301d-si-ncs-fragmented-in-ethanol-1",
-  "source_record_sha256": "5b03a0209b2c5177551e86985a6b7d81d9763cc7be791baec974677d92bab372",
-  "bindings": [
-    {
-      "operation_id": "s01-dissolve",
-      "asset_path": "assets/protocol/x2011-jp109301d-si-ncs-fragmented-in-ethanol-1-s01-dissolve.svg",
-      "asset_sha256": "e0b278bff244a483934f9420c169dec42680ed307761eddad31fd080c9d56b93",
-      "caption": "Dissolve Si-nc powder in ethanol. Recipe-level reported vessel: glass container. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"x2011-jp109301d-si-ncs-fragmented-in-ethanol-1","source_record_sha256":"5b03a0209b2c5177551e86985a6b7d81d9763cc7be791baec974677d92bab372","bindings":[{"operation_id":"s01-dissolve","asset_path":"assets/protocol/x2011-jp109301d-si-ncs-fragmented-in-ethanol-1-s01-dissolve.svg","asset_sha256":"e0b278bff244a483934f9420c169dec42680ed307761eddad31fd080c9d56b93","caption":"Dissolve Si-nc powder in ethanol. Recipe-level reported vessel: glass container. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

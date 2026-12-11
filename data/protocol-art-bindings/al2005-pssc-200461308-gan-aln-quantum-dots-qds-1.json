@@ -1,13 +1,1 @@
-{
-  "record_id": "al2005-pssc-200461308-gan-aln-quantum-dots-qds-1",
-  "source_record_sha256": "9220202874c0ac7e23e124220ac1dc431adcb8a820b7cf24fc2f26356034fc5d",
-  "bindings": [
-    {
-      "operation_id": "s01-grow",
-      "asset_path": "assets/protocol/al2005-pssc-200461308-gan-aln-quantum-dots-qds-1-s01-grow.svg",
-      "asset_sha256": "a4e569df900819f6009cb8d185e31a9e7259139d6e130ad5b74142a2ce72c4c4",
-      "caption": "Stacks of GaN/AlN QDs grown on a thin AlN buffer layer. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"al2005-pssc-200461308-gan-aln-quantum-dots-qds-1","source_record_sha256":"9220202874c0ac7e23e124220ac1dc431adcb8a820b7cf24fc2f26356034fc5d","bindings":[{"operation_id":"s01-grow","asset_path":"assets/protocol/al2005-pssc-200461308-gan-aln-quantum-dots-qds-1-s01-grow.svg","asset_sha256":"a4e569df900819f6009cb8d185e31a9e7259139d6e130ad5b74142a2ce72c4c4","caption":"Stacks of GaN/AlN QDs grown on a thin AlN buffer layer. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

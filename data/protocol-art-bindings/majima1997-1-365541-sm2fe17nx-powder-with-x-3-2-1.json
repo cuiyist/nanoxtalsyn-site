@@ -1,13 +1,1 @@
-{
-  "record_id": "majima1997-1-365541-sm2fe17nx-powder-with-x-3-2-1",
-  "source_record_sha256": "73b0389337fe2bd9b939e3aaaa1ef83c0b14a4a013558fca89ad0c55a82d6fa3",
-  "bindings": [
-    {
-      "operation_id": "s01-nitride",
-      "asset_path": "assets/protocol/majima1997-1-365541-sm2fe17nx-powder-with-x-3-2-1-s01-nitride.svg",
-      "asset_sha256": "73209aa88b7133203545047bc8d5745e5529e96757c7c1d7b63b2eaf7159aeac",
-      "caption": "Nitriding in N2. temperature: 723 K. duration: 6 h. Recipe-level reported vessel: rotary ball mill. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"majima1997-1-365541-sm2fe17nx-powder-with-x-3-2-1","source_record_sha256":"73b0389337fe2bd9b939e3aaaa1ef83c0b14a4a013558fca89ad0c55a82d6fa3","bindings":[{"operation_id":"s01-nitride","asset_path":"assets/protocol/majima1997-1-365541-sm2fe17nx-powder-with-x-3-2-1-s01-nitride.svg","asset_sha256":"73209aa88b7133203545047bc8d5745e5529e96757c7c1d7b63b2eaf7159aeac","caption":"Nitriding in N2. temperature: 723 K. duration: 6 h. Recipe-level reported vessel: rotary ball mill. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

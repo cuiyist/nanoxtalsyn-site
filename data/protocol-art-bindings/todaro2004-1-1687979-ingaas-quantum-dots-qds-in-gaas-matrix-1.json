@@ -1,13 +1,1 @@
-{
-  "record_id": "todaro2004-1-1687979-ingaas-quantum-dots-qds-in-gaas-matrix-1",
-  "source_record_sha256": "11f1e69c4778783fc3117d0c07f752e295932c3da7f80c3d00f7260d8f9b4d11",
-  "bindings": [
-    {
-      "operation_id": "s01-grow",
-      "asset_path": "assets/protocol/todaro2004-1-1687979-ingaas-quantum-dots-qds-in-gaas-matrix-1-s01-grow.svg",
-      "asset_sha256": "f104009af51302d2b8a14e4d7c9e9b0721d8c10758b77604df4b56e6a0c3b29c",
-      "caption": "Grow GaAs cap layer. Recipe-level reported vessel: low-pressure MOCVD reactor. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"todaro2004-1-1687979-ingaas-quantum-dots-qds-in-gaas-matrix-1","source_record_sha256":"11f1e69c4778783fc3117d0c07f752e295932c3da7f80c3d00f7260d8f9b4d11","bindings":[{"operation_id":"s01-grow","asset_path":"assets/protocol/todaro2004-1-1687979-ingaas-quantum-dots-qds-in-gaas-matrix-1-s01-grow.svg","asset_sha256":"f104009af51302d2b8a14e4d7c9e9b0721d8c10758b77604df4b56e6a0c3b29c","caption":"Grow GaAs cap layer. Recipe-level reported vessel: low-pressure MOCVD reactor. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

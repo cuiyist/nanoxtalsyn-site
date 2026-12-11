@@ -1,13 +1,1 @@
-{
-  "record_id": "frank2007-pssb-200776158-mwcnt-tio2-anatase-heterostructure-from-3",
-  "source_record_sha256": "319d88c2c18b64d410cb34569017490ffa0b95c7598c6620eb147f4247792d91",
-  "bindings": [
-    {
-      "operation_id": "s01-calcine",
-      "asset_path": "assets/protocol/frank2007-pssb-200776158-mwcnt-tio2-anatase-heterostructure-from-3-s01-calcine.svg",
-      "asset_sha256": "85c94a92fe593929ef945b7c8920daf0a8166477c6b9603a31f7cd274bd1dcc3",
-      "caption": "Calcination in air. temperature: 400 °C. duration: 60 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"frank2007-pssb-200776158-mwcnt-tio2-anatase-heterostructure-from-3","source_record_sha256":"319d88c2c18b64d410cb34569017490ffa0b95c7598c6620eb147f4247792d91","bindings":[{"operation_id":"s01-calcine","asset_path":"assets/protocol/frank2007-pssb-200776158-mwcnt-tio2-anatase-heterostructure-from-3-s01-calcine.svg","asset_sha256":"85c94a92fe593929ef945b7c8920daf0a8166477c6b9603a31f7cd274bd1dcc3","caption":"Calcination in air. temperature: 400 °C. duration: 60 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

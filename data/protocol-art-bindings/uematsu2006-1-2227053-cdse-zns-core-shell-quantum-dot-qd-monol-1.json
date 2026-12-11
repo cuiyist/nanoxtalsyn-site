@@ -1,13 +1,1 @@
-{
-  "record_id": "uematsu2006-1-2227053-cdse-zns-core-shell-quantum-dot-qd-monol-1",
-  "source_record_sha256": "e39de0743b51f6f0ed74e4b56e9a3d52dc5c68f579ab357ef40c6c270fe567cd",
-  "bindings": [
-    {
-      "operation_id": "s01-synthesize",
-      "asset_path": "assets/protocol/uematsu2006-1-2227053-cdse-zns-core-shell-quantum-dot-qd-monol-1-s01-synthesize.svg",
-      "asset_sha256": "6636220b9c59a16e12c030cc6a2580db1ed45431f1a79faf8505ab47f76e7145",
-      "caption": "CdSe/ZnS core/shell QDs synthesized using a colloidal chemical method. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"uematsu2006-1-2227053-cdse-zns-core-shell-quantum-dot-qd-monol-1","source_record_sha256":"e39de0743b51f6f0ed74e4b56e9a3d52dc5c68f579ab357ef40c6c270fe567cd","bindings":[{"operation_id":"s01-synthesize","asset_path":"assets/protocol/uematsu2006-1-2227053-cdse-zns-core-shell-quantum-dot-qd-monol-1-s01-synthesize.svg","asset_sha256":"6636220b9c59a16e12c030cc6a2580db1ed45431f1a79faf8505ab47f76e7145","caption":"CdSe/ZnS core/shell QDs synthesized using a colloidal chemical method. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

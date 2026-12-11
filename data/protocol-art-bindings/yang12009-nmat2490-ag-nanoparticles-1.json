@@ -1,13 +1,1 @@
-{
-  "record_id": "yang12009-nmat2490-ag-nanoparticles-1",
-  "source_record_sha256": "bcb318077520262f50abdb8063e89593ddc5db52fa4da2029930f3608f46f92c",
-  "bindings": [
-    {
-      "operation_id": "s01-add",
-      "asset_path": "assets/protocol/yang12009-nmat2490-ag-nanoparticles-1-s01-add.svg",
-      "asset_sha256": "60817bdf91fd41f360fd9986a09c571f060426af7287007ed015508a3a4584a3",
-      "caption": "Add HDD to toluene solution of Ag(I). temperature: 100 °C. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.6"
-    }
-  ]
-}
+{"record_id":"yang12009-nmat2490-ag-nanoparticles-1","source_record_sha256":"bcb318077520262f50abdb8063e89593ddc5db52fa4da2029930f3608f46f92c","bindings":[{"operation_id":"s01-add","asset_path":"assets/protocol/yang12009-nmat2490-ag-nanoparticles-1-s01-add.svg","asset_sha256":"60817bdf91fd41f360fd9986a09c571f060426af7287007ed015508a3a4584a3","caption":"Add HDD to toluene solution of Ag(I). temperature: 100 °C. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.6"}]}

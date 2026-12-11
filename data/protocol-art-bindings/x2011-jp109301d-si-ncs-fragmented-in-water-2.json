@@ -1,13 +1,1 @@
-{
-  "record_id": "x2011-jp109301d-si-ncs-fragmented-in-water-2",
-  "source_record_sha256": "7a8cd822eb55b6ae8a35031585abc7f6aac969fed2b9cab587f2687a3036d005",
-  "bindings": [
-    {
-      "operation_id": "s01-dissolve",
-      "asset_path": "assets/protocol/x2011-jp109301d-si-ncs-fragmented-in-water-2-s01-dissolve.svg",
-      "asset_sha256": "256079dfe4cda4c790c26bb06360bd52d398ab47cc1894a414405cb2cf8456c5",
-      "caption": "Dissolve Si-nc powder in water with ethanol as wetting agent. Recipe-level reported vessel: glass container. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"x2011-jp109301d-si-ncs-fragmented-in-water-2","source_record_sha256":"7a8cd822eb55b6ae8a35031585abc7f6aac969fed2b9cab587f2687a3036d005","bindings":[{"operation_id":"s01-dissolve","asset_path":"assets/protocol/x2011-jp109301d-si-ncs-fragmented-in-water-2-s01-dissolve.svg","asset_sha256":"256079dfe4cda4c790c26bb06360bd52d398ab47cc1894a414405cb2cf8456c5","caption":"Dissolve Si-nc powder in water with ethanol as wetting agent. Recipe-level reported vessel: glass container. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

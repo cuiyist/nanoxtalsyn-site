@@ -1,13 +1,1 @@
-{
-  "record_id": "x2012-jp208707p-tio2-nanocrystals-1",
-  "source_record_sha256": "1a02810d19e782c58d44f9ae611ab906174651bfb272f1848f1d2e6f72de64d8",
-  "bindings": [
-    {
-      "operation_id": "s01-anneal",
-      "asset_path": "assets/protocol/x2012-jp208707p-tio2-nanocrystals-1-s01-anneal.svg",
-      "asset_sha256": "f0e22372889d7dab9d8be2bd885af154966ce04de8e70a849a3a5f38c9ed3b03",
-      "caption": "Vacuum annealing to T = 923 K. temperature: 923 K. duration: 20 min. Recipe-level reported vessel: flow reactor system. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.3"
-    }
-  ]
-}
+{"record_id":"x2012-jp208707p-tio2-nanocrystals-1","source_record_sha256":"1a02810d19e782c58d44f9ae611ab906174651bfb272f1848f1d2e6f72de64d8","bindings":[{"operation_id":"s01-anneal","asset_path":"assets/protocol/x2012-jp208707p-tio2-nanocrystals-1-s01-anneal.svg","asset_sha256":"f0e22372889d7dab9d8be2bd885af154966ce04de8e70a849a3a5f38c9ed3b03","caption":"Vacuum annealing to T = 923 K. temperature: 923 K. duration: 20 min. Recipe-level reported vessel: flow reactor system. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.3"}]}

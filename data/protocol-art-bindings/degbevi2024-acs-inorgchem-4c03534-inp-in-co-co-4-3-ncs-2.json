@@ -1,13 +1,1 @@
-{
-  "record_id": "degbevi2024-acs-inorgchem-4c03534-inp-in-co-co-4-3-ncs-2",
-  "source_record_sha256": "9c81720c285b4ffb45ddd4ef6c25a98074c559314de7b35527e816e78d22379d",
-  "bindings": [
-    {
-      "operation_id": "s01-heat",
-      "asset_path": "assets/protocol/degbevi2024-acs-inorgchem-4c03534-inp-in-co-co-4-3-ncs-2-s01-heat.svg",
-      "asset_sha256": "eb629d6413f6b4db109a46a845055a02b46e3fb767b7aef9d52795748e8fe229",
-      "caption": "Heat the toluene suspension of InP-InCl3 NCs and Et3SiCo(CO)4. temperature: 80 °C. duration: 3 h. Recipe-level reported vessel: Schlenk tube. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"degbevi2024-acs-inorgchem-4c03534-inp-in-co-co-4-3-ncs-2","source_record_sha256":"9c81720c285b4ffb45ddd4ef6c25a98074c559314de7b35527e816e78d22379d","bindings":[{"operation_id":"s01-heat","asset_path":"assets/protocol/degbevi2024-acs-inorgchem-4c03534-inp-in-co-co-4-3-ncs-2-s01-heat.svg","asset_sha256":"eb629d6413f6b4db109a46a845055a02b46e3fb767b7aef9d52795748e8fe229","caption":"Heat the toluene suspension of InP-InCl3 NCs and Et3SiCo(CO)4. temperature: 80 °C. duration: 3 h. Recipe-level reported vessel: Schlenk tube. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

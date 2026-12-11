@@ -1,13 +1,1 @@
-{
-  "record_id": "cheng2007-1-2776155-homogeneous-nanocrystalline-cubic-silico-1",
-  "source_record_sha256": "22bd467c2736163fc2bf966335ca268cce13f090f21773eb34fbc2da3634d863",
-  "bindings": [
-    {
-      "operation_id": "s01-deposit",
-      "asset_path": "assets/protocol/cheng2007-1-2776155-homogeneous-nanocrystalline-cubic-silico-1-s01-deposit.svg",
-      "asset_sha256": "4af53abb1ab07370718001514eb887410d3563a1c6e549392bd2c5d084d2743c",
-      "caption": "Inductively coupled plasma chemical vapor deposition. temperature: 300 °C. Recipe-level reported vessel: low-frequency (460 kHz) inductively coupled plasma reactor. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"cheng2007-1-2776155-homogeneous-nanocrystalline-cubic-silico-1","source_record_sha256":"22bd467c2736163fc2bf966335ca268cce13f090f21773eb34fbc2da3634d863","bindings":[{"operation_id":"s01-deposit","asset_path":"assets/protocol/cheng2007-1-2776155-homogeneous-nanocrystalline-cubic-silico-1-s01-deposit.svg","asset_sha256":"4af53abb1ab07370718001514eb887410d3563a1c6e549392bd2c5d084d2743c","caption":"Inductively coupled plasma chemical vapor deposition. temperature: 300 °C. Recipe-level reported vessel: low-frequency (460 kHz) inductively coupled plasma reactor. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

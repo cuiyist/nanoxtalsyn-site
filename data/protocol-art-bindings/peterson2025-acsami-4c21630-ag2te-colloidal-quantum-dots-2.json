@@ -1,13 +1,1 @@
-{
-  "record_id": "peterson2025-acsami-4c21630-ag2te-colloidal-quantum-dots-2",
-  "source_record_sha256": "123a50a98faa00b499a3e7d378fc795b7162f3cc7e2e891e9c74a705e504fa2d",
-  "bindings": [
-    {
-      "operation_id": "s01-inject",
-      "asset_path": "assets/protocol/peterson2025-acsami-4c21630-ag2te-colloidal-quantum-dots-2-s01-inject.svg",
-      "asset_sha256": "40463a71483e64c8cd3ba3ad0276cb26e18528df2a73fc961e41455998ccdebe",
-      "caption": "Inject Te solution. Recipe-level reported vessel: 20 mL glass scintillation vial. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"peterson2025-acsami-4c21630-ag2te-colloidal-quantum-dots-2","source_record_sha256":"123a50a98faa00b499a3e7d378fc795b7162f3cc7e2e891e9c74a705e504fa2d","bindings":[{"operation_id":"s01-inject","asset_path":"assets/protocol/peterson2025-acsami-4c21630-ag2te-colloidal-quantum-dots-2-s01-inject.svg","asset_sha256":"40463a71483e64c8cd3ba3ad0276cb26e18528df2a73fc961e41455998ccdebe","caption":"Inject Te solution. Recipe-level reported vessel: 20 mL glass scintillation vial. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

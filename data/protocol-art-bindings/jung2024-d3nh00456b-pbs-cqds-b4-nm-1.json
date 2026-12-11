@@ -1,13 +1,1 @@
-{
-  "record_id": "jung2024-d3nh00456b-pbs-cqds-b4-nm-1",
-  "source_record_sha256": "f1176af5d7d073c246484b030a37a64c72bb034b949e3d36a6d9507cf733d72d",
-  "bindings": [
-    {
-      "operation_id": "s01-inject",
-      "asset_path": "assets/protocol/jung2024-d3nh00456b-pbs-cqds-b4-nm-1-s01-inject.svg",
-      "asset_sha256": "cea5aa55689e76322c6bf374da1c4fdc316cb58b89066dcbb2b840905f930ef6",
-      "caption": "Injecting the sulfur precursor. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.6"
-    }
-  ]
-}
+{"record_id":"jung2024-d3nh00456b-pbs-cqds-b4-nm-1","source_record_sha256":"f1176af5d7d073c246484b030a37a64c72bb034b949e3d36a6d9507cf733d72d","bindings":[{"operation_id":"s01-inject","asset_path":"assets/protocol/jung2024-d3nh00456b-pbs-cqds-b4-nm-1-s01-inject.svg","asset_sha256":"cea5aa55689e76322c6bf374da1c4fdc316cb58b89066dcbb2b840905f930ef6","caption":"Injecting the sulfur precursor. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.6"}]}

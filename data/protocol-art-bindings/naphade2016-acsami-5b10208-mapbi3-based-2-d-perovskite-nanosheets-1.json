@@ -1,13 +1,1 @@
-{
-  "record_id": "naphade2016-acsami-5b10208-mapbi3-based-2-d-perovskite-nanosheets-1",
-  "source_record_sha256": "0251d67807d46227ae46529722c64d013b67656cef82a42d87b7d9d9d6aa55e8",
-  "bindings": [
-    {
-      "operation_id": "s01-electrospray",
-      "asset_path": "assets/protocol/naphade2016-acsami-5b10208-mapbi3-based-2-d-perovskite-nanosheets-1-s01-electrospray.svg",
-      "asset_sha256": "ae2e0eaa028763ce0d7a54bb5a60a1974996cabf7e9ac81916dd34142966814b",
-      "caption": "Electrospray solution into toluene bath with OA. duration: 20 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"naphade2016-acsami-5b10208-mapbi3-based-2-d-perovskite-nanosheets-1","source_record_sha256":"0251d67807d46227ae46529722c64d013b67656cef82a42d87b7d9d9d6aa55e8","bindings":[{"operation_id":"s01-electrospray","asset_path":"assets/protocol/naphade2016-acsami-5b10208-mapbi3-based-2-d-perovskite-nanosheets-1-s01-electrospray.svg","asset_sha256":"ae2e0eaa028763ce0d7a54bb5a60a1974996cabf7e9ac81916dd34142966814b","caption":"Electrospray solution into toluene bath with OA. duration: 20 min. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}

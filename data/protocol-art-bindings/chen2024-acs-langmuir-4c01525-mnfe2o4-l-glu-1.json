@@ -1,13 +1,1 @@
-{
-  "record_id": "chen2024-acs-langmuir-4c01525-mnfe2o4-l-glu-1",
-  "source_record_sha256": "d90f299456895cef3c8616e927865d3273af2fd46bc6383340b12a83666d891d",
-  "bindings": [
-    {
-      "operation_id": "s01-mix",
-      "asset_path": "assets/protocol/chen2024-acs-langmuir-4c01525-mnfe2o4-l-glu-1-s01-mix.svg",
-      "asset_sha256": "0725d44d89d674739496fbd6b21e701c5a28d8be8856b98bdc4e3ebb6343bed1",
-      "caption": "MnFe2O4 CNA mixed with L-glutamic acid solution. temperature: 60 °C. duration: 6 h. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.",
-      "source_locator": "Main PDF p.2"
-    }
-  ]
-}
+{"record_id":"chen2024-acs-langmuir-4c01525-mnfe2o4-l-glu-1","source_record_sha256":"d90f299456895cef3c8616e927865d3273af2fd46bc6383340b12a83666d891d","bindings":[{"operation_id":"s01-mix","asset_path":"assets/protocol/chen2024-acs-langmuir-4c01525-mnfe2o4-l-glu-1-s01-mix.svg","asset_sha256":"0725d44d89d674739496fbd6b21e701c5a28d8be8856b98bdc4e3ebb6343bed1","caption":"MnFe2O4 CNA mixed with L-glutamic acid solution. temperature: 60 °C. duration: 6 h. Recipe-level vessel: not reported. No vessel assignment is made for this step. Conceptual action diagram. Arrows indicate an action only; no apparatus detail is inferred.","source_locator":"Main PDF p.2"}]}
