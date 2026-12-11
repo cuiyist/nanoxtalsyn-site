@@ -2,7 +2,7 @@
 
 ## Papers used in the published website
 
-Dataset **0.41.2** · **3672 primary source groups** · release `compact-native-boundary-receipt-fix-r02`. Records are not independent experiments.
+Dataset **0.41.2** · **3674 primary source groups** · release `compact-two-paper-after-239`. Records are not independent experiments.
 
 - not reported (year unrecorded). 10.1007_s11051-010-0042-z. [10.1007/s11051-010-0042-z](https://doi.org/10.1007/s11051-010-0042-z). Review scope remains stated in the linked website records.
 
@@ -5480,6 +5480,8 @@ Dataset **0.41.2** · **3672 primary source groups** · release `compact-native-
 
 - Max R. Friedfeld; Dane A. Johnson; Brandi M. Cossairt (2019). Conversion of InP Clusters to Quantum Dots. *Inorganic Chemistry*, 58, 803–810. [10.1021/acs.inorgchem.8b02945](https://doi.org/10.1021/acs.inorgchem.8b02945). [Source review and scope](https://cuiyist.github.io/nanoxtalsyn-site/paper-review.html?id=friedfeld2019).
 
+- Seongkeun Oh and Jiwan Kim (2019). Correlation between the Morphology of ZnO Layers and the Electroluminescence of Quantum Dot Light-Emitting Diodes. [10.3390/app9214539](https://doi.org/10.3390/app9214539). Review scope remains stated in the linked website records.
+
 - Hwang-Sik Yun; Kyeongchan Noh; Jigeon Kim; Sung Hoon Noh; Gi-Hwan Kim; Woongkyu Lee; Hyon Bin Na; Tae-Sik Yoon; Jaeyoung Jang; Younghoon Kim; Seong-Yong Cho (2019). CsPbBr 3 Perovskite Quantum Dot Light‐Emitting Diodes Using Atomic Layer Deposited Al 2 O 3 and ZnO Interlayers. [10.1002/pssr.201900573](https://doi.org/10.1002/pssr.201900573). Review scope remains stated in the linked website records.
 
 - Yucheng Yuan; Hua Zhu; Xudong Wang; Dingzhou Cui; Zehua Gao; Dong Su; Jing Zhao; Ou Chen (2019). Cu-Catalyzed Synthesis of CdZnSe–CdZnS Alloy Quantum Dots with Highly Tunable Emission. [10.1021/acs.chemmater.9b00557](https://doi.org/10.1021/acs.chemmater.9b00557). Review scope remains stated in the linked website records.
@@ -6187,6 +6189,8 @@ Dataset **0.41.2** · **3672 primary source groups** · release `compact-native-
 - Lin Huang; Zikang Ye; Lei Yang; Jiongzhao Li; Haiyan Qin; Xiaogang Peng (2021). Synthesis of Colloidal Quantum Dots with an Ultranarrow Photoluminescence Peak. [10.1021/acs.chemmater.0c04757](https://doi.org/10.1021/acs.chemmater.0c04757). Review scope remains stated in the linked website records.
 
 - Léo Angelé; Sébastien Dreyfuss; Benoit Dubertret; Nicolas Mézailles (2021). Synthesis of Monodisperse InP Quantum Dots: Use of an Acid-Free Indium Carboxylate Precursor. [10.1021/acs.inorgchem.0c03117](https://doi.org/10.1021/acs.inorgchem.0c03117). Review scope remains stated in the linked website records.
+
+- K. Saravanakumar; J. Prasath; R. Rajesh (2021). Synthesis of SnO2 and MoS2 nano composites for supercapacitor applications. [10.1016/j.matpr.2021.03.132](https://doi.org/10.1016/j.matpr.2021.03.132). Review scope remains stated in the linked website records.
 
 - Sasirekha Chelladurai; Raghavan Chandrasekaran; Sivaraman Murugasen (2021). Synthesis of Spinel Nanocrystalline ZnFe2O4: Structural, Optical, Magnetic and Electrical properties. [10.21203/rs.3.rs-187066/v1](https://doi.org/10.21203/rs.3.rs-187066/v1). Review scope remains stated in the linked website records.
 
