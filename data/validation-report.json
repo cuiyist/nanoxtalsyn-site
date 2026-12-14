@@ -1,12 +1,12 @@
 {
   "status": "passed",
   "dataset_version": "0.41.2",
-  "records": 7992,
-  "recipe_records": 6409,
+  "records": 8001,
+  "recipe_records": 6418,
   "shared_procedures": 1018,
   "independent_experiment_count": null,
-  "source_groups": 3713,
-  "families": 1629,
+  "source_groups": 3722,
+  "families": 1633,
   "eligible_by_task": {
     "precursor_selection": 97,
     "partial_protocol": 139,
@@ -31,7 +31,7 @@
     "PbS benchmark rows are published numeric experiments, not individually reviewed complete protocols. The baseline is evaluated separately within that study.",
     "Five selected PbS failure rows are retained as evidence with null continuous targets."
   ],
-  "curated_recipes": 6309,
+  "curated_recipes": 6318,
   "contextual_observation_records": 565,
   "published_benchmark_rows": 100,
   "structure_recipe_coverage": {
@@ -53,12 +53,12 @@
     },
     "ready_record_ids": [],
     "exclusion_reason_record_counts": {
-      "audited_task_profile_missing": 7992,
+      "audited_task_profile_missing": 8001,
       "explicit_sample_recipe_link_missing": 21,
       "measured_label_not_approved": 38,
-      "no_sample_coordinate_asset": 7932,
-      "source_review_required": 5107,
-      "task_not_requested": 7967
+      "no_sample_coordinate_asset": 7941,
+      "source_review_required": 5116,
+      "task_not_requested": 7976
     }
   },
   "structure_outcome_coverage": {
@@ -74,7 +74,7 @@
   },
   "reader_collection": {
     "schema_version": "mattersyn.reader-collection/1",
-    "material_families": 1461,
+    "material_families": 1465,
     "material_family_definition": "Distinct directly synthesized material systems; component-only cross-links excluded.",
     "material_systems": [
       "(4-FPEA)4AgBiI8",
@@ -301,6 +301,7 @@
       "C@SiO2",
       "CDs",
       "CH3NH3PbBr3",
+      "CH3NH3PbBr3/ZrO2",
       "CH3NH3PbI1.5Br1.5",
       "CH3NH3PbI3",
       "CI-PbS",
@@ -491,6 +492,7 @@
       "CdZnS/ZnS",
       "CdZnSe",
       "CdZnSe/Cd0.2Zn0.8S/ZnS",
+      "CdZnSe/CdS(3)",
       "CdZnSe/CdZnS/ZnS",
       "CdZnSe/ZnSe",
       "CdZnSe/ZnSe/ZnSeS/ZnS",
@@ -632,6 +634,7 @@
       "Cu(2−x)Te",
       "Cu-Ga-Zn-S",
       "Cu-In",
+      "Cu-In-Zn-S",
       "Cu-N-C",
       "Cu-Zn-In-S",
       "Cu/CuAu",
@@ -1104,6 +1107,7 @@
       "NaYF4:Yb",
       "NaYF4:Yb3+",
       "NaYF4:Yb3+/Er3+",
+      "NaYF4:Yb3+–Er3+",
       "NaxMn[Fe(CN)6]y·nH2O",
       "Nb",
       "Nb3Al",
@@ -1539,12 +1543,12 @@
       "γ-Fe2O3/HgS",
       "γ-Fe2O3/ZnS"
     ],
-    "contributing_papers": 3713,
+    "contributing_papers": 3722,
     "source_coverage": {
-      "total_contributing_papers": 3713,
+      "total_contributing_papers": 3722,
       "reviewed_contributing_papers": 244,
       "audited_contributing_papers": 244,
-      "machine_extracted_contributing_papers": 3469,
+      "machine_extracted_contributing_papers": 3478,
       "audited_primary_dois": [
         "10.1002/1521-4095(20021002)14:19<1405::aid-adma1405>3.0.co;2-b",
         "10.1002/adfm.200500603",
@@ -2269,6 +2273,7 @@
         "10.1016/j.electacta.2020.136207",
         "10.1016/j.electacta.2020.136606",
         "10.1016/j.ijbiomac.2023.126453",
+        "10.1016/j.ijpharm.2020.119091",
         "10.1016/j.infrared.2010.12.031",
         "10.1016/j.inoche.2019.01.001",
         "10.1016/j.jallcom.2009.07.166",
@@ -2276,6 +2281,7 @@
         "10.1016/j.jallcom.2017.05.237",
         "10.1016/j.jallcom.2019.01.120",
         "10.1016/j.jallcom.2019.01.317",
+        "10.1016/j.jallcom.2019.152558",
         "10.1016/j.jallcom.2021.159527",
         "10.1016/j.jallcom.2024.175068",
         "10.1016/j.jcat.2016.11.028",
@@ -2294,6 +2300,7 @@
         "10.1016/j.jiec.2025.04.043",
         "10.1016/j.jpcs.2019.01.023",
         "10.1016/j.jphotobiol.2017.10.020",
+        "10.1016/j.jphotochem.2015.01.012",
         "10.1016/j.jpowsour.2014.06.104",
         "10.1016/j.jpowsour.2014.12.022",
         "10.1016/j.jpowsour.2016.11.069",
@@ -2725,6 +2732,7 @@
         "10.1021/acs.nanolett.7b04700",
         "10.1021/acs.nanolett.8b00077",
         "10.1021/acs.nanolett.8b03457",
+        "10.1021/acs.nanolett.8b03966",
         "10.1021/acs.nanolett.9b01305",
         "10.1021/acs.nanolett.9b01666",
         "10.1021/acs.nanolett.9b01914",
@@ -2819,6 +2827,7 @@
         "10.1021/acsami.5c17962",
         "10.1021/acsami.5c23166",
         "10.1021/acsami.5c25535",
+        "10.1021/acsami.6b00109",
         "10.1021/acsami.6b02318",
         "10.1021/acsami.6b04614",
         "10.1021/acsami.6b09496",
@@ -2935,6 +2944,7 @@
         "10.1021/acsanm.5c05649",
         "10.1021/acsanm.5c05791",
         "10.1021/acsanm.6c00268",
+        "10.1021/acsanm.6c00733",
         "10.1021/acsanm.6c00834",
         "10.1021/acsanm.8b00147",
         "10.1021/acsanm.8b00210",
@@ -3015,6 +3025,7 @@
         "10.1021/acsnano.6b01266",
         "10.1021/acsnano.6b02796",
         "10.1021/acsnano.6b03175",
+        "10.1021/acsnano.6b07898",
         "10.1021/acsnano.6b08674",
         "10.1021/acsnano.6b08747",
         "10.1021/acsnano.6c01723",
@@ -3071,9 +3082,11 @@
         "10.1021/acsphotonics.5c00865",
         "10.1021/acsphotonics.5c02318",
         "10.1021/acsphotonics.5c02796",
+        "10.1021/acsphotonics.6b00896",
         "10.1021/acsphotonics.8b01028",
         "10.1021/acsphotonics.9b00491",
         "10.1021/acsphotonics.9b01542",
+        "10.1021/acssensors.6b00673",
         "10.1021/acssuschemeng.0c00106",
         "10.1021/acssuschemeng.0c01698",
         "10.1021/acssuschemeng.0c04600",
@@ -5264,14 +5277,14 @@
       ],
       "count_definition": "Distinct primary sources represented in regular material pages, separated by review status. Each paper counts once regardless of variants; supporting citations do not add papers. Source-extracted contributions are not independently audited or training eligible."
     },
-    "synthesis_structure_pairs": 5871,
+    "synthesis_structure_pairs": 5880,
     "audited_synthesis_structure_pairs": 864,
-    "source_extracted_record_pairs": 5007,
+    "source_extracted_record_pairs": 5016,
     "more_comprehensive_pairs": 6,
-    "partial_pairs": 5865,
+    "partial_pairs": 5874,
     "count_definition": "Audited recipe/sample rows retain their existing definition and identifiers. The display also includes one row per additional source-linked record, including supporting and assembly records. Missing product or structural details remain blank. Multiple measurements do not add rows. This display count does not grant training eligibility or establish independent physical batches.",
     "documentation_rubric": "More comprehensive means at least two source-backed quantified synthesis inputs, two source-located operations, reported temperature and duration, sample-linked phase, morphology and dimensions, and an available reference unit cell. Partial pairs lack one or more of these categories. Neither category implies a complete laboratory SOP or training readiness.",
-    "all_records": 7992,
+    "all_records": 8001,
     "experimental_series_rows": 100
   },
   "queue_count": 37,
@@ -5280,21 +5293,21 @@
     "schema": "nanoxtalsyn-record-export/1",
     "download_name": "records.jsonl",
     "encoding": "utf-8",
-    "record_count": 7992,
-    "bytes": 123825397,
-    "sha256": "78d29ddbb9b21c4d0b92e40479c35a7e1694c58e8d483dd989a325e10f523df2",
+    "record_count": 8001,
+    "bytes": 123975395,
+    "sha256": "7443a171e98d97b1075ff0ea91e2353f530db77ec508e70f17cca3199ede238e",
     "parts": [
       {
         "path": "records.part0001.jsonl",
-        "bytes": 83876066,
-        "record_count": 5164,
-        "sha256": "385ed7e1cc550e5b872ab554a86bcea5e90adb2421fcc44ec36f1c475dedd4cc"
+        "bytes": 83875678,
+        "record_count": 5165,
+        "sha256": "4cc191f462f98bfd9ae3bf7569276f41072daf480d8cc0625bb06874aea183d2"
       },
       {
         "path": "records.part0002.jsonl",
-        "bytes": 39949331,
-        "record_count": 2828,
-        "sha256": "28dc55a61cfc7b33a39ed2a4f77ec8334bc14c000b32431e2ccde48df955f1ba"
+        "bytes": 40099717,
+        "record_count": 2836,
+        "sha256": "5c8d39b7162877249a660ba81b499539770f4889d4a370dd79bf457aab2b70d2"
       }
     ]
   }
