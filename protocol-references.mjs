@@ -1,4 +1,4 @@
-import {chemicalRegistry,chemicalEntry,openChemical} from './chemical-viewer.mjs?v=pages-figures-68e61e5aa8e3dc80';
+import {chemicalRegistry,chemicalEntry,openChemical} from './chemical-viewer.mjs?v=pages-figures-2456a62069a00dcc';
 import {el,button,isEquipment,recordURL,link} from './reader-utils.mjs?v=0.41.9';
 let equipmentDialog;
 export function showEquipment(material){
