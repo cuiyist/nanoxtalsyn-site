@@ -11,13 +11,13 @@ import {el,link,button,badge,section,disclosure,siteURL,recordURL,human,isEquipm
 
 import {quantityValue} from './quantity-value.mjs';
 
-import {chemicalRegistry,chemicalEntry,chemicalImage,chemicalCardPicture,openChemical,hasRotatableChemicalModel,chemicalButtonLabel,chemicalDisplayCaption} from './chemical-viewer.mjs?v=pages-figures-90cd729143cb39b3';
+import {chemicalRegistry,chemicalEntry,chemicalImage,chemicalCardPicture,openChemical,hasRotatableChemicalModel,chemicalButtonLabel,chemicalDisplayCaption} from './chemical-viewer.mjs?v=pages-figures-14368d522ad5e502';
 
-import {mountProtocol} from './protocol-visuals.mjs?v=pages-figures-90cd729143cb39b3';
+import {mountProtocol} from './protocol-visuals.mjs?v=pages-figures-14368d522ad5e502';
 
-import {mountReaderStructures} from './reader-structures.mjs?v=pages-figures-90cd729143cb39b3';
+import {mountReaderStructures} from './reader-structures.mjs?v=pages-figures-14368d522ad5e502';
 
-import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-90cd729143cb39b3';
+import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-14368d522ad5e502';
 import {loadReaderPresentations,loadReaderRecordPresentation} from './reader-presentation-loader.mjs?v=0.56.0-index3';
 const cache=new Map();
 
