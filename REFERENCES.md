@@ -2,7 +2,7 @@
 
 ## Papers used in the published website
 
-Dataset **0.41.2** · **3796 primary source groups** · release `verified-main-documents-after249-wavey`. Records are not independent experiments.
+Dataset **0.41.2** · **3799 primary source groups** · release `verified-aa2-after250-r03`. Records are not independent experiments.
 
 - not reported (year unrecorded). 10.1007_s11051-010-0042-z. [10.1007/s11051-010-0042-z](https://doi.org/10.1007/s11051-010-0042-z). Review scope remains stated in the linked website records.
 
@@ -5430,6 +5430,8 @@ Dataset **0.41.2** · **3796 primary source groups** · release `verified-main-d
 
 - Li Xu; Desheng Jiang; Yu Zhao; Pengcheng Yan; Jintao Dong; Junchao Qian; Huaqin Ao; Jiawen Li; Cheng Yan; Henan Li (2018). Integrated BiPO 4 nanocrystal/BiOBr heterojunction for sensitive photoelectrochemical sensing of 4-chlorophenol. [10.1039/c8dt02687d](https://doi.org/10.1039/c8dt02687d). Review scope remains stated in the linked website records.
 
+- Qingqiang Meng; Yansong Zhou; Gang Chen; Yidong Hu; Chade Lv; Liangsheng Qiang; Weinan Xing (2018). Integrating both homojunction and heterojunction in QDs self-decorated Bi2MoO6/BCN composites to achieve an efficient photocatalyst for Cr(VI) reduction. [10.1016/j.cej.2017.07.134](https://doi.org/10.1016/j.cej.2017.07.134). Review scope remains stated in the linked website records.
+
 - Poopathy Kathirgamanathan, Muttulingam Kumaraverl, Raghava Reddy Vanga and Seenivasagam Ravichandran (2018). Intense pulsed light (IPL) annealed sol–gel derived ZnO electron injector for the production of high efficiency inverted quantum dot light emitting devices (QLEDs). [10.1039/c8ra08136k](https://doi.org/10.1039/c8ra08136k). Review scope remains stated in the linked website records.
 
 - Hui Li; Peng Wen; Adam Hoxie; Chaochao Dun; Shiba Adhikari; Qi Li; Chang Lu; Dominique S. Itanze; Lin Jiang; David Carroll; Abdou Lachgar; Yejun Qiu; Scott M. Geyer (2018). Interface Engineering of Colloidal CdSe Quantum Dot Thin Films as Acid-Stable Photocathodes for Solar-Driven Hydrogen Evolution. [10.1021/acsami.7b19229](https://doi.org/10.1021/acsami.7b19229). Review scope remains stated in the linked website records.
@@ -5967,6 +5969,8 @@ Dataset **0.41.2** · **3796 primary source groups** · release `verified-main-d
 - Zhuangwei Bai; Lihua Shen; Jianhang Wei; Yuangang Li; Azhar Abbas; Yinyan Li; Mengnan Qu; Dongdong Zhang; Chengxiao Zhang (2020). Layered Sulfur Nanosheets Prepared by Assembly of Sulfur Quantum Dots: Implications for Wide Optical Absorption and Multiwavelength Photoluminescence. [10.1021/acsanm.0c02024](https://doi.org/10.1021/acsanm.0c02024). Review scope remains stated in the linked website records.
 
 - Jianmei Huang; Teng Lei; Martin Siron; Ye Zhang; Sunmoon Yu; Fabian Seeler; Ahmad Dehestani; Li Na Quan; Kerstin Schierle-Arndt; Peidong Yang (2020). Lead-free Cesium Europium Halide Perovskite Nanocrystals. [10.1021/acs.nanolett.0c00692](https://doi.org/10.1021/acs.nanolett.0c00692). Review scope remains stated in the linked website records.
+
+- K. P. O. Mahesh; Che-Yu Chang; Wei-Li Hong; Tzu-Hsiang Wen; Pei-Hsuan Lo; Hao-Zhe Chiu; Ching-Ling Hsu; Sheng-Fu Horng; Yu-Chiang Chao (2020). Lead-free cesium tin halide nanocrystals for light-emitting diodes and color down conversion. [10.1039/d0ra06139e](https://doi.org/10.1039/d0ra06139e). Review scope remains stated in the linked website records.
 
 - Mengmeng Hao; Yang Bai; Stefan Zeiske; Long Ren; Junxian Liu; Yongbo Yuan; Nasim Zarrabi; Ningyan Cheng; Mehri Ghasemi; Peng Chen; Miaoqiang Lyu; Dongxu He; Jung-Ho Yun; Yi Du; Yun Wang; Shanshan Ding; Ardalan Armin; Paul Meredith; Gang Liu; Hui-Ming Cheng; Lianzhou Wang (2020). Ligand-assisted cation-exchange engineering for high-efficiency colloidal Cs1−xFAxPbI3 quantum dot solar cells with reduced phase segregation. [10.1038/s41560-019-0535-7](https://doi.org/10.1038/s41560-019-0535-7). Review scope remains stated in the linked website records.
 
@@ -6681,6 +6685,8 @@ Dataset **0.41.2** · **3796 primary source groups** · release `verified-main-d
 - Alexander E. K. Kaplan; Chantalle J. Krajewska; Andrew H. Proppe; Weiwei Sun; Tara Šverko; David B. Berkinsky; Hendrik Utzat; Moungi G. Bawendi (2023). Hong–Ou–Mandel interference in colloidal CsPbBr3 perovskite nanocrystals. [10.1038/s41566-023-01225-w](https://doi.org/10.1038/s41566-023-01225-w). Review scope remains stated in the linked website records.
 
 - Rodrigo Schneider; Murilo H. M. Facure; Kelcilene B. R. Teodoro; Luiza A. Mercante; Daniel S. Correa (2023). Hydrothermal Synthesis of Fluorescent Functionalized MoS2 Quantum Dots for Heavy Metal Detection. [10.1021/acsanm.3c04983](https://doi.org/10.1021/acsanm.3c04983). Review scope remains stated in the linked website records.
+
+- Jin Young Kim; Byung Gi Kim; Woongsik Jang; Dong Hwan Wang (2023). In Situ Interfacial-Assembly Perovskite Quantum Dot via Marangoni and Capillary Convection Manipulation for Robust Luminescence. [10.1021/acsami.3c12992](https://doi.org/10.1021/acsami.3c12992). Review scope remains stated in the linked website records.
 
 - Junwei Shi; Ben Cohen-Kleinstein; Xuliang Zhang; Chenyu Zhao; Yong Zhang; Xufeng Ling; Junjun Guo; Doo-Hyun Ko; Baomin Xu; Jianyu Yuan; Wanli Ma (2023). In Situ Iodide Passivation Toward Efficient CsPbI3 Perovskite Quantum Dot Solar Cells. [10.1007/s40820-023-01134-1](https://doi.org/10.1007/s40820-023-01134-1). Review scope remains stated in the linked website records.
 
