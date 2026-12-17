@@ -1,12 +1,12 @@
 {
   "status": "passed",
   "dataset_version": "0.41.2",
-  "records": 8088,
-  "recipe_records": 6505,
+  "records": 8091,
+  "recipe_records": 6508,
   "shared_procedures": 1018,
   "independent_experiment_count": null,
-  "source_groups": 3800,
-  "families": 1661,
+  "source_groups": 3801,
+  "families": 1662,
   "eligible_by_task": {
     "precursor_selection": 97,
     "partial_protocol": 139,
@@ -31,7 +31,7 @@
     "PbS benchmark rows are published numeric experiments, not individually reviewed complete protocols. The baseline is evaluated separately within that study.",
     "Five selected PbS failure rows are retained as evidence with null continuous targets."
   ],
-  "curated_recipes": 6405,
+  "curated_recipes": 6408,
   "contextual_observation_records": 565,
   "published_benchmark_rows": 100,
   "structure_recipe_coverage": {
@@ -53,12 +53,12 @@
     },
     "ready_record_ids": [],
     "exclusion_reason_record_counts": {
-      "audited_task_profile_missing": 8088,
+      "audited_task_profile_missing": 8091,
       "explicit_sample_recipe_link_missing": 21,
       "measured_label_not_approved": 38,
-      "no_sample_coordinate_asset": 8028,
-      "source_review_required": 5203,
-      "task_not_requested": 8063
+      "no_sample_coordinate_asset": 8031,
+      "source_review_required": 5206,
+      "task_not_requested": 8066
     }
   },
   "structure_outcome_coverage": {
@@ -74,7 +74,7 @@
   },
   "reader_collection": {
     "schema_version": "mattersyn.reader-collection/1",
-    "material_families": 1493,
+    "material_families": 1494,
     "material_family_definition": "Distinct directly synthesized material systems; component-only cross-links excluded.",
     "material_systems": [
       "(4-FPEA)4AgBiI8",
@@ -261,6 +261,7 @@
       "Bi8TiO14",
       "BiFeO3",
       "BiOBr/BiOCl/CQDs",
+      "BiOBr/Cl",
       "BiOCl",
       "BiOCl-1",
       "BiOCl-2",
@@ -1571,12 +1572,12 @@
       "γ-Fe2O3/HgS",
       "γ-Fe2O3/ZnS"
     ],
-    "contributing_papers": 3800,
+    "contributing_papers": 3801,
     "source_coverage": {
-      "total_contributing_papers": 3800,
+      "total_contributing_papers": 3801,
       "reviewed_contributing_papers": 244,
       "audited_contributing_papers": 244,
-      "machine_extracted_contributing_papers": 3556,
+      "machine_extracted_contributing_papers": 3557,
       "audited_primary_dois": [
         "10.1002/1521-4095(20021002)14:19<1405::aid-adma1405>3.0.co;2-b",
         "10.1002/adfm.200500603",
@@ -2332,6 +2333,7 @@
         "10.1016/j.jcis.2019.01.004",
         "10.1016/j.jcis.2020.01.109",
         "10.1016/j.jcis.2021.09.145",
+        "10.1016/j.jcis.2024.08.017",
         "10.1016/j.jcis.2024.11.203",
         "10.1016/j.jcrysgro.2005.02.051",
         "10.1016/j.jcrysgro.2010.10.136",
@@ -5383,14 +5385,14 @@
       ],
       "count_definition": "Distinct primary sources represented in regular material pages, separated by review status. Each paper counts once regardless of variants; supporting citations do not add papers. Source-extracted contributions are not independently audited or training eligible."
     },
-    "synthesis_structure_pairs": 5967,
+    "synthesis_structure_pairs": 5970,
     "audited_synthesis_structure_pairs": 864,
-    "source_extracted_record_pairs": 5103,
+    "source_extracted_record_pairs": 5106,
     "more_comprehensive_pairs": 6,
-    "partial_pairs": 5961,
+    "partial_pairs": 5964,
     "count_definition": "Audited recipe/sample rows retain their existing definition and identifiers. The display also includes one row per additional source-linked record, including supporting and assembly records. Missing product or structural details remain blank. Multiple measurements do not add rows. This display count does not grant training eligibility or establish independent physical batches.",
     "documentation_rubric": "More comprehensive means at least two source-backed quantified synthesis inputs, two source-located operations, reported temperature and duration, sample-linked phase, morphology and dimensions, and an available reference unit cell. Partial pairs lack one or more of these categories. Neither category implies a complete laboratory SOP or training readiness.",
-    "all_records": 8088,
+    "all_records": 8091,
     "experimental_series_rows": 100
   },
   "queue_count": 37,
@@ -5399,21 +5401,21 @@
     "schema": "nanoxtalsyn-record-export/1",
     "download_name": "records.jsonl",
     "encoding": "utf-8",
-    "record_count": 8088,
-    "bytes": 125271443,
-    "sha256": "88fedf8cceb88cb50d5dd546e25c45435bf2308d69101ad1dca06c04d600e132",
+    "record_count": 8091,
+    "bytes": 125311564,
+    "sha256": "b237f0b84e9c64bb5cb7078e3b2417d2a603dd03520351328409d818a35b77d7",
     "parts": [
       {
         "path": "records.part0001.jsonl",
-        "bytes": 83881707,
+        "bytes": 83877398,
         "record_count": 5148,
-        "sha256": "7421ef6a587181b26f39c777789322e10cdcd82a698a421da633768b5aa75972"
+        "sha256": "c7d5851420b423b7323555eb082163212404dd83dfa01a82262cd5a203cada7f"
       },
       {
         "path": "records.part0002.jsonl",
-        "bytes": 41389736,
-        "record_count": 2940,
-        "sha256": "b22d5243270420a05db81f285d04300f5c7ec9dadb6352237c44a66ceb7152f9"
+        "bytes": 41434166,
+        "record_count": 2943,
+        "sha256": "5dad29202ba33e80497e9a616f808d5f2dc1ae0d3ee5a6e3ba9bf63ff09e6e46"
       }
     ]
   }

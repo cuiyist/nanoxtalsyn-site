@@ -9,7 +9,7 @@ NanoXtalSyn organizes source-attributed synthesis, characterization and property
 <!-- mattersyn-generated-references:start -->
 ## Papers used in the published website
 
-Dataset **0.41.2** · **3800 primary source groups** · release `verified-aa2-after251-r01`. Records are not independent experiments.
+Dataset **0.41.2** · **3801 primary source groups** · release `verified-aa2-after252-r01`. Records are not independent experiments.
 
 - not reported (year unrecorded). 10.1007_s11051-010-0042-z. [10.1007/s11051-010-0042-z](https://doi.org/10.1007/s11051-010-0042-z). Review scope remains stated in the linked website records.
 
@@ -7086,6 +7086,8 @@ Dataset **0.41.2** · **3800 primary source groups** · release `verified-aa2-af
 - Abdullah Kahraman; Etienne Socie; Maryam Nazari; Dimitrios Kazazis; Merve Buldu-Akturk; Victoria Kabanova; Elisa Biasin; Grigory Smolentsev; Daniel Grolimund; Emre Erdem; Jacques E. Moser; Andrea Cannizzo; Camila Bacellar; Christopher Milne (2024). Tailoring p-Type Behavior in ZnO Quantum Dots through Enhanced Sol–Gel Synthesis: Mechanistic Insights into Zinc Vacancies. [10.1021/acs.jpclett.3c03519](https://doi.org/10.1021/acs.jpclett.3c03519). Review scope remains stated in the linked website records.
 
 - Ranran Hu; Fengkai He; Ruixue Hou; Zhenghui Wu; Xiangtong Zhang; Huaibin Shen (2024). The Narrow Synthetic Window for Highly Homogenous InP Quantum Dots toward Narrow Red Emission. [10.1021/acs.inorgchem.3c04358](https://doi.org/10.1021/acs.inorgchem.3c04358). Review scope remains stated in the linked website records.
+
+- Shuhua Lv; Fengjuan Guo; Kaiding Li; Debao Wang; Hongtao Gao; Caixia Song (2024). The synergistic effect of Cl doping and Bi coupling to promote the carrier separation of BiOBr for efficient photocatalytic nitrogen reduction. [10.1016/j.jcis.2024.08.017](https://doi.org/10.1016/j.jcis.2024.08.017). Review scope remains stated in the linked website records.
 
 - Yujuan Liu; Lian Tan; Yao Fu; Hao Tang; Gui-Ping Dai; Long Tan (2024). Top-Down Synthesis of N-Type PbS Quantum Dots with High Photoluminescence Quantum Yield from Microsized Pb(OH)Cl. [10.1021/acs.jpclett.4c01982](https://doi.org/10.1021/acs.jpclett.4c01982). Review scope remains stated in the linked website records.
 
