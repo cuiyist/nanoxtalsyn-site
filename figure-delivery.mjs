@@ -1,4 +1,4 @@
-import deployments from './figure-delivery-index.mjs?v=pages-figures-14368d522ad5e502';
+import deployments from './figure-delivery-index.mjs?v=pages-figures-02df723a1bc77cea';
 
 const MIRROR='https://cuiyist.github.io/nanoxtalsyn2/';
 const MIRROR3='https://cuiyist.github.io/nanoxtalsyn3/';

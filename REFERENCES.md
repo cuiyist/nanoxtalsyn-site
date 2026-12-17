@@ -2,7 +2,7 @@
 
 ## Papers used in the published website
 
-Dataset **0.41.2** · **3799 primary source groups** · release `verified-aa2-after250-r03`. Records are not independent experiments.
+Dataset **0.41.2** · **3800 primary source groups** · release `verified-aa2-after251-r01`. Records are not independent experiments.
 
 - not reported (year unrecorded). 10.1007_s11051-010-0042-z. [10.1007/s11051-010-0042-z](https://doi.org/10.1007/s11051-010-0042-z). Review scope remains stated in the linked website records.
 
@@ -7029,6 +7029,8 @@ Dataset **0.41.2** · **3799 primary source groups** · release `verified-aa2-af
 - Qinggang Hou; Zhonglin Du; Zhe Sun; Jiahua Kong; Yixiao Huang; Keke Wang; Jiajia Ning; Jianguo Tang (2024). Pseudohalogen Ammonium Salt-Assisted Syntheses of Large-Sized Indium Phosphide Quantum Dots with Near-Infrared Photoluminescence. [10.1021/acs.jpclett.4c00158](https://doi.org/10.1021/acs.jpclett.4c00158). Review scope remains stated in the linked website records.
 
 - Li Zhao; Tianjian Sha; Yufu Liu; Qingsong Mei; Haibin Li; Pinghua Sun; Haibo Zhou; Huaihong Cai (2024). Rapid and Large-Scale Synthesis of Chiral and Fluorescent Sulfur Quantum Dots for Intracellular Temperature Monitoring. [10.1021/cbmi.4c00052](https://doi.org/10.1021/cbmi.4c00052). Review scope remains stated in the linked website records.
+
+- Ya-Ya Yang; Hao-Peng Feng; Xue-Gang Zhang; Hai Guo; Xiao-Ju Wen; Long Sui; Zheng-Tao Dong; Ming Yan; Cheng-Gang Niu (2024). Regulating and protecting of oxygen vacancy endow MoO3-x@Zn2In2S5 S-scheme core–shell heterojunction with high-efficiency organic pollutant removal and bacterial disinfection: Correlation of pollutant active sites to degradation pathways. [10.1016/j.cej.2024.151309](https://doi.org/10.1016/j.cej.2024.151309). Review scope remains stated in the linked website records.
 
 - Hyeong Woo Ban; Maral Vafaie; Larissa Levina; Pan Xia; Muhammad Imran; Yanjiang Liu; Amin Morteza Najarian; Edward H. Sargent (2024). Resurfacing of InAs Colloidal Quantum Dots Equalizes Photodetector Performance across Synthetic Routes. [10.1021/jacs.4c06202](https://doi.org/10.1021/jacs.4c06202). Review scope remains stated in the linked website records.
 
