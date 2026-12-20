@@ -1,5 +1,5 @@
 import {appendFigureCitation,paperFigureSource} from './figure-captions.mjs?v=0.56.0';
-import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-02df723a1bc77cea';
+import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-73d9a2ad1412936f';
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=String(text);if(cls)n.className=cls;return n;};
 const human=x=>String(x??'').replaceAll('_',' ');
 function describe(value){
