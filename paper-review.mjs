@@ -1,6 +1,6 @@
 import {figureCaptionTexts,appendFigureCaptions,appendFigureCitation,attachLegacyFigureCitations,legacyFigureCaptionMetadata,paperFigureSource} from './figure-captions.mjs?v=0.56.0';
-import {mountSourceSections} from './source-evidence.mjs?v=pages-figures-73d9a2ad1412936f';
-import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-73d9a2ad1412936f';
+import {mountSourceSections} from './source-evidence.mjs?v=pages-figures-6b54acba477f90ea';
+import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-6b54acba477f90ea';
 import {renderPendingVariants} from './pending-variants.mjs';
 const $=id=>document.getElementById(id);
 const figureCaptionByTrigger=new WeakMap(),figureSourceByTrigger=new WeakMap();

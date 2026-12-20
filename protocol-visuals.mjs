@@ -5,7 +5,7 @@ import {operationKind as kind} from './protocol-operation-kind.mjs';
 import {createGenericThermalScene} from './generic-thermal-scenes.mjs?v=0.1.0';
 import {createReportedProtocolScene,REPORTED_SCENE_CAVEAT} from './reported-protocol-scenes.mjs?v=0.52.0';
 import {matchProtocolCondition} from './protocol-conditions.mjs?v=0.39.1';
-import {mountProtocolReferences} from './protocol-references.mjs?v=pages-figures-73d9a2ad1412936f';
+import {mountProtocolReferences} from './protocol-references.mjs?v=pages-figures-6b54acba477f90ea';
 import {quantityValue} from './quantity-value.mjs';
 import {conditionFieldText,conditionDisclosureText} from './source-field-copy.mjs?v=0.45.0';
 import {PAPER_PROTOCOLS} from './protocol-modules.mjs?v=0.48.0';

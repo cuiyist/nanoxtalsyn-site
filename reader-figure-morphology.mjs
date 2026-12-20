@@ -1,5 +1,5 @@
 // Figure-level interpretations stay separate from recipe/sample outcome data.
-import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-73d9a2ad1412936f';
+import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-6b54acba477f90ea';
 import {el,link,disclosure,siteURL} from './reader-utils.mjs?v=0.41.9';
 import {particleShapeSVG,PARTICLE_SHAPES} from './particle-shapes.mjs?v=0.48.0';
 
