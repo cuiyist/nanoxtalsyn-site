@@ -1,6 +1,6 @@
-import figures from './figure-delivery-index.mjs?v=pages-figures-6b54acba477f90ea';
+import figures from './figure-delivery-index.mjs?v=pages-figures-e689267677026c77';
 import downloads from './legacy-download-index.mjs?v=0.56.0';
-import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-6b54acba477f90ea';
+import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-e689267677026c77';
 
 const SITE='https://cuiyist.github.io/nanoxtalsyn-site/';
 const ARCHIVE=/^https:\/\/github\.com\/cuiyist\/nanoxtalsyn-site\/releases\/download\/data-[a-f0-9]{40}\/(?:synthesis-records|reader-presentation|recipe-structure-pairs-and-training-exports)\.zip$/;

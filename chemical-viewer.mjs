@@ -36,7 +36,7 @@ export function chemicalImage(entry){const img=el('img',undefined,'chemical-prev
 export function chemicalCardPicture(entry,label,picture2d){
  const selected=viewerEntry(entry);
  return precursorReferencePicture(document,selected,{chemicalBase:base,crystalBase:new URL('assets/crystal-references/',import.meta.url),
-  cellVectors:async model=>(await import('./reader-structures.mjs?v=pages-figures-6b54acba477f90ea')).referenceCellVectors(model),
+  cellVectors:async model=>(await import('./reader-structures.mjs?v=pages-figures-e689267677026c77')).referenceCellVectors(model),
   label},picture2d);
 }
 function atoms(model){const a=model.atoms.map((x,i)=>({index:i,serial:i,elem:x.element??x.elem,x:x.x,y:x.y,z:x.z,bonds:[],bondOrder:[]}));for(const b of model.bonds||[]){a[b.a].bonds.push(b.b);a[b.a].bondOrder.push(b.order);a[b.b].bonds.push(b.a);a[b.b].bondOrder.push(b.order);}return a;}
@@ -53,7 +53,7 @@ export async function openChemical(entry){
  const why=flatReferenceReason(entry);if(why)dialog.append(el('p',why,'chemical-caption'));
  try{
  if(entry.readerAmbientReference){
-  const {drawReference}=await import('./reader-structures.mjs?v=pages-figures-6b54acba477f90ea');
+  const {drawReference}=await import('./reader-structures.mjs?v=pages-figures-e689267677026c77');
   if(!dialog.open||generation!==dialogGeneration)return;
   host.classList.remove('molecule-model');host.classList.add('reader-structure-panel');host.style.height='auto';
   const mounted=await drawReference(host,entry.readerAmbientReference,false);

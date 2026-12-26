@@ -1,3 +1,4 @@
+import {mountProcessDrawing} from './recipe-process-drawing.mjs?v=0.56.1';
 import {readInternalIndex} from './internal-catalog-transport.mjs?v=0.56.0-index3';
 import {formulaFieldText,READER_COPY} from './source-field-copy.mjs?v=0.45.0';
 import {chooseMethodRecord,validateMethodFamilies} from './method-families.mjs?v=0.44.0';
@@ -11,13 +12,13 @@ import {el,link,button,badge,section,disclosure,siteURL,recordURL,human,isEquipm
 
 import {quantityValue} from './quantity-value.mjs';
 
-import {chemicalRegistry,chemicalEntry,chemicalImage,chemicalCardPicture,openChemical,hasRotatableChemicalModel,chemicalButtonLabel,chemicalDisplayCaption} from './chemical-viewer.mjs?v=pages-figures-6b54acba477f90ea';
+import {chemicalRegistry,chemicalEntry,chemicalImage,chemicalCardPicture,openChemical,hasRotatableChemicalModel,chemicalButtonLabel,chemicalDisplayCaption} from './chemical-viewer.mjs?v=pages-figures-e689267677026c77';
 
-import {mountProtocol} from './protocol-visuals.mjs?v=pages-figures-6b54acba477f90ea';
+import {mountProtocol} from './protocol-visuals.mjs?v=pages-figures-e689267677026c77';
 
-import {mountReaderStructures} from './reader-structures.mjs?v=pages-figures-6b54acba477f90ea';
+import {mountReaderStructures} from './reader-structures.mjs?v=pages-figures-e689267677026c77';
 
-import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-6b54acba477f90ea';
+import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-e689267677026c77';
 import {loadReaderPresentations,loadReaderRecordPresentation} from './reader-presentation-loader.mjs?v=0.56.0-index3';
 const cache=new Map();
 
@@ -288,6 +289,7 @@ async function buildMethod(host,r,presentation){
  const protocol=el('div',undefined,'reader-protocol');sections[1].append(protocol);mountProtocol(protocol,r,siteURL('./'),presentation.protocol_art);sections[1].append(link('Full operations, branches and source notes →',recordURL(r.record_id)+'#protocol','reader-data-link'));
 
  const structureHost=el('div');sections[2].append(structureHost);const figs=presentation.figures||[];const structureFigures=figureGallery(sections[2],figs,r,'structure',presentation);
+ const processDrawing=mountProcessDrawing(sections[2],r,presentation);
 
  renderProperties(sections[3],figs,r,presentation);
 
@@ -300,7 +302,7 @@ async function buildMethod(host,r,presentation){
  const [,structures]=await Promise.all([precursors(sections[0],r,presentation),mountReaderStructures(structureHost,r,presentation)]);
  const precursorFigures=figs.filter(f=>f.category==='precursor'||f.categories?.includes('precursor'));
  if(precursorFigures.length){sections[0].append(el('h3','Precursor characterization'));figureGallery(sections[0],precursorFigures,r,'precursor',presentation);}
- return hideEmptySections([...sections,sources],emptySections(r,{structures:!!structures?.empty&&!structureFigures,properties:sections[3].dataset.readerEmpty==='true',intuition:!hasIntuition}));
+ return hideEmptySections([...sections,sources],emptySections(r,{structures:!!structures?.empty&&!structureFigures&&!processDrawing,properties:sections[3].dataset.readerEmpty==='true',intuition:!hasIntuition}));
 
 }
 

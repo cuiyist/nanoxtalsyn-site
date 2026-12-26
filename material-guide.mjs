@@ -1,14 +1,15 @@
+import {mountProcessDrawing} from './recipe-process-drawing.mjs?v=0.56.1';
 import {READER_COPY} from './source-field-copy.mjs?v=0.45.0';
-import {figureGallery} from './reader-app.mjs?v=pages-figures-6b54acba477f90ea';
+import {figureGallery} from './reader-app.mjs?v=pages-figures-e689267677026c77-ac1-0561';
 import {stockScope} from './stock-scope.mjs';
 import {quantityValue} from './quantity-value.mjs';
 import {appendFigureCitation,attachLegacyFigureCitations,paperFigureSource,withReaderFigureCitations} from './figure-captions.mjs?v=0.56.0';
-import {sourceItemCard} from './source-evidence.mjs?v=pages-figures-6b54acba477f90ea';
-import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-6b54acba477f90ea';
-import {mountCrystalReferences} from './crystal-viewer.mjs?v=pages-figures-6b54acba477f90ea';
-export {mountCrystalReferences} from './crystal-viewer.mjs?v=pages-figures-6b54acba477f90ea';
-import {mountProtocol} from './protocol-visuals.mjs?v=pages-figures-6b54acba477f90ea';
-import {chemicalRegistry,chemicalEntry,chemicalImage,openChemical,mountStockComponents,mountReagentComponents} from './chemical-viewer.mjs?v=pages-figures-6b54acba477f90ea';
+import {sourceItemCard} from './source-evidence.mjs?v=pages-figures-e689267677026c77';
+import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-e689267677026c77';
+import {mountCrystalReferences} from './crystal-viewer.mjs?v=pages-figures-e689267677026c77';
+export {mountCrystalReferences} from './crystal-viewer.mjs?v=pages-figures-e689267677026c77';
+import {mountProtocol} from './protocol-visuals.mjs?v=pages-figures-e689267677026c77';
+import {chemicalRegistry,chemicalEntry,chemicalImage,openChemical,mountStockComponents,mountReagentComponents} from './chemical-viewer.mjs?v=pages-figures-e689267677026c77';
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 const link=(text,url)=>{const a=el('a',text);a.href=new URL(url.startsWith('/')&&!url.startsWith('//')?url.slice(1):url,import.meta.url);return a;};
 import {loadReaderRecordPresentation} from './reader-presentation-loader.mjs?v=0.56.0-index3';
@@ -20,6 +21,7 @@ function quantity(q){if(!('unit' in q))return q.value===null?'Not reported':Stri
 function flatten(v){if(v===null||v===undefined)return '';if(typeof v!=='object')return String(v);return Array.isArray(v)?v.map(flatten).join(' · '):Object.entries(v).map(([k,x])=>k.replaceAll('_',' ')+': '+flatten(x)).join('; ');}
 export async function fallbackSources(host,r){
  const presentation=await loadReaderRecordPresentation(r.record_id);
+ if(presentation?.ac1_process_drawing&&mountProcessDrawing(host,r,presentation))return true;
  if(!Array.isArray(presentation?.figures)||!presentation.figures.length)return false;
  const recordScope=READER_COPY.sourceFigureScope;
  host.append(el('p','Source figures assigned to this '+recordScope+' retain their own specimen and context qualifications; their display does not establish the same physical batch.','guide-notice'));
