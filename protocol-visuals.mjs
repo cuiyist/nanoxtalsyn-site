@@ -3,9 +3,9 @@ import {readReactorLineNote,reactorEnvironmentText,createReactorLineDetails,reac
 import {selectProtocolArt} from './protocol-art-binding.mjs';
 import {operationKind as kind} from './protocol-operation-kind.mjs';
 import {createGenericThermalScene} from './generic-thermal-scenes.mjs?v=0.1.0';
-import {createReportedProtocolScene,REPORTED_SCENE_CAVEAT} from './reported-protocol-scenes.mjs?v=0.52.0';
+import {createReportedProtocolScene,REPORTED_SCENE_CAVEAT} from './reported-protocol-scenes.mjs?v=0.56.2-5069890f7b7f';
 import {matchProtocolCondition} from './protocol-conditions.mjs?v=0.39.1';
-import {mountProtocolReferences} from './protocol-references.mjs?v=pages-figures-e689267677026c77';
+import {mountProtocolReferences} from './protocol-references.mjs?v=pages-figures-58c30af621afbe7b';
 import {quantityValue} from './quantity-value.mjs';
 import {conditionFieldText,conditionDisclosureText} from './source-field-copy.mjs?v=0.45.0';
 import {PAPER_PROTOCOLS} from './protocol-modules.mjs?v=0.48.0';
