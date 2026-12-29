@@ -1,4 +1,4 @@
-import {mountProcessDrawing} from './recipe-process-drawing.mjs?v=0.56.2-0b833bb2626a';
+import {mountProcessDrawing} from './recipe-process-drawing.mjs?v=0.56.2-0ff5babf8536';
 import {readInternalIndex} from './internal-catalog-transport.mjs?v=0.56.0-index3';
 import {formulaFieldText,READER_COPY} from './source-field-copy.mjs?v=0.45.0';
 import {chooseMethodRecord,validateMethodFamilies} from './method-families.mjs?v=0.44.0';
@@ -12,13 +12,13 @@ import {el,link,button,badge,section,disclosure,siteURL,recordURL,human,isEquipm
 
 import {quantityValue} from './quantity-value.mjs';
 
-import {chemicalRegistry,chemicalEntry,chemicalImage,chemicalCardPicture,openChemical,hasRotatableChemicalModel,chemicalButtonLabel,chemicalDisplayCaption} from './chemical-viewer.mjs?v=pages-figures-58c30af621afbe7b';
+import {chemicalRegistry,chemicalEntry,chemicalImage,chemicalCardPicture,openChemical,hasRotatableChemicalModel,chemicalButtonLabel,chemicalDisplayCaption} from './chemical-viewer.mjs?v=pages-figures-bc87ebf75e7f5629';
 
-import {mountProtocol} from './protocol-visuals.mjs?v=pages-figures-58c30af621afbe7b';
+import {mountProtocol} from './protocol-visuals.mjs?v=pages-figures-bc87ebf75e7f5629';
 
-import {mountReaderStructures} from './reader-structures.mjs?v=pages-figures-58c30af621afbe7b';
+import {mountReaderStructures} from './reader-structures.mjs?v=pages-figures-bc87ebf75e7f5629';
 
-import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-58c30af621afbe7b';
+import {figureDeliveryURL} from './figure-delivery.mjs?v=pages-figures-bc87ebf75e7f5629';
 import {loadReaderPresentations,loadReaderRecordPresentation} from './reader-presentation-loader.mjs?v=0.56.0-index3';
 const cache=new Map();
 
