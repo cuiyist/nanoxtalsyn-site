@@ -9,7 +9,7 @@ NanoXtalSyn organizes source-attributed synthesis, characterization and property
 <!-- mattersyn-generated-references:start -->
 ## Papers used in the published website
 
-Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228-02`. Records are not independent experiments.
+Dataset **0.41.2** · **4176 primary source groups** · release `ac-day-20261229-01`. Records are not independent experiments.
 
 - not reported (year unrecorded). 10.1007_s11051-010-0042-z. [10.1007/s11051-010-0042-z](https://doi.org/10.1007/s11051-010-0042-z). Review scope remains stated in the linked website records.
 
@@ -1026,6 +1026,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 - Annabel Wood, Michael Giersig, Michael Hilgendorff, Antonio Vilas-Campos, Luis M. Liz-Marzán, Paul Mulvaney (2003). Size Effects in ZnO: The Cluster to Quantum Dot Transition. [10.1071/ch03120](https://doi.org/10.1071/ch03120). Review scope remains stated in the linked website records.
 
 - J. K. Bording, B. Q. Li, Y. F. Shi, and J. M. Zuo (2003). Size- and Shape-Dependent Energetics of Nanocrystal Interfaces: Experiment and Simulation. [10.1103/physrevlett.90.226104](https://doi.org/10.1103/physrevlett.90.226104). Review scope remains stated in the linked website records.
+
+- L. Bakueva; S. Musikhin; M. A. Hines; T.-W. F. Chang; M. Tzolov; G. D. Scholes; E. H. Sargent (2003). Size-tunable infrared (1000–1600 nm) electroluminescence from PbS quantum-dot nanocrystals in a semiconducting polymer. [10.1063/1.1570940](https://doi.org/10.1063/1.1570940). Review scope remains stated in the linked website records.
 
 - B. Ilahi, L. Sfaxi, F. Hassen, L. Bouzaîene, H. Maaref, B. Salem, G. Bremond, and O. Marty (2003). Spacer layer thickness effects on the photoluminescence properties of InAs/GaAs quantum dot superlattices. [10.1002/pssa.200306681](https://doi.org/10.1002/pssa.200306681). Review scope remains stated in the linked website records.
 
@@ -3833,6 +3835,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Jun Xu; Xia Yang; Tai-Lun Wong; Chun-Sing Lee (2012). Large-scale synthesis of Cu2SnS3 and Cu1.8S hierarchical microspheres as efficient counter electrode materials for quantum dot sensitized solar cells. [10.1039/c2nr31724a](https://doi.org/10.1039/c2nr31724a). Review scope remains stated in the linked website records.
 
+- Sukyung Choi; Ho Jin; Jiwon Bang; Sungjee Kim (2012). Layer-by-Layer Quantum Dot Assemblies for the Enhanced Energy Transfers and Their Applications toward Efficient Solar Cells. [10.1021/jz301579x](https://doi.org/10.1021/jz301579x). Review scope remains stated in the linked website records.
+
 - David H. Webber and Richard L. Brutchey* (2012). Ligand Exchange on Colloidal CdSe Nanocrystals Using Thermally Labile tert-Butylthiol for Improved Photocurrent in Nanocrystal Films. [10.1021/ja208878h](https://doi.org/10.1021/ja208878h). Review scope remains stated in the linked website records.
 
 - Feng Jiang; Anthony J. Muscat (2012). Ligand-Controlled Growth of ZnSe Quantum Dots in Water during Ostwald Ripening. [10.1021/la301186n](https://doi.org/10.1021/la301186n). Review scope remains stated in the linked website records.
@@ -4380,6 +4384,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 - Zhiyou Deng; Kwang Seob Jeong; Philippe Guyot-Sionnest (2014). Colloidal Quantum Dots Intraband Photodetectors. [10.1021/nn505092a](https://doi.org/10.1021/nn505092a). Review scope remains stated in the linked website records.
 
 - Namhun Kim; Jongho Lee; Hyuncheol An; Changhyun Pang; Sung Min Cho; Heeyeop Chae (2014). Color temperature control of quantum dot white light emitting diodes by grafting organic fluorescent molecules. [10.1039/c4tc01780c](https://doi.org/10.1039/c4tc01780c). Review scope remains stated in the linked website records.
+
+- Mu-Rong Chao; Chiung-Wen Hu; Jian-Lian Chen (2014). Comparative syntheses of tetracycline-imprinted polymeric silicate and acrylate on CdTe quantum dots as fluorescent sensors. [10.1016/j.bios.2014.05.058](https://doi.org/10.1016/j.bios.2014.05.058). Review scope remains stated in the linked website records.
 
 - Askhat N. Jumabekov,† Timothy D. Siegler,†,‡ Niklas Cordes,† Dana D. Medina,† Daniel Böhm,† Pelle Garbus,† Simone Meroni,† Laurence M. Peter,§ and Thomas Bein*,† (2014). Comparison of Solid-State Quantum-Dot-Sensitized Solar Cells with ex Situ and in Situ Grown PbS Quantum Dots. [10.1021/jp5051904](https://doi.org/10.1021/jp5051904). Review scope remains stated in the linked website records.
 
@@ -5125,6 +5131,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Hien Thu Pham; Jin Ho Yang; Don-Sung Lee; Byoung Hun Lee; Hyun-Dam Jeong (2016). Ferroelectric/Dielectric Double Gate Insulator Spin-Coated Using Barium Titanate Nanocrystals for an Indium Oxide Nanocrystal-Based Thin-Film Transistor. [10.1021/acsami.6b00109](https://doi.org/10.1021/acsami.6b00109). Review scope remains stated in the linked website records.
 
+- S. Akhavan; C. Uran; B. Bozok; K. Gungor; Y. Kelestemur; V. Lesnyak; N. Gaponik; A. Eychmüller; H. V. Demir (2016). Flexible and fragmentable tandem photosensitive nanocrystal skins. [10.1039/c5nr05063d](https://doi.org/10.1039/c5nr05063d). Review scope remains stated in the linked website records.
+
 - Haifeng Dong; Songsong Tang; Yansong Hao; Haizhu Yu; Wenhao Dai; Guifeng Zhao; Yu Cao; Huiting Lu; Xueji Zhang; Huangxian Ju (2016). Fluorescent MoS2 Quantum Dots: Ultrasonic Preparation, Up-Conversion and Down-Conversion Bioimaging, and Photodynamic Therapy. [10.1021/acsami.5b10459](https://doi.org/10.1021/acsami.5b10459). Review scope remains stated in the linked website records.
 
 - Dmitry V. Potapkin; Daniel Geißler; Ute Resch-Genger; Irina Yu. Goryacheva (2016). Fluorescent quantum dot hydrophilization with PAMAM dendrimer. [10.1007/s11051-016-3411-4](https://doi.org/10.1007/s11051-016-3411-4). Review scope remains stated in the linked website records.
@@ -5206,6 +5214,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 - Ana Fokina; Kristina Klinker; Lydia Braun; Byeong Guk Jeong; Wan Ki Bae; Matthias Barz; Rudolf Zentel (2016). Multidentate Polysarcosine-Based Ligands for Water-Soluble Quantum Dots. [10.1021/acs.macromol.6b00582](https://doi.org/10.1021/acs.macromol.6b00582). Review scope remains stated in the linked website records.
 
 - Yang Liu; Xiaojuan Gong; Zhe Cheng; Shaomin Shuang; Martin M. F. Choi; Chenzhong Li; Chuan Dong (2016). Near-infrared photoluminescence enhancement of N-acetyl-l-cysteine (NAC)-protected gold nanoparticles via fluorescence resonance energy transfer from NAC-stabilized CdTe quantum dots. [10.1039/c6ra18456a](https://doi.org/10.1039/c6ra18456a). Review scope remains stated in the linked website records.
+
+- Haimeng Pei; Yiqun Zheng; Rongmei Kong; Lian Xia; Fengli Qu (2016). Niche nanoparticle-based FRET assay for bleomycin detection via DNA scission. [10.1016/j.bios.2016.04.085](https://doi.org/10.1016/j.bios.2016.04.085). Review scope remains stated in the linked website records.
 
 - G. S. Boltaev; B. Sobirov; S. Reyimbaev; H. Sherniyozov; T. Usmanov; M. S. Smirnov; O. V. Ovchinnikov; I. G. Grevtseva; T. S. Kondratenko; H. S. Shihaliev; R. A. Ganeev (2016). Nonlinear optical characterization of colloidal solutions containing dye and Ag2S quantum dot associates. [10.1007/s00339-016-0536-3](https://doi.org/10.1007/s00339-016-0536-3). Review scope remains stated in the linked website records.
 
@@ -5337,6 +5347,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Zhiming Tu, Gongzheng Yang, Huawei Song, Chengxin Wang (2017). Amorphous ZnO Quantum Dot/Mesoporous Carbon Bubble Composites for a High-Performance Lithium-Ion Battery Anode. [10.1021/acsami.6b13113](https://doi.org/10.1021/acsami.6b13113). Review scope remains stated in the linked website records.
 
+- Elżbieta Chwojnowska; Małgorzata Wolska-Pietkiewicz; Justyna Grzonka; Janusz Lewiński (2017). An organometallic route to chiroptically active ZnO nanocrystals. [10.1039/c7nr02843a](https://doi.org/10.1039/c7nr02843a). Review scope remains stated in the linked website records.
+
 - Dmitry Gil; Jeannette Rodriguez; Brendan Ward; Alexey Vertegel; Vladimir Ivanov; Vladimir Reukov (2017). Antioxidant Activity of SOD and Catalase Conjugated with Nanocrystalline Ceria. [10.3390/bioengineering4010018](https://doi.org/10.3390/bioengineering4010018). Review scope remains stated in the linked website records.
 
 - Pei-Yu Lai; Chih-Ching Huang; Tzung-Han Chou; Keng-Liang Ou; Jia-Yaw Chang (2017). Aqueous synthesis of Ag and Mn co-doped In2S3/ZnS quantum dots with tunable emission for dual-modal targeted imaging. [10.1016/j.actbio.2016.12.028](https://doi.org/10.1016/j.actbio.2016.12.028). Review scope remains stated in the linked website records.
@@ -5395,6 +5407,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Marion Dufour; Violette Steinmetz; Eva Izquierdo; Thomas Pons; Nicolas Lequeux; Emmanuel Lhuillier; Laurent Legrand; Maria Chamarro; Thierry Barisien; Sandrine Ithurria (2017). Engineering Bicolor Emission in 2D Core/Crown CdSe/CdSe 1– x Te x Nanoplatelet Heterostructures Using Band-Offset Tuning. [10.1021/acs.jpcc.7b06527](https://doi.org/10.1021/acs.jpcc.7b06527). Review scope remains stated in the linked website records.
 
+- Raj Kumar; Prem Felix Siril (2017). Enhancing the Solubility of Fenofibrate by Nanocrystal Formation and Encapsulation. [10.1208/s12249-017-0840-z](https://doi.org/10.1208/s12249-017-0840-z). Review scope remains stated in the linked website records.
+
 - Lakshay Jethi; Timothy G. Mack; Patanjali Kambhampati (2017). Extending Semiconductor Nanocrystals from the Quantum Dot Regime to the Molecular Cluster Regime. [10.1021/acs.jpcc.7b08439](https://doi.org/10.1021/acs.jpcc.7b08439). Review scope remains stated in the linked website records.
 
 - Huiqiong Yan; Xiuqiong Chen; Jia Shi; Zaifeng Shi; Wei Sun; Qiang Lin; Xianghui Wang; Zihao Dai (2017). Fabrication and evaluation of chitosan/NaYF4:Yb3+/Tm3+ upconversion nanoparticles composite beads based on the gelling of Pickering emulsion droplets. [10.1016/j.msec.2016.09.066](https://doi.org/10.1016/j.msec.2016.09.066). Review scope remains stated in the linked website records.
@@ -5422,6 +5436,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 - Yu‐Lin Su; Ting‐Wei Yu; Wen‐Hsuan Chiang; Hsin‐Cheng Chiu; Chun‐Hsiang Chang; Chi‐Shiun Chiang; Shang‐Hsiu Hu (2017). Hierarchically Targeted and Penetrated Delivery of Drugs to Tumors by Size‐Changeable Graphene Quantum Dot Nanoaircrafts for Photolytic Therapy. [10.1002/adfm.201700056](https://doi.org/10.1002/adfm.201700056). Review scope remains stated in the linked website records.
 
 - Jian Zhang, Ying Yang, Hui Deng, Umar Farooq, Xiaokun Yang, Jahangeer Khan, Jiang Tang, and Haisheng Song (2017). High Quantum Yield Blue Emission from Lead-Free Inorganic Antimony Halide Perovskite Colloidal Quantum Dots. [10.1021/acsnano.7b04683](https://doi.org/10.1021/acsnano.7b04683). Review scope remains stated in the linked website records.
+
+- S. G. McAdams; D. J. Lewis; P. D. McNaughter; E. A. Lewis; S. J. Haigh; P. O’Brien; F. Tuna (2017). High magnetic relaxivity in a fluorescent CdSe/CdS/ZnS quantum dot functionalized with MRI contrast molecules. [10.1039/c7cc05537d](https://doi.org/10.1039/c7cc05537d). Review scope remains stated in the linked website records.
 
 - Ying-Li Shi; Feng Liang; Yun Hu; Ming-Peng Zhuo; Xue-Dong Wang; Liang-Sheng Liao (2017). High performance blue quantum dot light-emitting diodes employing polyethylenimine ethoxylated as the interfacial modifier. [10.1039/c7nr04542e](https://doi.org/10.1039/c7nr04542e). Review scope remains stated in the linked website records.
 
@@ -5521,6 +5537,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Jingmin Wang; Xiang Zhang; Ji Wu; Hao Chen; Song Sun; Jun Bao; Shikuo Li; Hong Bi (2017). Preparation of Bi2S3/carbon quantum dot hybrid materials with enhanced photocatalytic properties under ultraviolet-, visible- and near infrared-irradiation. [10.1039/c7nr04593j](https://doi.org/10.1039/c7nr04593j). Review scope remains stated in the linked website records.
 
+- Hong-wei Yu; Jing-hui Jiang; Ze Zhang; Guang-cai Wan; Zhi-yong Liu; Dong Chang; Hong-zhi Pan (2017). Preparation of quantum dots CdTe decorated graphene composite for sensitive detection of uric acid and dopamine. [10.1016/j.ab.2016.12.001](https://doi.org/10.1016/j.ab.2016.12.001). Review scope remains stated in the linked website records.
+
 - Emek G. Durmusoglu; Melike M. Yildizhan; Mehmet A. Gulgun; Havva Yagci Acar (2017). Production of Small, Stable PbS/CdS Quantum Dots via Room Temperature Cation Exchange Followed by a Low Temperature Annealing Processes. [10.1021/acs.jpcc.7b06153](https://doi.org/10.1021/acs.jpcc.7b06153). Review scope remains stated in the linked website records.
 
 - Kimihiro Susumu; Lauren D. Field; Eunkeu Oh; Michael Hunt; James B. Delehanty; Valle Palomo; Philip E. Dawson; Alan L. Huston; Igor L. Medintz (2017). Purple-, Blue-, and Green-Emitting Multishell Alloyed Quantum Dots: Synthesis, Characterization, and Application for Ratiometric Extracellular pH Sensing. [10.1021/acs.chemmater.7b02174](https://doi.org/10.1021/acs.chemmater.7b02174). Review scope remains stated in the linked website records.
@@ -5592,6 +5610,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 - R. C. Mbwahnche; L. B. Matyushkin; O. A. Ryzhov; O. A. Aleksandrova; V. A. Moshnikov (2017). Synthesis of quantum dot nanocrystals and plasmonic nanoparticles using a segmented flow reactor. [10.1134/s0030400x17010180](https://doi.org/10.1134/s0030400x17010180). Review scope remains stated in the linked website records.
 
 - Seung Yoo Choi; Seung Hoon Baek; Sung-Jin Chang; Yohan Song; Rafia Rafique; Kang Taek Lee; Tae Jung Park (2017). Synthesis of upconversion nanoparticles conjugated with graphene oxide quantum dots and their use against cancer cell imaging and photodynamic therapy. [10.1016/j.bios.2016.08.094](https://doi.org/10.1016/j.bios.2016.08.094). Review scope remains stated in the linked website records.
+
+- Sabeen Fatima; S. Irfan Ali; Muhammad Z. Iqbal; Syed Rizwan (2017). The high photocatalytic activity and reduced band gap energy of La and Mn co-doped BiFeO 3 /graphene nanoplatelet (GNP) nanohybrids. [10.1039/c7ra04281g](https://doi.org/10.1039/c7ra04281g). Review scope remains stated in the linked website records.
 
 - Chao Liu; Zhou Li; Tibor Jacob Hajagos; David Kishpaugh; Dustin Yuan Chen; Qibing Pei (2017). Transparent Ultra-High-Loading Quantum Dot/Polymer Nanocomposite Monolith for Gamma Scintillation. [10.1021/acsnano.7b02923](https://doi.org/10.1021/acsnano.7b02923). Review scope remains stated in the linked website records.
 
@@ -5845,6 +5865,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Takuya Kojima; Hiroshi Sugimoto; Minoru Fujii (2018). Size-Dependent Photocatalytic Activity of Colloidal Silicon Quantum Dot. [10.1021/acs.jpcc.7b10967](https://doi.org/10.1021/acs.jpcc.7b10967). Review scope remains stated in the linked website records.
 
+- Yanru Chen; Xianglin Mei; Xiaolin Liu; Bin Wu; Junfeng Yang; Junyu Yang; Wei Xu; Lintao Hou; Donghuan Qin; Dan Wang (2018). Solution-Processed CdTe Thin-Film Solar Cells Using ZnSe Nanocrystal as a Buffer Layer. [10.3390/app8071195](https://doi.org/10.3390/app8071195). Review scope remains stated in the linked website records.
+
 - Kenta Hongo; Sinji Kurata; Apichai Jomphoak; Miki Inada; Katsuro Hayashi; Ryo Maezono (2018). Stabilization Mechanism of the Tetragonal Structure in a Hydrothermally Synthesized BaTiO3 Nanocrystal. [10.1021/acs.inorgchem.8b00381](https://doi.org/10.1021/acs.inorgchem.8b00381). Review scope remains stated in the linked website records.
 
 - Aleksandr P. Litvin; Anton A. Babaev; Aliaksei Dubavik; Sergei A. Cherevkov; Peter S. Parfenov; Elena V. Ushakova; Mikhail A. Baranov; Olga V. Andreeva; Finn Purcell‐Milton; Yurii Gun'ko; Anatoly V. Fedorov; Alexander V. Baranov (2018). Strong Enhancement of PbS Quantum Dot NIR Emission Using Plasmonic Semiconductor Nanocrystals in Nanoporous Silicate Matrix. [10.1002/adom.201701055](https://doi.org/10.1002/adom.201701055). Review scope remains stated in the linked website records.
@@ -5902,6 +5924,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 - Daraksha Bano; Vijay Kumar; Vikas Kumar Singh; Subhash Chandra; Devendra Kumar Singh; Pradeep Kumar Yadav; Mahe Talat; Syed Hadi Hasan (2019). A Facile and Simple Strategy for the Synthesis of Label Free Carbon Quantum Dots from the latex of Euphorbia milii and Its Peroxidase-Mimic Activity for the Naked Eye Detection of Glutathione in a Human Blood Serum. [10.1021/acssuschemeng.8b04067](https://doi.org/10.1021/acssuschemeng.8b04067). Review scope remains stated in the linked website records.
 
 - Yu Wang; Yuzhen Wang; Huilin Liu (2019). A Novel Fluorescence and SPE Adsorption Nanomaterials of Molecularly Imprinted Polymers Based on Quantum Dot-Grafted Covalent Organic Frameworks for the High Selectivity and Sensitivity Detection of Ferulic Acid. [10.3390/nano9020305](https://doi.org/10.3390/nano9020305). Review scope remains stated in the linked website records.
+
+- Consuelo Ripoll; Angel Orte; Lorena Paniza; Maria Jose Ruedas-Rama (2019). A Quantum Dot-Based FLIM Glucose Nanosensor. [10.3390/s19224992](https://doi.org/10.3390/s19224992). Review scope remains stated in the linked website records.
 
 - Clément Livache; Bertille Martinez; Nicolas Goubet; Charlie Gréboval; Junling Qu; Audrey Chu; Sébastien Royer; Sandrine Ithurria; Mathieu G. Silly; Benoit Dubertret; Emmanuel Lhuillier (2019). A colloidal quantum dot infrared photodetector and its use for intraband detection. [10.1038/s41467-019-10170-8](https://doi.org/10.1038/s41467-019-10170-8). Review scope remains stated in the linked website records.
 
@@ -6285,6 +6309,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Yong-Shin Lee; Tatsuya Ito; Kunio Shimura; Taichi Watanabe; Hang-Beom Bu; Kim Hyeon-Deuk; DaeGwi Kim (2020). Coupled electronic states in CdTe quantum dot assemblies fabricated by utilizing chemical bonding between ligands. [10.1039/d0nr00194e](https://doi.org/10.1039/d0nr00194e). Review scope remains stated in the linked website records.
 
+- Andrew Ritchhart; Madison Monahan; Julian Mars; Michael F. Toney; James J. De Yoreo; Brandi M. Cossairt (2020). Covalently Linked, Two-Dimensional Quantum Dot Assemblies. [10.1021/acs.langmuir.0c01668](https://doi.org/10.1021/acs.langmuir.0c01668). Review scope remains stated in the linked website records.
+
 - Jinqian Hao; Guoan Tai; Jianxin Zhou; Rui Wang; Chuang Hou; Wanlin Guo (2020). Crystalline Semiconductor Boron Quantum Dots. [10.1021/acsami.9b19648](https://doi.org/10.1021/acsami.9b19648). Review scope remains stated in the linked website records.
 
 - Roberto Sorrentino; Marina Gandini; Jetsabel M. Figueroa Tapia; Annamaria Petrozza (2020). CsPbBr 3 nanocrystal inks for printable light harvesting devices. [10.1039/c9se00502a](https://doi.org/10.1039/c9se00502a). Review scope remains stated in the linked website records.
@@ -6591,6 +6617,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Pengfei An; Weihao Zhu; Luying Qiao; Shichao Sun; Yuyan Xu; Deli Jiang; Min Chen; Suci Meng (2021). 0D ultrafine ruthenium quantum dot decorated 3D porous graphitic carbon nitride with efficient charge separation and appropriate hydrogen adsorption capacity for superior photocatalytic hydrogen evolution. [10.1039/d0dt03445b](https://doi.org/10.1039/d0dt03445b). Review scope remains stated in the linked website records.
 
+- Gulnur Kalimuldina; Arailym Nurpeissova; Assyl Adylkhanova; Nurbolat Issatayev; Desmond Adair; Zhumabay Bakenov (2021). 3D Hierarchical Nanocrystalline CuS Cathode for Lithium Batteries. [10.3390/ma14071615](https://doi.org/10.3390/ma14071615). Review scope remains stated in the linked website records.
+
 - Yanbing Lv; Yifan Yang; Ruili Wu; Yanxia Xu; Jinjie Li; Ning Li; Huaibin Shen; Yujuan Chai; Lin Song Li (2021). A CdSe/ZnS core/shell competitive quantum dot-based fluorescence-linked immunosorbent assay for the sensitive and accurate detection of aflatoxin B1 in corn sample. [10.1007/s11694-021-01223-y](https://doi.org/10.1007/s11694-021-01223-y). Review scope remains stated in the linked website records.
 
 - Xu Dan; Li Ruiyi; Wang Qinsheng; Yang Yongqiang; Zhu Haiyan; Li Zaijun (2021). A NiAg-graphene quantum dot-graphene hybrid with high oxidase-like catalytic activity for sensitive colorimetric detection of malathion. [10.1039/d1nj00621e](https://doi.org/10.1039/d1nj00621e). Review scope remains stated in the linked website records.
@@ -6638,6 +6666,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 - Fei Yang; Chao Li; Jiling Li; Pu Liu; Guowei Yang (2021). Carbyne Nanocrystal: One-Dimensional van der Waals Crystal. [10.1021/acsnano.1c06863](https://doi.org/10.1021/acsnano.1c06863). Review scope remains stated in the linked website records.
 
 - Seungmin Baek; Soyoung Cho; Hyo-Geun Kwon; Seung Hwae Heo; Jae Sung Son; Sang-Wook Kim (2021). Cation-Exchange Synthesis of Lead Bismuth Sulfide Quantum Dots and Nanorods for Thermoelectric Applications. [10.1021/acs.chemmater.1c01496](https://doi.org/10.1021/acs.chemmater.1c01496). Review scope remains stated in the linked website records.
+
+- Emily M. Rigsby; Tsumugi Miyashita; Dmitry A. Fishman; Sean T. Roberts; Ming L. Tang (2021). CdSe nanocrystal sensitized photon upconverting film. [10.1039/d1ra06562a](https://doi.org/10.1039/d1ra06562a). Review scope remains stated in the linked website records.
 
 - Wenping Shi; Yuning Zhang; Lili Bo; Xiaolin Guan; Yunxia Wang; Jinhui Tong (2021). Ce-Substituted Spinel CuCo2O4 Quantum Dots with High Oxygen Vacancies and Greatly Improved Electrocatalytic Activity for Oxygen Evolution Reaction. [10.1021/acs.inorgchem.1c02931](https://doi.org/10.1021/acs.inorgchem.1c02931). Review scope remains stated in the linked website records.
 
@@ -6817,6 +6847,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Xingnan Qi; Jiantao Wang; Furui Tan; Chen Dong; Kong Liu; Xiaobao Li; Lisheng Zhang; Hongkai Wu; Hsing-Lin Wang; Shengchun Qu; Zhanguo Wang; Zhijie Wang (2021). Quantum Dot Interface-Mediated CsPbIBr2 Film Growth and Passivation for Efficient Carbon-Based Solar Cells. [10.1021/acsami.1c16290](https://doi.org/10.1021/acsami.1c16290). Review scope remains stated in the linked website records.
 
+- Daixian Wei; Jintao Liu; Zexiang Wang; Shu Zhou; Suhua Wang; Weipeng Tong; Juan Peng (2021). Quantum Dot Nanobeads Based Fluorescence Immunoassay for the Quantitative Detection of Sulfamethazine in Chicken and Milk. [10.3390/s21196604](https://doi.org/10.3390/s21196604). Review scope remains stated in the linked website records.
+
 - Irina Lokteva; Michael Dartsch; Francesco Dallari; Fabian Westermeier; Michael Walther; Gerhard Grübel; Felix Lehmkühler (2021). Real-Time X‑ray Scattering Discovers Rich Phase Behavior in PbS Nanocrystal Superlattices during In Situ Assembly. [10.1021/acs.chemmater.1c02159](https://doi.org/10.1021/acs.chemmater.1c02159). Review scope remains stated in the linked website records.
 
 - Linyuan Lian; Peng Zhang; Xiuwen Zhang; Qi Ye; Wei Qi; Long Zhao; Jianbo Gao; Daoli Zhang; Jianbing Zhang (2021). Realizing Near-Unity Quantum Efficiency of Zero-Dimensional Antimony Halides through Metal Halide Structural Modulation. *ACS Applied Materials & Interfaces*, 13, 58908–58915. [10.1021/acsami.1c18038](https://doi.org/10.1021/acsami.1c18038). [Source review and scope](https://cuiyist.github.io/nanoxtalsyn-site/paper-review.html?id=lian2021).
@@ -6883,11 +6915,15 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Matthias J. Grotevent; Claudio U. Hail; Sergii Yakunin; Dominik Bachmann; Gökhan Kara; Dmitry N. Dirin; Michel Calame; Dimos Poulikakos; Maksym V. Kovalenko; Ivan Shorubalko (2021). Temperature-Dependent Charge Carrier Transfer in Colloidal Quantum Dot/Graphene Infrared Photodetectors. [10.1021/acsami.0c15226](https://doi.org/10.1021/acsami.0c15226). Review scope remains stated in the linked website records.
 
+- Khemchand Dewangan; Dadan Singh; Sandeep Kumar Singh Patel; Kamlesh Shrivas (2021). Temperature-programmed nitridation of monodispersed VO x nanoparticles into nanocrystalline superconducting oxygen-doped vanadium nitride. [10.1039/d1nj00244a](https://doi.org/10.1039/d1nj00244a). Review scope remains stated in the linked website records.
+
 - Jason J. Calvin; Erin A. O’Brien; Adam B. Sedlak; Arunima D. Balan; A. Paul Alivisatos (2021). Thermodynamics of Composition Dependent Ligand Exchange on the Surfaces of Colloidal Indium Phosphide Quantum Dots. [10.1021/acsnano.0c08683](https://doi.org/10.1021/acsnano.0c08683). Review scope remains stated in the linked website records.
 
 - Yanbing Lv; Yucheng Yuan; Ning Hu; Na Jin; Dangdang Xu; Ruili Wu; Huaibin Shen; Ou Chen; Lin Song Li (2021). Thick-Shell CdSe/ZnS/CdZnS/ZnS Core/Shell Quantum Dots for Quantitative Immunoassays. [10.1021/acsanm.0c03483](https://doi.org/10.1021/acsanm.0c03483). Review scope remains stated in the linked website records.
 
 - Azzah Dyah Pramata; Yuji Akaishi; Naohiro Kodama; Yui Mokuge; Shimpei Kawashima; Manami Shimoyoshi; Chutikan Sairot; Parina Nuket; Paravee Vas-Umnuay; Tetsuya Kida (2021). TiO 2 -Coated CsPbI 3 Quantum Dots Coupled with Polyoxometalates for On/Off Fluorescent Photoswitches. [10.1021/acsanm.1c00407](https://doi.org/10.1021/acsanm.1c00407). Review scope remains stated in the linked website records.
+
+- Luomeng Chao; Changwei Sun; Jianyong Dou; Jiaxin Li; Jia Liu; Yonghong Ma; Lihua Xiao (2021). Tunable Transparency and NIR-Shielding Properties of Nanocrystalline Sodium Tungsten Bronzes. [10.3390/nano11030731](https://doi.org/10.3390/nano11030731). Review scope remains stated in the linked website records.
 
 - Yang Li; Xiaoqi Hou; Yongmiao Shen; Ning Dai; Xiaogang Peng (2021). Tuning the Reactivity of Indium Alkanoates by Tertiary Organophosphines for the Synthesis of Indium-Based Quantum Dots. [10.1021/acs.chemmater.1c03219](https://doi.org/10.1021/acs.chemmater.1c03219). Review scope remains stated in the linked website records.
 
@@ -6908,6 +6944,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 - Lin Gong; Ji Sun; Peng Zheng; Yousong Liu; Guangcheng Yang (2021). Yellow Fluorescent Nitrogen and Bromine Co-doped Graphene Quantum Dots for Bioimaging. [10.1021/acsanm.1c02004](https://doi.org/10.1021/acsanm.1c02004). Review scope remains stated in the linked website records.
 
 - Hai Huang; Renfu Li; Shilin Jin; Zhifang Li; Ping Huang; Jinquan Hong; Shaowu Du; Wei Zheng; Xueyuan Chen; Daqin Chen (2021). Ytterbium-Doped CsPbCl                     3                     Quantum Cutters for Near-Infrared Light-Emitting Diodes. [10.1021/acsami.1c09421](https://doi.org/10.1021/acsami.1c09421). Review scope remains stated in the linked website records.
+
+- Rajneesh Kumar Mishra; Gyu-Jin Choi; Hyeon-Jong Choi; Jin-Seog Gwag (2021). ZnS Quantum Dot Based Acetone Sensor for Monitoring Health-Hazardous Gases in Indoor/Outdoor Environment. [10.3390/mi12060598](https://doi.org/10.3390/mi12060598). Review scope remains stated in the linked website records.
 
 - Mohammad Zarei; Iman Mohammadzadeh; Kazem Saidi; Hassan Sheibani (2021). g-C3N4 quantum dot decorated MoS2/Fe3O4 as a novel recoverable catalyst for photodegradation of organic pollutant under visible light. [10.1007/s10854-021-06790-w](https://doi.org/10.1007/s10854-021-06790-w). Review scope remains stated in the linked website records.
 
@@ -6957,13 +6995,19 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Céline Rivaux; Tugce Akdas; Ranjana Yadav; Omar El-Dahshan; Davina Moodelly; Wai Li Ling; Dmitry Aldakov; Peter Reiss (2022). Continuous Flow Aqueous Synthesis of Highly Luminescent AgInS2 and AgInS2/ZnS Quantum Dots. [10.1021/acs.jpcc.2c06849](https://doi.org/10.1021/acs.jpcc.2c06849). Review scope remains stated in the linked website records.
 
+- Thanphisit Artchuea; Assadawoot Srikhaow; Chakrit Sriprachuabwong; Adisorn Tuantranont; I-Ming Tang; Weeraphat Pon-On (2022). Copper Zinc Sulfide (CuZnS) Quantum Dot-Decorated (NiCo)–S/Conductive Carbon Matrix as the Cathode for Li–S Batteries. [10.3390/nano12142403](https://doi.org/10.3390/nano12142403). Review scope remains stated in the linked website records.
+
 - Meijun Wan; Jingqiu Zhou; Honglin Yang; Xuemei Dai; Yunchao Zheng; Zhining Xia; Lujun Wang (2022). Covalently N-Doped MXene Quantum Dots for Highly Stable Fluorescent Cu 2+ Ion Sensor. [10.1021/acsanm.2c02699](https://doi.org/10.1021/acsanm.2c02699). Review scope remains stated in the linked website records.
+
+- Yao Yuan; Chen Liang; Anthony Chun Yin Yuen; Lulu Xu; Bin Yu; Chengfei Cao; Wei Wang (2022). Design of Hierarchically Tailored Hybrids Based on Nickle Nanocrystal-Decorated Manganese Dioxides for Enhanced Fire Safety of Epoxy Resin. [10.3390/ijms232213711](https://doi.org/10.3390/ijms232213711). Review scope remains stated in the linked website records.
 
 - Taisei Ono; Yuping Xu; Toshiki Sakata; Ken-ichi Saitow (2022). Designing Efficient Si Quantum Dots and LEDs by Quantifying Ligand Effects. [10.1021/acsami.1c18779](https://doi.org/10.1021/acsami.1c18779). Review scope remains stated in the linked website records.
 
 - Sarah Reagen; Yingfen Wu; Rahul Shahni; Wen Sun; Jin Zhang; Qianli R. Chu; Xiaodong Hou; Colin Combs; Julia Xiaojun Zhao (2022). Development of Red-Emissive Porphyrin Graphene Quantum Dots (PGQDs) for Biological Cell-Labeling Applications. [10.1021/acsomega.2c04623](https://doi.org/10.1021/acsomega.2c04623). Review scope remains stated in the linked website records.
 
 - Hei Ming Lai; Zhangdi Lu; Chun Kit K. Choi; Wentao Zhou; Chun Ngo Yau; Ben Zhong Tang; Ho Ko (2022). Direct Room Temperature Synthesis of α-CsPbI3 Perovskite Nanocrystals with High Photoluminescence Quantum Yields: Implications for Lighting and Photovoltaic Applications. [10.1021/acsanm.2c00732](https://doi.org/10.1021/acsanm.2c00732). Review scope remains stated in the linked website records.
+
+- Hua Zhu; Zhaochuan Fan; Siyuan Song; Dennis Eggert; Yuzi Liu; Wenwu Shi; Yucheng Yuan; Kyung-Suk Kim; Michael Grünwald; Ou Chen (2022). Dual Atomic Coherence in the Self-Assembly of Patchy Heterostructural Nanocrystals. [10.1021/acsnano.2c06167](https://doi.org/10.1021/acsnano.2c06167). Review scope remains stated in the linked website records.
 
 - Kyunghwan Kim; Donghyo Hahm; Geun Woo Baek; Taesoo Lee; Doyoon Shin; Jaemin Lim; Wan Ki Bae; Jeonghun Kwak (2022). Effect of Excess Carriers on the Degradation of InP-Based Quantum-Dot Light-Emitting Diodes. [10.1021/acsaelm.2c01351](https://doi.org/10.1021/acsaelm.2c01351). Review scope remains stated in the linked website records.
 
@@ -6973,9 +7017,13 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Viresh Kumar; Radhamanohar Aepuru; Abu Faizal; Himanshu Sekhar Panda (2022). Elucidating the pseudocapacitive mechanism of ternary Co-Ni-B electrodes–Towards miniaturization and superior electrochemical performance for building outmatched supercapacitors. [10.1016/j.electacta.2022.140003](https://doi.org/10.1016/j.electacta.2022.140003). Review scope remains stated in the linked website records.
 
+- Chun-Feng Lai; Yu-Ching Chang; Yu-Shan Huang (2022). Enhanced Luminous Efficacy and Stability of InP/ZnSeS/ZnS Quantum Dot-Embedded SBA-15 Mesoporous Particles for White Light-Emitting Diodes. [10.3390/nano12091554](https://doi.org/10.3390/nano12091554). Review scope remains stated in the linked website records.
+
 - Junshan Lin; Guozhong Liu; Zhixin Qiu; Lihong Huang; Shangeng Weng (2022). Etching reaction of carbon quantum dot-functionalized MnO 2 nanosheets with an enzymatic product for photoelectrochemical immunoassay of alpha-fetoprotein. [10.1039/d2nj01954j](https://doi.org/10.1039/d2nj01954j). Review scope remains stated in the linked website records.
 
 - Ho Seok Heo; Joon Hee Jo; Seung Jun Lee; Chaemin Yun; Soo-Hyung Choi; Jun Hyup Lee; Kangtaek Lee (2022). Fabrication of Cross-Linked Quantum Dot/Colorless-Polyimide Nanocomposites for Highly Efficient and Long-Term Stable Light-Emitting Diodes. [10.1021/acs.chemmater.2c01335](https://doi.org/10.1021/acs.chemmater.2c01335). Review scope remains stated in the linked website records.
+
+- Taikang Ye; Siqi Jia; Zhaojin Wang; Rui Cai; Hongcheng Yang; Fangqing Zhao; Yangzhi Tan; Xiaowei Sun; Dan Wu; Kai Wang (2022). Fabrication of Highly Efficient Perovskite Nanocrystal Light-Emitting Diodes via Inkjet Printing. [10.3390/mi13070983](https://doi.org/10.3390/mi13070983). Review scope remains stated in the linked website records.
 
 - Ata Ur Rehman; Muhammad Ikram; Ali Haider; Muhammad Asif Raza; Tahira Shujah; Misbah Naz; Anwar Ul-Hamid; Iram Shahzadi; Souraya Goumri-Said; Mohammed Benali Kanoun; Walid Nabgan (2022). Facile Synthesis of Barium-Doped Cadmium Sulfide Quantum Dots for the Treatment of Polluted Water: Experimental and Computational Investigations. [10.1021/acsomega.2c04862](https://doi.org/10.1021/acsomega.2c04862). Review scope remains stated in the linked website records.
 
@@ -7066,6 +7114,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 - Caroline Qian; Alex Abelson; Anneka Miller-Casas; Robert Capp; Ilya Vinogradov; Nina S. Udagawa; Nien-Hui Ge; Matt Law (2022). Photobase-Triggered Formation of 3D Epitaxially Fused Quantum Dot Superlattices with High Uniformity and Low Bulk Defect Densities. [10.1021/acsnano.1c11130](https://doi.org/10.1021/acsnano.1c11130). Review scope remains stated in the linked website records.
 
 - Hiroki Ito; Daisuke Yoshioka; Morihiko Hamada; Tsubasa Okamoto; Yasuhiro Kobori; Yoichi Kobayashi (2022). Photochromism of colloidal ZnO nanocrystal powders under ambient conditions. [10.1007/s43630-022-00256-6](https://doi.org/10.1007/s43630-022-00256-6). Review scope remains stated in the linked website records.
+
+- Henggan Li; Feiming Li; Yipeng Huang; Linchun Zhang; Min Ye; Jingwen Jin; Xi Chen (2022). Photoluminescence Sensing of Chloride Ions in Sea Sand Using Alcohol-Dispersed CsPbBr3@SiO2 Perovskite Nanocrystal Composites. [10.3390/chemosensors10050170](https://doi.org/10.3390/chemosensors10050170). Review scope remains stated in the linked website records.
 
 - Sun-Kyo Kim; Sun-Hyoung Lee; Dae-Yeon Jo; Suk-Young Yoon; Hyun-Min Kim; Yuri Kim; Ali Imran Channa; Yang-Hee Kim; Jiwan Kim; Heesun Yang (2022). P‐87: Localized Surface Plasmon Resonance‐Enhanced ZnSeTe Blue Quantum Dot Light‐emitting Diodes with AuAg Alloy Nanoparticles. [10.1002/sdtp.15762](https://doi.org/10.1002/sdtp.15762). Review scope remains stated in the linked website records.
 
@@ -7257,6 +7307,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Yongge Yang et al. (2023). In Situ Room-Temperature Synthesis of All-Colloidal Quantum Dot CsPbBr3-PbS Heterostructures. [10.1021/acsphotonics.3c01099](https://doi.org/10.1021/acsphotonics.3c01099). Review scope remains stated in the linked website records.
 
+- Jaehi Kim; Sunray Lee; Yeon Kyung Lee; Bomi Seong; Hyung-Mo Kim; San Kyeong; Wooyeon Kim; Kyeongmin Ham; Xuan-Hung Pham; Eunil Hahm; Ji Yeon Mun; Mukhtar Anthony Safaa; Yoon-Sik Lee; Bong-Hyun Jun; Hyun-Sook Park (2023). In Vitro Tracking of Human Umbilical Vein Endothelial Cells Using Ultra-Sensitive Quantum Dot-Embedded Silica Nanoparticles. [10.3390/ijms24065794](https://doi.org/10.3390/ijms24065794). Review scope remains stated in the linked website records.
+
 - Mingliang Zhang, Fangfang Duo, Jihong Lan, Jianwei Zhou, Liangliang Chu, Chubei Wang and Lixiang Li (2023). In situ synthesis of a Bi 2 O 3 quantum dot decorated BiOCl heterojunction with superior photocatalytic capability for organic dye and antibiotic removal. [10.1039/d2ra07726d](https://doi.org/10.1039/d2ra07726d). Review scope remains stated in the linked website records.
 
 - Tariq Sheikh; Wasim J. Mir; Saidkhodzha Nematulloev; Partha Maity; Khursand E. Yorov; Mohamed Nejib Hedhili; Abdul-Hamid Emwas; Mudeha Shafat Khan; Mutalifu Abulikemu; Omar F. Mohammed; Osman M. Bakr (2023). InAs Nanorod Colloidal Quantum Dots with Tunable Bandgaps Deep into the Short-Wave Infrared. [10.1021/acsnano.3c08796](https://doi.org/10.1021/acsnano.3c08796). Review scope remains stated in the linked website records.
@@ -7274,6 +7326,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 - Subodhana Praballian Aswathy; Sadasivan Sasikala devi Vaisakh (2023). MPTS Modified ZnS-Mn2+ Quantum Dot Probes for Cu2+ Ions Fluorescent Sensing in Aqueous Solution. [10.1134/s1061934823020028](https://doi.org/10.1134/s1061934823020028). Review scope remains stated in the linked website records.
 
 - Jun Zhu; Songrui Wei; Jie Tang; Yi Hu; Xiaoyu Dai; You Zi; Mengke Wang; Yuanjiang Xiang; Weichun Huang (2023). MXene V2CTx Nanosheet/Bismuth Quantum Dot-Based Heterostructures for Enhanced Flexible Photodetection and Nonlinear Photonics. [10.1021/acsanm.3c02317](https://doi.org/10.1021/acsanm.3c02317). Review scope remains stated in the linked website records.
+
+- Anatoly Yermakov; Mikhail Uimin; Kirill Borodin; Artem Minin; Danil Boukhvalov; Denis Starichenko; Alexey Volegov; Rushana Eremina; Ivan Yatsyk; Galina Zakharova; Vasiliy Gaviko (2023). Magnetism and EPR Spectroscopy of Nanocrystalline and Amorphous TiO2: Fe upon Al Doping. [10.3390/magnetochemistry9010026](https://doi.org/10.3390/magnetochemistry9010026). Review scope remains stated in the linked website records.
 
 - Miao Wang; Qiyu Yu; Tian Yu; Sijie Zhang; Min Gong; Yuehui Liu (2023). Manipulating the formation of cesium lead bromide nanocrystals                     via                     oleic acid. [10.1039/d2ra06491j](https://doi.org/10.1039/d2ra06491j). Review scope remains stated in the linked website records.
 
@@ -7371,6 +7425,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Emanuele Marino; Daniel J. Rosen; Shengsong Yang; Esther H. R. Tsai; Christopher B. Murray (2023). Temperature-Controlled Reversible Formation and Phase Transformation of 3D Nanocrystal Superlattices Through In Situ Small-Angle X-ray Scattering. [10.1021/acs.nanolett.3c00299](https://doi.org/10.1021/acs.nanolett.3c00299). Review scope remains stated in the linked website records.
 
+- Binshan Zhao; Liping Wen; Li Xu; Xiujian Zhao; Baoshun Liu (2023). The Effect of Cu(II) Nanoparticle Decoration on the Electron Relaxations and Gaseous Photocatalytic Oxidations of Nanocrystalline TiO2. [10.3390/catal13030550](https://doi.org/10.3390/catal13030550). Review scope remains stated in the linked website records.
+
 - Haitao Ren; Fan Qi; Abdelkader Labidi; Ahmed A. Allam; Jamaan S. Ajarem; Detlef W. Bahnemann; Chuanyi Wang (2023). Turning Agroforestry Waste into Value-Added Fluorescent Carbon Quantum Dots for Effective Detection of Fe3+ in an Aqueous Environment. [10.1021/acsestengg.2c00294](https://doi.org/10.1021/acsestengg.2c00294). Review scope remains stated in the linked website records.
 
 - Agata Noelia Traverso; David José Fragale; Diego Luis Viale; Octavio Garate; Pablo Torres; Gastón Valverde; Alejandro Berra; Ana Vanesa Torbidoni; Juan Sebastián Yakisich; Mariano Grasselli; Martín Radrizzani (2023). Two-Step Preparation of Protein-Decorated Biohybrid Quantum Dot Nanoparticles for Cellular Uptake. [10.3390/pharmaceutics15061651](https://doi.org/10.3390/pharmaceutics15061651). Review scope remains stated in the linked website records.
@@ -7388,6 +7444,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 - Seunghyun Rhee; Byeong Guk Jeong; Minseok Choi; Jaeyeop Lee; Woon Ho Jung; Jaehoon Lim; Jeongkyun Roh (2023). Versatile Use of 1,12-Diaminododecane as an Efficient Charge Balancer for High-Performance Quantum-Dot Light-Emitting Diodes. [10.1021/acsphotonics.2c01638](https://doi.org/10.1021/acsphotonics.2c01638). Review scope remains stated in the linked website records.
 
 - Jiaye Chen; Liangliang Liang; Shengdong Tan; Shibo Xi; Chun-Ho Lin; Tom Wu; Qian He; Xiaogang Liu (2023). Volumetric Nanocrystal Lattice Reconstruction through Dynamic Metal Complex Docking. [10.1021/acs.nanolett.3c01621](https://doi.org/10.1021/acs.nanolett.3c01621). Review scope remains stated in the linked website records.
+
+- Ruiqin Gu; Yunong Zhao; Huibing Fu; Qing Huang; Long Li; Zhixiang Hu; Licheng Zhou; Bingbing Chen; Huan Liu (2023). WO3-Nanocrystal-Modified Electrodes for Ultra-Sensitive and Selective Detection of Cadmium (Cd2+) Ions. [10.3390/chemosensors11010054](https://doi.org/10.3390/chemosensors11010054). Review scope remains stated in the linked website records.
 
 - Shuo Zhang; Cheng Bi; Tianling Qin; Yanfei Liu; Jie Cao; Jiaqi Song; Yongjun Huo; Menglu Chen; Qun Hao; Xin Tang (2023). Wafer-Scale Fabrication of CMOS-Compatible Trapping-Mode Infrared Imagers with Colloidal Quantum Dots. [10.1021/acsphotonics.2c01699](https://doi.org/10.1021/acsphotonics.2c01699). Review scope remains stated in the linked website records.
 
@@ -7577,6 +7635,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Bhuman Gangopadhyay; J Subash; Nandan Saha; Shamima Hussain; Souvik Pal; Subhankar Mukherjee; Ranjit Hawaldar; Subhenjit Hazra; Dipankar Chattopadhyay (2024). Low-Temperature Base-Catalyzed Si-Capped ZnO Quantum Dots for pH-Switchable Dual Sensing of Amoxicillin and Cr3+. [10.1021/acsanm.4c03682](https://doi.org/10.1021/acsanm.4c03682). Review scope remains stated in the linked website records.
 
+- Xinjie Li; Linqi Chen; Danqun Mao; Jingzhou Li; Wei Xie; Hongxing Dong; Long Zhang (2024). Low-threshold cavity-enhanced superfluorescence in polyhedral quantum dot superparticles. [10.1039/d4na00188e](https://doi.org/10.1039/d4na00188e). Review scope remains stated in the linked website records.
+
 - Nishani T. Manamperi; Sachini W. Sivirathne; Alyssa M. Erlenbeck; S. Sameera Perera; Federico A. Rabuffetti (2024). Luminescence of nanocrystalline BaFCl codoped with Eu 2+/3+ and Tb 3+. [10.1039/d4dt02237h](https://doi.org/10.1039/d4dt02237h). Review scope remains stated in the linked website records.
 
 - Yossef E. Panfil; Adar Levi; Somnath Koley; Einav Scharf; Yonatan Ossia; Uri Banin (2024). Mechanisms for electric field induced color change in coupled colloidal quantum dot molecules revealed by low temperatures single particle spectroscopy. [10.1007/s12274-024-6835-7](https://doi.org/10.1007/s12274-024-6835-7). Review scope remains stated in the linked website records.
@@ -7611,6 +7671,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Van-Phuoc Thai; Dam Ngoc Tran; Kenichiro Kosugi; Kazumasa Takahashi; Toru Sasaki; Takashi Kikuchi (2024). One-Step Synthesis of N-Doped Graphene Quantum Dots via Plasma Contacting Liquid for Multiple Heavy Metal Ion Detection. [10.1021/acsanm.4c01134](https://doi.org/10.1021/acsanm.4c01134). Review scope remains stated in the linked website records.
 
+- Jing Chu; Linxuan Zhang; Quanjie Lv; Yijun Han; Kang Sun; Ke Tao (2024). One-pot and large-scale production of uniform ytterbium-doped perovskite nanocrystals with controllable optical properties. [10.1039/d4tc03364g](https://doi.org/10.1039/d4tc03364g). Review scope remains stated in the linked website records.
+
 - Mehnaz Tarannum and Shunji Egusa (2024). Optical Properties of Correlated Metallic V2O3 and Anosovite V3O5 Nanocrystals and Nanocrystal Films. [10.1021/acs.jpcc.4c00103](https://doi.org/10.1021/acs.jpcc.4c00103). Review scope remains stated in the linked website records.
 
 - Zhuang Wang; K. David Wegner; Lisa M. S. Stiegler; Xin Zhou; Azita Rezvani; Ahammed Suhail Odungat; Benjamin Apeleo Zubiri; Mingjian Wu; Erdmann Spiecker; Johannes Walter; Ute Resch-Genger; Doris Segets (2024). Optimizing the Shelling Process of InP/ZnS Quantum Dots Using a Single-Source Shell Precursor: Implications for Lighting and Display Applications. [10.1021/acsanm.4c05265](https://doi.org/10.1021/acsanm.4c05265). Review scope remains stated in the linked website records.
@@ -7624,6 +7686,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 - Qiaocan Huang; Zunxian Yang; Yuliang Ye; Zongyi Meng; Zhiwei Zeng; Hongyi Hong; Songwei Ye; Zhiming Cheng; Qianting Lan; Bingqing Ye; Yuanqing Zhou; Zihong Shen; Wenbo Wu; Jiaxiang Wang; Ye Chen; Hui Zhang; Tailiang Guo; Fushan Li; Yongyi Chen; Zhenzhen Weng (2024). Physically Controlled Nucleation for Tunable Quantum Dots and Interface Defect Modification in Light-Emitting Diodes. [10.1021/acsanm.3c05208](https://doi.org/10.1021/acsanm.3c05208). Review scope remains stated in the linked website records.
 
 - Pritha Mondal; Subham Kumar Saha; Parna Roy; Navyashree Vasudeva; Ashwini Anshu; Guru Pratheep Rajasekar; Anshu Pandey (2024). Plasmon Mediated Single Photon Emission from a Nanocrystal Ensemble. [10.1021/acs.jpclett.4c00540](https://doi.org/10.1021/acs.jpclett.4c00540). Review scope remains stated in the linked website records.
+
+- Jae Taek Oh; Yongjie Wang; Carmelita Roda; Debranjan Mandal; Gaurav Kumar; Guy Luke Whitworth; Gerasimos Konstantatos (2024). Post-deposition in situ passivation of AgBiS 2 nanocrystal inks for high-efficiency ultra-thin solar cells. [10.1039/d4ee03266g](https://doi.org/10.1039/d4ee03266g). Review scope remains stated in the linked website records.
 
 - Hyejin Lee; Dae-Hee Cho; Chanwoo Lim; Woong Kim; Yoon Hee Jang; Se-Woong Baek; Byeong Kwon Ju; Phillip Lee; Hyeonggeun Yu (2024). Pressurized Back-Junction Doping via Spray-Coating Silver Nanowires Top Electrodes for Efficient Charge Collection in Bifacial Colloidal PbS Quantum Dot Solar Cells. [10.1021/acsami.3c16468](https://doi.org/10.1021/acsami.3c16468). Review scope remains stated in the linked website records.
 
@@ -7683,6 +7747,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Ranran Hu; Fengkai He; Ruixue Hou; Zhenghui Wu; Xiangtong Zhang; Huaibin Shen (2024). The Narrow Synthetic Window for Highly Homogenous InP Quantum Dots toward Narrow Red Emission. [10.1021/acs.inorgchem.3c04358](https://doi.org/10.1021/acs.inorgchem.3c04358). Review scope remains stated in the linked website records.
 
+- Jing Ouyang; Yonghui Peng; Wentao Zhou; Xianfeng Liang; Gang Wang; Qi Zhang; Bo Yuan (2024). The Role of Oxygen Vacancies in Phase Transition and the Optical Absorption Properties within Nanocrystalline ZrO2. [10.3390/nano14110967](https://doi.org/10.3390/nano14110967). Review scope remains stated in the linked website records.
+
 - Frida Hernandez; Maggie Yang; Nejc Nagelj; Autumn Y. Lee; Hasun Noh; Kyle P. Hur; Xinyu Fu; Caleb J. Savoie; Adam M. Schwartzberg; Jacob H. Olshansky (2024). The role of surface functionalization in quantum dot-based photocatalytic CO 2 reduction: balancing efficiency and stability. [10.1039/d3nr06177a](https://doi.org/10.1039/d3nr06177a). Review scope remains stated in the linked website records.
 
 - Shuhua Lv; Fengjuan Guo; Kaiding Li; Debao Wang; Hongtao Gao; Caixia Song (2024). The synergistic effect of Cl doping and Bi coupling to promote the carrier separation of BiOBr for efficient photocatalytic nitrogen reduction. [10.1016/j.jcis.2024.08.017](https://doi.org/10.1016/j.jcis.2024.08.017). Review scope remains stated in the linked website records.
@@ -7703,6 +7769,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Hao Yang; Qiong Zhang; Ruiguang Chang; Zhenghui Wu; Huaibin Shen (2024). Understanding the Growth Mechanism of HgTe Colloidal Quantum Dots through Bilateral Injection. [10.1021/acs.inorgchem.3c04511](https://doi.org/10.1021/acs.inorgchem.3c04511). Review scope remains stated in the linked website records.
 
+- Yena Oh; Kitae Park; Jamilur R. Ansari; Jongchul Seo (2024). Using a Carbon Quantum Dot Suspension as a New Solvent for Clear Hydrophobic Surface Coating on Hydrophilic PVA Films. [10.3390/polym16172513](https://doi.org/10.3390/polym16172513). Review scope remains stated in the linked website records.
+
 - Laxmikanta Mallick; Harshini V. Annadata; Biswarup Chakraborty (2024). Vacancy-Rich SnO2 Quantum Dot Stabilized by Polyoxomolybdate as Electrocatalyst for Selective NH3 Production. [10.1021/acsami.4c04466](https://doi.org/10.1021/acsami.4c04466). Review scope remains stated in the linked website records.
 
 - Ge Mu; Yimei Tan; Cheng Bi; Yanfei Liu; Qun Hao; Xin Tang (2024). Visible to mid-wave infrared PbS/HgTe colloidal quantum dot imagers. [10.1038/s41566-024-01492-1](https://doi.org/10.1038/s41566-024-01492-1). Review scope remains stated in the linked website records.
@@ -7718,6 +7786,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 - Huiping Liu; Tianrong Li; Yuhua Wang (2025). 2-Bromohexadecanoic Acid as a Novel Bidentate Ligand for Passivation of Cesium Lead Halide Perovskite Nanocrystals with Near-Unity Photoluminescence Quantum Yield and Superior Photostability. [10.1021/acsami.5c01683](https://doi.org/10.1021/acsami.5c01683). Review scope remains stated in the linked website records.
 
 - Ludovic Zaza; Bojana Ranković; Philippe Schwaller; Raffaella Buonsanti (2025). A Holistic Data-Driven Approach to Synthesis Predictions of Colloidal Nanocrystal Shapes. [10.1021/jacs.4c17283](https://doi.org/10.1021/jacs.4c17283). Review scope remains stated in the linked website records.
+
+- Jiankai Wang; Lei Rao; Lihai Xu; Shuhui Tan; Xi Chen; Jun Tang; Wei Chen; Haodong Tang (2025). A Search-and-Verification Framework for Efficient Annealing Optimization in PbS Quantum Dot Films. [10.1021/acsanm.5c01930](https://doi.org/10.1021/acsanm.5c01930). Review scope remains stated in the linked website records.
 
 - Xiaojian Li; Xinli Lu; Yunxia Wang; Zhanquan Zhang; Yongfa Zhang (2025). A signal-off electrochemiluminescence immunosensor based on AgS quantum dot quenching luminol modified Ag/Cu 2 O/Ti 3 C 2 nanocomposites for h-FABP detection. [10.1039/d5nj02159f](https://doi.org/10.1039/d5nj02159f). Review scope remains stated in the linked website records.
 
@@ -7829,9 +7899,13 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 
 - Sonia J. Bailon-Ruiz; Yarilyn Cedeño-Mattei; Luis Alamo-Nole (2025). Fe-Doped ZnS Quantum Dot Photocatalysts for the Degradation of Cefalexin in Water. [10.3390/micro5030031](https://doi.org/10.3390/micro5030031). Review scope remains stated in the linked website records.
 
+- Yi Wei; Ying Lv; Shengting Zhu; Yinan Zhang (2025). Femtosecond laser direct writing of CsPb(I/Br) 3 quantum dot films for displays and holography. [10.1039/d5tc01283j](https://doi.org/10.1039/d5tc01283j). Review scope remains stated in the linked website records.
+
 - Satyaranjan Jena, Min-Chen Hsieh, and Michael H. Huang (2025). Formation of ZnS Cubes and Quantum Dots and Structural Feature for Improved Quantum Dot Emission. [10.1021/acs.langmuir.5c01176](https://doi.org/10.1021/acs.langmuir.5c01176). Review scope remains stated in the linked website records.
 
 - Kai-Zheng Song; Jin-Zhao Huang; Meng-Xin Li; Feng-Lei Jiang (2025). Full Color Al-Doped InP Quantum Dots with High Brightness via Gram-Scale One-Pot Synthesis for White Light-Emitting Diodes. [10.1021/acsami.4c16513](https://doi.org/10.1021/acsami.4c16513). Review scope remains stated in the linked website records.
+
+- Guiqiang Pu; Xing Chen; Jiaqiang Wang; Liangliang Liang; Xiaodan Cui; Manman Fang; Xiaogang Liu; Zhen Li (2025). Full-featured spectral converter enabled by coupling quench-resistant organic luminophore with lanthanide nanocrystals. [10.1016/j.cej.2025.159462](https://doi.org/10.1016/j.cej.2025.159462). Review scope remains stated in the linked website records.
 
 - Dario Mastrippolito; Albin Colle; Clement Gureghian; Tommaso Gemo; Adrien Khalili; Mariarosa Cavallo; Erwan Bossavit; Huichen Zhang; Yanjun Ma; Yoann Prado; James K. Utterback; Gregory Vincent; Nicolas Péré‐Laperne; Ding Pei; Pavel Dudin; José Avila; Debora Pierucci; Emmanuel Lhuillier (2025). Graphene as Infrared and Electron Transparent Electrode Applied to the Design of Narrow Bandgap Nanocrystal‐Based Photodiode. [10.1002/adom.202500708](https://doi.org/10.1002/adom.202500708). Review scope remains stated in the linked website records.
 
@@ -8128,6 +8202,8 @@ Dataset **0.41.2** · **4138 primary source groups** · release `ac-day-20261228
 - Congkai Guo; Yao Liu; Xiaoyu Yao; Wenjuan Xia; Shaoyang Xu; Lianjun Xiao; Guohua Wu; Yaohong Zhang (2026). Colloidal WOx Quantum Dot Films with Tunable Electrochromic Performance via Surface Ligand Engineering: Implications for Flexible Electrochromic Devices. [10.1021/acsanm.5c05791](https://doi.org/10.1021/acsanm.5c05791). Review scope remains stated in the linked website records.
 
 - Jiayi Guan; Jian Ni; Xin Liu; Rufeng Wang; Minghao Hu; Juan Li; Hongkun Cai; Jianjun Zhang (2026). Constructing Heterostructural CsPbBr 3 -PbS Quantum Dots for High-Stability Solar Cells with Efficient Infrared Energy Harvesting. [10.1021/acsaem.6c01210](https://doi.org/10.1021/acsaem.6c01210). Review scope remains stated in the linked website records.
+
+- Guangwei Li; Kexin Wang; Dongliang Zhang; Yuyan Tang; Hui Zheng; Qian Chen; Haidong He; Yu Chen (2026). Constructing an enzyme-free highly sensitive blood sugar detection platform based on the Maillard reaction using amino-functionalized black phosphorus quantum dot hydrogels. [10.1039/d5tc03717d](https://doi.org/10.1039/d5tc03717d). Review scope remains stated in the linked website records.
 
 - Haowei Tan; Yoshiki Iso; Tetsuhiko Isobe (2026). Core-Size-Controlled and Ligand-Modified CuInS                     2                     /ZnS Quantum Dots for Enhancing the Red Photoluminescence Quantum Yield and Metal Ion Sensing in an Aqueous Solution. [10.1021/acsaom.5c00647](https://doi.org/10.1021/acsaom.5c00647). Review scope remains stated in the linked website records.
 
